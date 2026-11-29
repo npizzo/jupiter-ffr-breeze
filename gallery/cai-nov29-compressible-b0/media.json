@@ -32,8 +32,8 @@
       "sha256": "6813f873a34b809785e9c6ead163d2b5a9a86d532d031202a0a6760245da0023"
     },
     "final.jpg": {
-      "bytes": 514913,
-      "sha256": "1444a803926fd3ea38cd84bc50235401cc603b6c0503a2e4bed9e110896bae54"
+      "bytes": 495277,
+      "sha256": "e9114d7821f97ac33562d678a633734aa69fe0dc6c2ac5ec4aef3134e0f0add4"
     },
     "metadata.toml": {
       "bytes": 1994,
@@ -44,8 +44,8 @@
       "sha256": "bca53e01cf8513b6123c6a7d85a43648db702abee144a1a5a9725b8ac01bdb0a"
     },
     "vorticity_tracer.mp4": {
-      "bytes": 4151509,
-      "sha256": "1aa20c82c8ed3fca4f18c30f6a5d4a3b812a971ce41ff264277928c556f172e8"
+      "bytes": 4150138,
+      "sha256": "09a4a2f76451028cb44d55b7ec140fd47d8e9a14e935027f93607103643e50af"
     }
   }
 }
