@@ -1,0 +1,81 @@
+{
+  "status": "HOLD",
+  "full_fine_comparison": "PENDING",
+  "timestamp_utc": "2026-11-29T17:49:04.277394+00:00",
+  "window": [
+    416,
+    464
+  ],
+  "cases": {
+    "coarse-native": {
+      "mean": {
+        "time": 440.0,
+        "wrms": 0.06135052080446415,
+        "urms": 0.0985408741058386,
+        "enthalpy_mid": 0.0013847037441463029,
+        "peak_w_k": 3.3846153846153846,
+        "median_w_k": 9.0,
+        "velocity_cutoff_fraction": 0.009496555378647051,
+        "velocity_common_variance": 0.008968832527931576,
+        "velocity_last_octave_fraction": 0.00011031973974455128,
+        "w_cutoff_fraction": 0.014352120551002151,
+        "w_common_variance": 0.003389947186903485,
+        "w_last_octave_fraction": 0.00022226175436816263,
+        "zeta_cutoff_fraction": 0.19141656573345334,
+        "zeta_common_variance": 1.0373003788235782,
+        "zeta_last_octave_fraction": 0.005622379007066704,
+        "Pi2": 0.00016921297457731449,
+        "Lambda2": 0.0014882284070691526,
+        "transfer2": 0.001657441381646467,
+        "filtered_ke2": 0.0019730584020601284,
+        "Pi4": 0.00039200202978963795,
+        "Lambda4": 0.0013080802153589651,
+        "transfer4": 0.0017000822451486031,
+        "filtered_ke4": 0.004072684690152078
+      },
+      "cutoff_checks": {
+        "velocity_cutoff_fraction": true,
+        "w_cutoff_fraction": true,
+        "zeta_cutoff_fraction": true
+      },
+      "frames": 13,
+      "source_sha256": "805cc0fe7545fa801afc0b76d4173fb451d4a665cbcd731d35e351a0d7cc30dc"
+    },
+    "coarse-fixed-length": {
+      "mean": {
+        "time": 440.0,
+        "wrms": 0.06256259230214353,
+        "urms": 0.10224548948426922,
+        "enthalpy_mid": 0.0014988529662453456,
+        "peak_w_k": 3.4615384615384617,
+        "median_w_k": 9.0,
+        "velocity_cutoff_fraction": 0.014368308707296489,
+        "velocity_common_variance": 0.009471921575016279,
+        "velocity_last_octave_fraction": 0.00022585026450904126,
+        "w_cutoff_fraction": 0.021075678630115294,
+        "w_common_variance": 0.0034407746886187095,
+        "w_last_octave_fraction": 0.0004433973981933146,
+        "zeta_cutoff_fraction": 0.2610291079095323,
+        "zeta_common_variance": 1.1439411432538351,
+        "zeta_last_octave_fraction": 0.011616558563635448,
+        "Pi2": 0.00019591296412211907,
+        "Lambda2": 0.0014984997720810633,
+        "transfer2": 0.0016944127362031824,
+        "filtered_ke2": 0.002176563159608697,
+        "Pi4": 0.00045137928146855903,
+        "Lambda4": 0.001305636918028096,
+        "transfer4": 0.001757016199496655,
+        "filtered_ke4": 0.004453187310477521
+      },
+      "cutoff_checks": {
+        "velocity_cutoff_fraction": true,
+        "w_cutoff_fraction": true,
+        "zeta_cutoff_fraction": false
+      },
+      "frames": 13,
+      "source_sha256": "210d55825a88febafc9643b8faaeb2886d25c16a0f19ed8db030bee321eee1dd"
+    }
+  },
+  "reason": "Completed coarse-fixed-length branch exceeds predeclared 20% cutoff vorticity-variance limit. Both coarse branches must pass; B7 not released.",
+  "qualification": "Exploratory engineering screen, not proof of numerical pathology or a literature error bound. Fine-grid comparisons remain pending."
+}
