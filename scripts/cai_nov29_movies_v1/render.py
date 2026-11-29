@@ -62,7 +62,7 @@ summary={'status':'PARTIAL_CONTINUING','case':case,'title':title,'start_time':0,
  'Raw saved vorticity, without spatial filtering; absolute tracer with fixed contrast mapping and mean/RMS printed per frame.']}
 (out/'summary.json').write_text(json.dumps(summary,indent=2)+'\n');shutil.copy2(included[-1]/'metadata.toml',out/'metadata.toml')
 plt.rcParams.update({'animation.ffmpeg_path':imageio_ffmpeg.get_ffmpeg_exe(),'font.size':10})
-fig,axs=plt.subplots(2,3,figsize=(16,9),dpi=110);fig.subplots_adjust(left=.05,right=.95,bottom=.065,top=.86,wspace=.44,hspace=.35)
+fig,axs=plt.subplots(2,3,figsize=(16,9),dpi=110);fig.subplots_adjust(left=.045,right=.90,bottom=.065,top=.86,wspace=.65,hspace=.35)
 ims=[];labels=[]
 for row in range(2):
     for j in range(3):
