@@ -1,0 +1,462 @@
+{
+  "status": "PARTIAL_CONTINUING",
+  "case": "anelastic",
+  "title": "Cai B7 \u00b7 rotating anelastic \u00b7 \u03a9=2.56",
+  "start_time": 0,
+  "movie_time_end": 760.0,
+  "target_time": 5000,
+  "grid": [
+    512,
+    512,
+    101
+  ],
+  "heights": [
+    0.20297029702970298,
+    0.5,
+    0.8960396039603961
+  ],
+  "time_units": "nondimensional H / top isothermal sound speed",
+  "vorticity_quantity": "zeta/f0",
+  "native_last": {
+    "time": 760.0,
+    "iteration": 425360.0,
+    "dt": 0.0013956562445262724,
+    "wall_seconds": 40356.255001068115,
+    "kinetic_energy": 1.6003071904251467,
+    "energy_proxy": 366.18909738192167,
+    "external_power": -0.030054102495666347,
+    "cumulative_heat": -8.72564570854279,
+    "reconstructed_energy_change_minus_boundary_heat": 2.828885646485153,
+    "proxy_change_minus_heat_over_bottom_input": 0.7257241721086388,
+    "max_mach": 0.7504343685141143,
+    "mass_rms_mach": 0.12229758530551545,
+    "volume_mach_gt03": 0.01983982501643719,
+    "volume_mach_gt1": 0.0,
+    "min_density": 1.019795110771376,
+    "min_temperature": 1.0234090340536122,
+    "mass_error": 0.0,
+    "constraint": 6.501318969144515e-16,
+    "profile_drift": 0.029079746251676086,
+    "min_mean_N2": -19.217019125461647,
+    "urms_conv": 0.2608805498397799,
+    "fluctuation_rms_conv": 0.07104558069063514,
+    "depthmean_ke": 0.03139795848592079,
+    "zonal_depthmean_ke": 0.019453674689580966,
+    "tracer_min": 0.09999353335620727,
+    "tracer_max": 0.10000239027552356,
+    "cooling_power": 0.0,
+    "top_flux": 0.0028783814059791467,
+    "reconstructed_energy": 366.18909738192167,
+    "nu_mean": 2.654583925499567e-05,
+    "nu_max": 0.0002504816618175025,
+    "Pr_mean": 0.7022622772211337,
+    "Re_mean": 10888.199341309237,
+    "wrms": 0.0462556756720263,
+    "max_relative_theta_departure": 0.1885824469035695,
+    "relative_density_proxy_departure": 0.23241110102181617
+  },
+  "last_plane_tracer_mean": [
+    0.10000000752964411,
+    0.09999998939687771,
+    0.09999998267818455
+  ],
+  "last_plane_tracer_rms": [
+    7.068131842377323e-07,
+    7.300425602952367e-07,
+    7.508026972937491e-07
+  ],
+  "snapshot_provenance": [
+    {
+      "time": 0.0,
+      "segment": "anelastic-B7-2342242",
+      "file": "frame_000000000.jld2"
+    },
+    {
+      "time": 10.0,
+      "segment": "anelastic-B7-2342242",
+      "file": "frame_000010000.jld2"
+    },
+    {
+      "time": 20.0,
+      "segment": "anelastic-B7-2342242",
+      "file": "frame_000020000.jld2"
+    },
+    {
+      "time": 30.0,
+      "segment": "anelastic-B7-2342242",
+      "file": "frame_000030000.jld2"
+    },
+    {
+      "time": 40.0,
+      "segment": "anelastic-B7-2342242",
+      "file": "frame_000040000.jld2"
+    },
+    {
+      "time": 50.0,
+      "segment": "anelastic-B7-cont-2350260",
+      "file": "frame_000050000.jld2"
+    },
+    {
+      "time": 60.0,
+      "segment": "anelastic-B7-cont-2350260",
+      "file": "frame_000060000.jld2"
+    },
+    {
+      "time": 70.0,
+      "segment": "anelastic-B7-cont-2351435",
+      "file": "frame_000070000.jld2"
+    },
+    {
+      "time": 80.0,
+      "segment": "anelastic-B7-cont-2351435",
+      "file": "frame_000080000.jld2"
+    },
+    {
+      "time": 90.0,
+      "segment": "anelastic-B7-cont-2352475",
+      "file": "frame_000090000.jld2"
+    },
+    {
+      "time": 100.0,
+      "segment": "anelastic-B7-cont-2353059",
+      "file": "frame_000100000.jld2"
+    },
+    {
+      "time": 110.0,
+      "segment": "anelastic-B7-cont-2353059",
+      "file": "frame_000110000.jld2"
+    },
+    {
+      "time": 120.0,
+      "segment": "anelastic-B7-cont-2353694",
+      "file": "frame_000120000.jld2"
+    },
+    {
+      "time": 130.0,
+      "segment": "anelastic-B7-cont-2353694",
+      "file": "frame_000130000.jld2"
+    },
+    {
+      "time": 140.0,
+      "segment": "anelastic-B7-cont-2354355",
+      "file": "frame_000140000.jld2"
+    },
+    {
+      "time": 150.0,
+      "segment": "anelastic-B7-cont-2355425",
+      "file": "frame_000150000.jld2"
+    },
+    {
+      "time": 160.0,
+      "segment": "anelastic-B7-cont-2355425",
+      "file": "frame_000160000.jld2"
+    },
+    {
+      "time": 170.0,
+      "segment": "anelastic-B7-cont-2356220",
+      "file": "frame_000170000.jld2"
+    },
+    {
+      "time": 180.0,
+      "segment": "anelastic-B7-cont-2356220",
+      "file": "frame_000180000.jld2"
+    },
+    {
+      "time": 190.0,
+      "segment": "anelastic-B7-cont-2357006",
+      "file": "frame_000190000.jld2"
+    },
+    {
+      "time": 200.0,
+      "segment": "anelastic-B7-cont-2359177",
+      "file": "frame_000200000.jld2"
+    },
+    {
+      "time": 210.0,
+      "segment": "anelastic-B7-cont-2359177",
+      "file": "frame_000210000.jld2"
+    },
+    {
+      "time": 220.0,
+      "segment": "anelastic-B7-cont-2360557",
+      "file": "frame_000220000.jld2"
+    },
+    {
+      "time": 230.0,
+      "segment": "anelastic-B7-cont-2360557",
+      "file": "frame_000230000.jld2"
+    },
+    {
+      "time": 240.0,
+      "segment": "anelastic-B7-cont-2361149",
+      "file": "frame_000240000.jld2"
+    },
+    {
+      "time": 250.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000250000.jld2"
+    },
+    {
+      "time": 260.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000260000.jld2"
+    },
+    {
+      "time": 270.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000270000.jld2"
+    },
+    {
+      "time": 280.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000280000.jld2"
+    },
+    {
+      "time": 290.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000290000.jld2"
+    },
+    {
+      "time": 300.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000300000.jld2"
+    },
+    {
+      "time": 310.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000310000.jld2"
+    },
+    {
+      "time": 320.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000320000.jld2"
+    },
+    {
+      "time": 330.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000330000.jld2"
+    },
+    {
+      "time": 340.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000340000.jld2"
+    },
+    {
+      "time": 350.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000350000.jld2"
+    },
+    {
+      "time": 360.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000360000.jld2"
+    },
+    {
+      "time": 370.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000370000.jld2"
+    },
+    {
+      "time": 380.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000380000.jld2"
+    },
+    {
+      "time": 390.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000390000.jld2"
+    },
+    {
+      "time": 400.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000400000.jld2"
+    },
+    {
+      "time": 410.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000410000.jld2"
+    },
+    {
+      "time": 420.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000420000.jld2"
+    },
+    {
+      "time": 430.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000430000.jld2"
+    },
+    {
+      "time": 440.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000440000.jld2"
+    },
+    {
+      "time": 450.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000450000.jld2"
+    },
+    {
+      "time": 460.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000460000.jld2"
+    },
+    {
+      "time": 470.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000470000.jld2"
+    },
+    {
+      "time": 480.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000480000.jld2"
+    },
+    {
+      "time": 490.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000490000.jld2"
+    },
+    {
+      "time": 500.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000500000.jld2"
+    },
+    {
+      "time": 510.0,
+      "segment": "anelastic-B7-cont-2363574",
+      "file": "frame_000510000.jld2"
+    },
+    {
+      "time": 520.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000520000.jld2"
+    },
+    {
+      "time": 530.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000530000.jld2"
+    },
+    {
+      "time": 540.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000540000.jld2"
+    },
+    {
+      "time": 550.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000550000.jld2"
+    },
+    {
+      "time": 560.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000560000.jld2"
+    },
+    {
+      "time": 570.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000570000.jld2"
+    },
+    {
+      "time": 580.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000580000.jld2"
+    },
+    {
+      "time": 590.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000590000.jld2"
+    },
+    {
+      "time": 600.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000600000.jld2"
+    },
+    {
+      "time": 610.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000610000.jld2"
+    },
+    {
+      "time": 620.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000620000.jld2"
+    },
+    {
+      "time": 630.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000630000.jld2"
+    },
+    {
+      "time": 640.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000640000.jld2"
+    },
+    {
+      "time": 650.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000650000.jld2"
+    },
+    {
+      "time": 660.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000660000.jld2"
+    },
+    {
+      "time": 670.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000670000.jld2"
+    },
+    {
+      "time": 680.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000680000.jld2"
+    },
+    {
+      "time": 690.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000690000.jld2"
+    },
+    {
+      "time": 700.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000700000.jld2"
+    },
+    {
+      "time": 710.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000710000.jld2"
+    },
+    {
+      "time": 720.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000720000.jld2"
+    },
+    {
+      "time": 730.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000730000.jld2"
+    },
+    {
+      "time": 740.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000740000.jld2"
+    },
+    {
+      "time": 750.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000750000.jld2"
+    },
+    {
+      "time": 760.0,
+      "segment": "anelastic-B7-cont-2390027",
+      "file": "frame_000760000.jld2"
+    }
+  ],
+  "notes": [
+    "These are different rotation cases, not a matched compressible/anelastic sign-selection comparison.",
+    "The B0 run is the nonrotating compressible calibration; the rotating compressible B7 run has not started.",
+    "The v1 anelastic segment-relative profile and energy-proxy baselines predate derived-field refresh and must not be interpreted as physical budgets.",
+    "The anelastic energy proxy is not a conserved compressible total-energy budget. Later segment source ledgers and profile drifts reset on pickup.",
+    "Raw saved vorticity, without spatial filtering; absolute tracer with fixed contrast mapping and mean/RMS printed per frame."
+  ]
+}

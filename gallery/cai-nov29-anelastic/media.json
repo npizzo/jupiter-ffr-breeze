@@ -1,0 +1,103 @@
+{
+  "status": "MEDIA_VERIFIED",
+  "full_decode_pass": true,
+  "frames": 231,
+  "duration": 23.1,
+  "saved_time_interval": 10,
+  "repeat_each_frame": 3,
+  "vorticity_limits_per_depth": [
+    7.652719497680664,
+    7.7611613273620605,
+    13.599055290222168
+  ],
+  "tracer": {
+    "center": 0.1,
+    "asinh_width": 2.508662898955692e-07,
+    "minimum": 0.04992057383060455,
+    "maximum": 0.1501130610704422,
+    "scale": "fixed absolute concentration, asinh"
+  },
+  "heights": [
+    0.20297029702970298,
+    0.5,
+    0.8960396039603961
+  ],
+  "assets": {
+    "diagnostics_segment00.csv": {
+      "bytes": 3449,
+      "sha256": "1992e5d462cb407bbb6cf805418f4db86983cc3d68fd3bb7c2044d8c91517924"
+    },
+    "diagnostics_segment01.csv": {
+      "bytes": 2486,
+      "sha256": "7ffa56252d2382803c468507a18858bb9dc2894b1b006a19a528c51be101a8f9"
+    },
+    "diagnostics_segment02.csv": {
+      "bytes": 2487,
+      "sha256": "e9c73bf8b4d69b1091649b3679bb6e5b34dfcfb3c51a62184ea53fcfeafe4681"
+    },
+    "diagnostics_segment03.csv": {
+      "bytes": 1843,
+      "sha256": "1e22d5c11ab177c3fe4e7caf6282c99944bf0d072700fdac825412e6c91e877f"
+    },
+    "diagnostics_segment04.csv": {
+      "bytes": 2491,
+      "sha256": "685179fe460e376adec0efefab577426d0e13cb48548884ddaf2f533d3781743"
+    },
+    "diagnostics_segment05.csv": {
+      "bytes": 2483,
+      "sha256": "c8e907fd11d713e5e7f7af3efa1a5c44ce38c4dcca97c2578d89c0763f58d517"
+    },
+    "diagnostics_segment06.csv": {
+      "bytes": 1845,
+      "sha256": "90c29a4eec3ce3316fb177a32e07e2dde024a21fd3b0ca45974ba47be05bcea1"
+    },
+    "diagnostics_segment07.csv": {
+      "bytes": 2486,
+      "sha256": "a6fcb8ecdac20716200cfca3b98b7495081ec0747a33ef066945fec0ac680212"
+    },
+    "diagnostics_segment08.csv": {
+      "bytes": 2481,
+      "sha256": "b4875a4b2db693a5fd17b2bcbc26edbb0abff02ddf8b7d3ac0329d08b4c3d598"
+    },
+    "diagnostics_segment09.csv": {
+      "bytes": 1847,
+      "sha256": "9e60d91abc22764ef20d27f397f81f4fca36c11aadd1eb3ec974cff4f1cc7d11"
+    },
+    "diagnostics_segment10.csv": {
+      "bytes": 2490,
+      "sha256": "8dcdf0b74c156f4745e7be0f89f0539085263e9a31ce72881026efd550b1a68d"
+    },
+    "diagnostics_segment11.csv": {
+      "bytes": 2487,
+      "sha256": "b6ebd8a0c405c2d279b42fbb6fb6711f2a9d069ddae519dc4a3c39e77386a1a9"
+    },
+    "diagnostics_segment12.csv": {
+      "bytes": 1842,
+      "sha256": "4f03116f437f6e88ded9b371f122958b6f36847dd48a993c0c5f1c4a830195e6"
+    },
+    "diagnostics_segment13.csv": {
+      "bytes": 18512,
+      "sha256": "74e0119862f54ee686a27a9b99efded80e88e1670fa40fcd6e3e126e5fd895fe"
+    },
+    "diagnostics_segment14.csv": {
+      "bytes": 17248,
+      "sha256": "b728380a93933b6cb1018d449a1407853a2a6e0ff0660be30455933589299640"
+    },
+    "final.jpg": {
+      "bytes": 415730,
+      "sha256": "5f1febacd87153929fb3f06bffbd3d78f3c61794a64e5e10c36956a2379d070c"
+    },
+    "metadata.toml": {
+      "bytes": 2789,
+      "sha256": "7f42c76b3f742f7112379a1e3635173c30894a8bd64fab523933ca15629e3c88"
+    },
+    "summary.json": {
+      "bytes": 11810,
+      "sha256": "a8e0e4a3bc48a7610da49c934a69662f45c119a43c711c44d4d13f5a3ee7c9d7"
+    },
+    "vorticity_tracer.mp4": {
+      "bytes": 6948774,
+      "sha256": "a2cf676fac4317b7d93a46bfe0c6c209e707c69447f96d82561b6216b7319b6c"
+    }
+  }
+}
