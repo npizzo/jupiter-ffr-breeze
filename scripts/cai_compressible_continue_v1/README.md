@@ -1,0 +1,9 @@
+# Cai compressible automatic continuation
+
+Authorized28November2026. Continue B0 from its native t274.8874333341239 checkpoint to3000. After normal wall stops, checkpoint and submit one dependent successor. If B0 passes the unchanged scientific calibration criteria, start B7 from its original rest initialization and continue to5000 across allocations. No unbounded integration, no restart after numerical guards, no duplicate start submission. Existing anelastic continuation to5000 remains unchanged.
+
+Physical model, B0/B7 configuration files, resolution512x512x101, heat input, transport, time-step controls and stopping guards are unchanged from cai2022_benchmark_v2. After pickup refresh derived fields before diagnostic initialization. Segment energy/source ledgers and temperature-profile drift reset at each restart and are labeled as such. Native conserved energy and momentum are restored from checkpoints, with saved timestep. Live scheduler deadline supplies a1200s checkpoint margin. GPU jobs request4–24h A100/H10080GB allocations.
+
+Real driver preflight parses every Julia file, exercises moving closed-energy, constitutive transport, continuous/restarted and fresh/continued output paths for both cases. CPU/GPU restart equality is tested. Fingerprints bind driver/model/controllers/assessment/config/batch files, Julia and pinned Breeze/Oceananigans sources. GPU-specific checks run before the full-grid continuation. No active source or dependency is modified.
+
+After B0 reaches3000, aggregate diagnostics and late frames across every segment, rather than assessing the last short segment alone. Exact overlap timestamps use the newer segment; budget fields retain segment-local meaning. The existing acceptance thresholds are unchanged. The aggregate assembly/controller rejection logic are exercised on synthetic fixtures on Unity in preflight. Numerical failure stops the chain; wall-limit checkpoints continue.
