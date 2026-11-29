@@ -1,0 +1,47 @@
+{
+  "status": "MEDIA_VERIFIED",
+  "full_decode_pass": true,
+  "frames": 99,
+  "duration": 9.9,
+  "saved_time_interval": 2,
+  "repeat_each_frame": 3,
+  "vorticity_limits_per_depth": [
+    12.332327842712402,
+    17.18338394165039,
+    26.171560287475586
+  ],
+  "tracer": {
+    "center": 0.1,
+    "asinh_width": 1.916509010756198e-06,
+    "minimum": 0.0997505933046341,
+    "maximum": 0.10026087611913681,
+    "scale": "fixed absolute concentration, asinh"
+  },
+  "heights": [
+    0.20297029702970298,
+    0.5,
+    0.8960396039603961
+  ],
+  "assets": {
+    "diagnostics_segment00.csv": {
+      "bytes": 19959,
+      "sha256": "eb4ff8b0231f301054e4982df4565f379c9db5819d4426aa76e71b47fd590ba4"
+    },
+    "final.jpg": {
+      "bytes": 596250,
+      "sha256": "fa812abaa9d3937ef60ca4e706f128dc0c13e7012d50020e141c2475538d02c6"
+    },
+    "metadata.toml": {
+      "bytes": 2088,
+      "sha256": "fb098d411536be3ff159c06871f86c0a8584df67ed97684ce29ec30371c05e1d"
+    },
+    "summary.json": {
+      "bytes": 5921,
+      "sha256": "36bd594c7ade77e98e99e91e2b5df3685fad95b70c4ac7825d010dbf16c02450"
+    },
+    "vorticity_tracer.mp4": {
+      "bytes": 3375699,
+      "sha256": "893381e0de2608928edcd8e4da5ce902f513900034ddbc29bed23b4d92587537"
+    }
+  }
+}

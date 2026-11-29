@@ -1,0 +1,240 @@
+{
+  "status": "COMPLETED_RESOLUTION_TEST",
+  "case": "coarse-native",
+  "title": "B0 resolution test \u00b7 coarse-native \u00b7 nonrotating compressible total energy",
+  "start_time": 400,
+  "movie_time_end": 464.0,
+  "target_time": 464,
+  "grid": [
+    256,
+    256,
+    101
+  ],
+  "heights": [
+    0.20297029702970298,
+    0.5,
+    0.8960396039603961
+  ],
+  "time_units": "nondimensional H / top isothermal sound speed",
+  "vorticity_quantity": "zeta H/c_top; f=0",
+  "native_last": {
+    "time": 464.0,
+    "iteration": 14176.0,
+    "dt": 0.004684597723001109,
+    "wall_seconds": 2275.775151014328,
+    "kinetic_energy": 0.19844756777842068,
+    "energy_proxy": 362.8693492260723,
+    "external_power": -0.016844919666338873,
+    "cumulative_heat": -1.2305571085270126,
+    "energy_defect": -3.3437016688786514e-07,
+    "defect_over_bottom_heat": -3.265333661014308e-07,
+    "max_mach": 0.2377962555573023,
+    "mass_rms_mach": 0.043477819790446286,
+    "volume_mach_gt03": 0.0,
+    "volume_mach_gt1": 0.0,
+    "min_density": 0.7546260293276865,
+    "min_temperature": 1.0166760629012448,
+    "mass_error": 0.0,
+    "constraint": 0.0,
+    "profile_drift": 0.012117010073885881,
+    "min_mean_N2": -22.84056523805461,
+    "urms_conv": 0.09678884542569967,
+    "fluctuation_rms_conv": 0.09325546046540746,
+    "depthmean_ke": 0.00034205694226146783,
+    "zonal_depthmean_ke": 2.6543272984276026e-05,
+    "tracer_min": 0.09979982856109888,
+    "tracer_max": 0.10025680662198495,
+    "cooling_power": 0.0,
+    "top_flux": 0.0020528074791461796,
+    "reconstructed_energy": 362.8693492260723,
+    "reconstruction_minus_native": 0.0,
+    "nu_mean": 3.268309749383754e-05,
+    "nu_max": 0.00024386950518287502,
+    "Pr_mean": 0.9135807966239209,
+    "Re_mean": 3341.6787734650475,
+    "wrms": 0.05815572365347416
+  },
+  "last_plane_tracer_mean": [
+    0.10000010774513157,
+    0.10000022696658561,
+    0.09999965346617046
+  ],
+  "last_plane_tracer_rms": [
+    5.356426637645988e-06,
+    6.984898777623412e-06,
+    1.0580125059250706e-05
+  ],
+  "snapshot_provenance": [
+    {
+      "time": 400.0,
+      "segment": "coarse-native",
+      "file": "frame_000400000.jld2"
+    },
+    {
+      "time": 402.0,
+      "segment": "coarse-native",
+      "file": "frame_000402000.jld2"
+    },
+    {
+      "time": 404.0,
+      "segment": "coarse-native",
+      "file": "frame_000404000.jld2"
+    },
+    {
+      "time": 406.0,
+      "segment": "coarse-native",
+      "file": "frame_000406000.jld2"
+    },
+    {
+      "time": 408.0,
+      "segment": "coarse-native",
+      "file": "frame_000408000.jld2"
+    },
+    {
+      "time": 410.0,
+      "segment": "coarse-native",
+      "file": "frame_000410000.jld2"
+    },
+    {
+      "time": 412.0,
+      "segment": "coarse-native",
+      "file": "frame_000412000.jld2"
+    },
+    {
+      "time": 414.0,
+      "segment": "coarse-native",
+      "file": "frame_000414000.jld2"
+    },
+    {
+      "time": 416.0,
+      "segment": "coarse-native",
+      "file": "frame_000416000.jld2"
+    },
+    {
+      "time": 418.0,
+      "segment": "coarse-native",
+      "file": "frame_000418000.jld2"
+    },
+    {
+      "time": 420.0,
+      "segment": "coarse-native",
+      "file": "frame_000420000.jld2"
+    },
+    {
+      "time": 422.0,
+      "segment": "coarse-native",
+      "file": "frame_000422000.jld2"
+    },
+    {
+      "time": 424.0,
+      "segment": "coarse-native",
+      "file": "frame_000424000.jld2"
+    },
+    {
+      "time": 426.0,
+      "segment": "coarse-native",
+      "file": "frame_000426000.jld2"
+    },
+    {
+      "time": 428.0,
+      "segment": "coarse-native",
+      "file": "frame_000428000.jld2"
+    },
+    {
+      "time": 430.0,
+      "segment": "coarse-native",
+      "file": "frame_000430000.jld2"
+    },
+    {
+      "time": 432.0,
+      "segment": "coarse-native",
+      "file": "frame_000432000.jld2"
+    },
+    {
+      "time": 434.0,
+      "segment": "coarse-native",
+      "file": "frame_000434000.jld2"
+    },
+    {
+      "time": 436.0,
+      "segment": "coarse-native",
+      "file": "frame_000436000.jld2"
+    },
+    {
+      "time": 438.0,
+      "segment": "coarse-native",
+      "file": "frame_000438000.jld2"
+    },
+    {
+      "time": 440.0,
+      "segment": "coarse-native",
+      "file": "frame_000440000.jld2"
+    },
+    {
+      "time": 442.0,
+      "segment": "coarse-native",
+      "file": "frame_000442000.jld2"
+    },
+    {
+      "time": 444.0,
+      "segment": "coarse-native",
+      "file": "frame_000444000.jld2"
+    },
+    {
+      "time": 446.0,
+      "segment": "coarse-native",
+      "file": "frame_000446000.jld2"
+    },
+    {
+      "time": 448.0,
+      "segment": "coarse-native",
+      "file": "frame_000448000.jld2"
+    },
+    {
+      "time": 450.0,
+      "segment": "coarse-native",
+      "file": "frame_000450000.jld2"
+    },
+    {
+      "time": 452.0,
+      "segment": "coarse-native",
+      "file": "frame_000452000.jld2"
+    },
+    {
+      "time": 454.0,
+      "segment": "coarse-native",
+      "file": "frame_000454000.jld2"
+    },
+    {
+      "time": 456.0,
+      "segment": "coarse-native",
+      "file": "frame_000456000.jld2"
+    },
+    {
+      "time": 458.0,
+      "segment": "coarse-native",
+      "file": "frame_000458000.jld2"
+    },
+    {
+      "time": 460.0,
+      "segment": "coarse-native",
+      "file": "frame_000460000.jld2"
+    },
+    {
+      "time": 462.0,
+      "segment": "coarse-native",
+      "file": "frame_000462000.jld2"
+    },
+    {
+      "time": 464.0,
+      "segment": "coarse-native",
+      "file": "frame_000464000.jld2"
+    }
+  ],
+  "notes": [
+    "Nonrotating B0 resolution test; no cyclonic or anticyclonic convention when f=0.",
+    "Starts from preserved t400 checkpoint; coarse cases conservatively restrict all prognostic fields.",
+    "Compare statistical windows416\u2013464; first16units discarded for adjustment.",
+    "Fixed absolute-concentration contrast, no clipping or framewise normalization."
+  ]
+}
