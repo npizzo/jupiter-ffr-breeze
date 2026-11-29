@@ -1,0 +1,301 @@
+{
+  "status": "PARTIAL_CONTINUING",
+  "case": "compressible-b0",
+  "title": "Cai B0 \u00b7 nonrotating compressible \u00b7 total energy",
+  "start_time": 0,
+  "movie_time_end": 440.0,
+  "target_time": 3000,
+  "grid": [
+    512,
+    512,
+    101
+  ],
+  "heights": [
+    0.20297029702970298,
+    0.5,
+    0.8960396039603961
+  ],
+  "time_units": "nondimensional H / top isothermal sound speed",
+  "vorticity_quantity": "zeta H/c_top; f=0",
+  "native_last": {
+    "time": 440.0,
+    "iteration": 207023.0,
+    "dt": 0.0031116105837281113,
+    "wall_seconds": 42377.20629405975,
+    "kinetic_energy": 0.2215095349923026,
+    "energy_proxy": 363.2407777158732,
+    "external_power": -0.019493223291119105,
+    "cumulative_heat": -4.929002324012157,
+    "energy_defect": -1.3615180760595536e-06,
+    "defect_over_bottom_heat": -5.153749437250357e-07,
+    "max_mach": 0.2874412706698654,
+    "mass_rms_mach": 0.04618096763485478,
+    "volume_mach_gt03": 0.0,
+    "volume_mach_gt1": 0.0,
+    "min_density": 0.7340342643502746,
+    "min_temperature": 1.010470872603328,
+    "mass_error": 0.0,
+    "constraint": 0.0,
+    "profile_drift": 0.04735164203097064,
+    "min_mean_N2": -23.8385270875821,
+    "urms_conv": 0.10308757044803644,
+    "fluctuation_rms_conv": 0.09931542063039107,
+    "depthmean_ke": 0.0003891174424352034,
+    "zonal_depthmean_ke": 3.805402979552674e-05,
+    "tracer_min": 0.09974460798514889,
+    "tracer_max": 0.10029232416227911,
+    "cooling_power": 0.0,
+    "top_flux": 0.002218326455694944,
+    "reconstructed_energy": 363.24077771587326,
+    "reconstruction_minus_native": 5.684341886080802e-14,
+    "nu_mean": 2.1986476302774253e-05,
+    "nu_max": 0.00016418664244673798,
+    "Pr_mean": 0.6154430518272394,
+    "Re_mean": 5496.351053581566,
+    "wrms": 0.06330723926336412
+  },
+  "last_plane_tracer_mean": [
+    0.10000005795893685,
+    0.10000004876218327,
+    0.09999974696452796
+  ],
+  "last_plane_tracer_rms": [
+    5.492290497075363e-06,
+    7.848700147312289e-06,
+    1.3124228270841259e-05
+  ],
+  "snapshot_provenance": [
+    {
+      "time": 0.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000000000.jld2"
+    },
+    {
+      "time": 10.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000010000.jld2"
+    },
+    {
+      "time": 20.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000020000.jld2"
+    },
+    {
+      "time": 30.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000030000.jld2"
+    },
+    {
+      "time": 40.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000040000.jld2"
+    },
+    {
+      "time": 50.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000050000.jld2"
+    },
+    {
+      "time": 60.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000060000.jld2"
+    },
+    {
+      "time": 70.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000070000.jld2"
+    },
+    {
+      "time": 80.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000080000.jld2"
+    },
+    {
+      "time": 90.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000090000.jld2"
+    },
+    {
+      "time": 100.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000100000.jld2"
+    },
+    {
+      "time": 110.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000110000.jld2"
+    },
+    {
+      "time": 120.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000120000.jld2"
+    },
+    {
+      "time": 130.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000130000.jld2"
+    },
+    {
+      "time": 140.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000140000.jld2"
+    },
+    {
+      "time": 150.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000150000.jld2"
+    },
+    {
+      "time": 160.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000160000.jld2"
+    },
+    {
+      "time": 170.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000170000.jld2"
+    },
+    {
+      "time": 180.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000180000.jld2"
+    },
+    {
+      "time": 190.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000190000.jld2"
+    },
+    {
+      "time": 200.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000200000.jld2"
+    },
+    {
+      "time": 210.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000210000.jld2"
+    },
+    {
+      "time": 220.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000220000.jld2"
+    },
+    {
+      "time": 230.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000230000.jld2"
+    },
+    {
+      "time": 240.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000240000.jld2"
+    },
+    {
+      "time": 250.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000250000.jld2"
+    },
+    {
+      "time": 260.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000260000.jld2"
+    },
+    {
+      "time": 270.0,
+      "segment": "run-B0-2329052",
+      "file": "frame_000270000.jld2"
+    },
+    {
+      "time": 280.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000280000.jld2"
+    },
+    {
+      "time": 290.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000290000.jld2"
+    },
+    {
+      "time": 300.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000300000.jld2"
+    },
+    {
+      "time": 310.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000310000.jld2"
+    },
+    {
+      "time": 320.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000320000.jld2"
+    },
+    {
+      "time": 330.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000330000.jld2"
+    },
+    {
+      "time": 340.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000340000.jld2"
+    },
+    {
+      "time": 350.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000350000.jld2"
+    },
+    {
+      "time": 360.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000360000.jld2"
+    },
+    {
+      "time": 370.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000370000.jld2"
+    },
+    {
+      "time": 380.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000380000.jld2"
+    },
+    {
+      "time": 390.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000390000.jld2"
+    },
+    {
+      "time": 400.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000400000.jld2"
+    },
+    {
+      "time": 410.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000410000.jld2"
+    },
+    {
+      "time": 420.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000420000.jld2"
+    },
+    {
+      "time": 430.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000430000.jld2"
+    },
+    {
+      "time": 440.0,
+      "segment": "compressible-B0-cont-2389163",
+      "file": "frame_000440000.jld2"
+    }
+  ],
+  "notes": [
+    "These are different rotation cases, not a matched compressible/anelastic sign-selection comparison.",
+    "The B0 run is the nonrotating compressible calibration; the rotating compressible B7 run has not started.",
+    "The v1 anelastic segment-relative profile and energy-proxy baselines predate derived-field refresh and must not be interpreted as physical budgets.",
+    "The anelastic energy proxy is not a conserved compressible total-energy budget. Later segment source ledgers and profile drifts reset on pickup.",
+    "Raw saved vorticity, without spatial filtering; absolute tracer with fixed contrast mapping and mean/RMS printed per frame."
+  ]
+}
