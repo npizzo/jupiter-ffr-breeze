@@ -1,0 +1,87 @@
+{
+  "status": "THIRTY_MINUTE_VALIDATION_COMPLETE",
+  "exact_author_input": false,
+  "grid": [
+    768,
+    768,
+    256
+  ],
+  "physical_duration_seconds": 1800.0,
+  "heights_m": [
+    -40556.640625,
+    7783.203125,
+    50263.671875
+  ],
+  "initial": {
+    "time": 0.0,
+    "max_w": 3.801010114937356e-14,
+    "max_u": 184.95623678699997,
+    "mass_flux_divergence_relative": 9.020486261059224e-17,
+    "min_temperature": 111.63976634540398,
+    "diagnostic_energy": 1.7800431584650495e+28,
+    "sponge_power": 1.0622930949696333e+18,
+    "horizontal_ke": 1.8606678247641973e+25,
+    "vertical_ke": 2.1597349210774354e-10,
+    "max_mach": 0.24194470475328078,
+    "max_relative_theta_departure": 0.03770193379370734,
+    "zeta_min_centre": -3.217798879670152e-05,
+    "zeta_max_centre": 3.555653269253702e-05,
+    "core_ellipse_circulation": 3511786476.074439,
+    "tracer_min": 0.10021416500945367,
+    "tracer_max": 0.8997858349905464
+  },
+  "final": {
+    "time": 1800.0,
+    "max_w": 0.02059774143062713,
+    "max_u": 184.953348178226,
+    "mass_flux_divergence_relative": 7.195230822756477e-13,
+    "min_temperature": 111.63903735895018,
+    "diagnostic_energy": 1.7800433446186665e+28,
+    "sponge_power": 1.006757340770308e+18,
+    "horizontal_ke": 1.8606678142546893e+25,
+    "vertical_ke": 12651793038328.352,
+    "max_mach": 0.24194413439464554,
+    "max_relative_theta_departure": 0.03769572334217053,
+    "zeta_min_centre": -3.3129995840469624e-05,
+    "zeta_max_centre": 3.6957991133991684e-05,
+    "core_ellipse_circulation": 3509718272.3245697,
+    "tracer_min": 0.09999349210255674,
+    "tracer_max": 0.9000063576266819
+  },
+  "maximum_recorded_vertical_speed": 0.02059774143062713,
+  "maximum_recorded_mass_constraint": 7.195230822756477e-13,
+  "core_circulation_retention_by_depth": [
+    1.000001517582867,
+    1.0000015254492884,
+    1.000000394486473
+  ],
+  "peak_vorticity_retention_by_depth": [
+    1.0002668179610519,
+    1.0001371332591449,
+    1.0000764807216376
+  ],
+  "maximum_core_vertical_speed_by_depth": [
+    0.002971465000882745,
+    0.0011728652752935886,
+    0.000471969397040084
+  ],
+  "restart": {
+    "physical_duration_seconds": 1800.0,
+    "status": "PASS",
+    "physical_fidelity": "Documented stable reconstruction, not exact author input. Thirty-minute evolution and restart validation only; no long-run release.",
+    "old_checkpoint_used": false,
+    "field_errors": {
+      "\u03c1q\u1d5b": 0.0,
+      "dye": 0.0,
+      "\u03c1w": 0.0,
+      "\u03c1\u03b8": 0.0,
+      "\u03c1u": 0.0,
+      "\u03c1v": 0.0
+    }
+  },
+  "limits": [
+    "Thirty minutes tests prompt adjustment, not long-term persistence.",
+    "Circulation is through fixed initial core ellipses, with prescribed background shear subtracted; not a tracked-vortex budget.",
+    "All physical reconstruction changes are retained in the frozen source/profile audit."
+  ]
+}

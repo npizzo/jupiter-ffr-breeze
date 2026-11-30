@@ -1,0 +1,33 @@
+{
+  "status": "MEDIA_VERIFIED",
+  "frames": 192,
+  "duration_seconds": 16.0,
+  "saved_times": [
+    0.0,
+    120.0,
+    240.0,
+    360.0,
+    480.0,
+    600.0,
+    720.0,
+    840.0,
+    960.0,
+    1080.0,
+    1200.0,
+    1320.0,
+    1440.0,
+    1560.0,
+    1680.0,
+    1800.0
+  ],
+  "frame_repetition": 12,
+  "interpolation": false,
+  "shared_vorticity_limit": 0.30000001192092896,
+  "tracer_range": [
+    0,
+    1
+  ],
+  "tracer_center": 0.5,
+  "tracer_asinh_width": 0.01,
+  "movie_sha256": "5d8f12080bd8e61acf27d3443cb4abb417d368b3ff8ff353a6d954cfb4436ead"
+}

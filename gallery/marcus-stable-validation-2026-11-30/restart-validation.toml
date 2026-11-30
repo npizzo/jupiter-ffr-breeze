@@ -1,0 +1,12 @@
+physical_duration_seconds = 1800.0
+status = "PASS"
+physical_fidelity = "Documented stable reconstruction, not exact author input. Thirty-minute evolution and restart validation only; no long-run release."
+old_checkpoint_used = false
+
+[field_errors]
+"ρqᵛ" = 0.0
+dye = 0.0
+"ρw" = 0.0
+"ρθ" = 0.0
+"ρu" = 0.0
+"ρv" = 0.0

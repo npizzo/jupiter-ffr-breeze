@@ -1,0 +1,7 @@
+model_summary_bytes = 46414169502
+minimum_core_N2_s2 = 1.1667345727560676e-6
+status = "PASS"
+long_run_released = false
+reason = "Initial static stability screen passed"
+tolerance_s2 = 1.0e-8
+negative_core_fraction = 0.0

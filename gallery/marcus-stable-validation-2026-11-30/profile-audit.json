@@ -1,0 +1,74 @@
+{
+  "status": "STATIC_BOUND_PASS",
+  "gpu_release": false,
+  "exact_author_input": false,
+  "optimization_success": true,
+  "iterations": 64,
+  "objective": 139.93346913997055,
+  "method": "Nonnegative cubic B-spline delta N2, minimum integral(delta N2^2+(5km)^4 delta N2_second_derivative^2), constraints on 768x256, 768x1024 and 1536x1024 grids. Includes production-grid robustness; does not claim all background correction is a resolved physical necessity.",
+  "positive_margin_s2": 1e-07,
+  "certificate": {
+    "768_256": {
+      "minimum_proven_core_N2_lower_bound": 1.1667345727520465e-06,
+      "minimum_bound_height_m": -27373.046875,
+      "max_theta_center_over_below": 1.0370528982744789,
+      "core_planes": 179,
+      "core_cells": 380518,
+      "method": "Conservative full-core bound from per-height max(Fminus/Fplus) and min(Fplus); not the exact minimum."
+    },
+    "768_1024": {
+      "minimum_proven_core_N2_lower_bound": 1.0990805218223348e-07,
+      "minimum_bound_height_m": 8698.73046875,
+      "max_theta_center_over_below": 1.0091395923296904,
+      "core_planes": 716,
+      "core_cells": 1522062,
+      "method": "Conservative full-core bound from per-height max(Fminus/Fplus) and min(Fplus); not the exact minimum."
+    },
+    "1536_1024": {
+      "minimum_proven_core_N2_lower_bound": 1.7669439812094839e-07,
+      "minimum_bound_height_m": 8698.73046875,
+      "max_theta_center_over_below": 1.0091395923296904,
+      "core_planes": 716,
+      "core_cells": 6089100,
+      "method": "Conservative full-core bound from per-height max(Fminus/Fplus) and min(Fplus); not the exact minimum."
+    }
+  },
+  "maximum_delta_N2": 3.4751857075024135e-06,
+  "maximum_delta_N2_height_m": -33650.0,
+  "maximum_theta_change_K": 1.0928272424762326,
+  "maximum_T_change_K": 1.4574695367635968,
+  "maximum_relative_pressure_change": 0.01861677075289192,
+  "maximum_relative_density_change": 0.01248190987632003,
+  "published_profile_residuals": {
+    "T": {
+      "rms": 3.791196461702326,
+      "weighted_rms": 0.4677630198112148,
+      "weighted_max": 1.2103199050694997
+    },
+    "z": {
+      "rms": 1331.1403508450217,
+      "weighted_rms": 0.3724850102584019,
+      "weighted_max": 0.6310210349978644
+    },
+    "rho": {
+      "rms": 0.01395403767252403,
+      "weighted_rms": 0.15996295508979627,
+      "weighted_max": 0.34121478657785637
+    },
+    "N2": {
+      "rms": 2.4270356600370648e-05,
+      "weighted_rms": 3.674705220399152,
+      "weighted_max": 12.267625009607167
+    },
+    "theta": {
+      "rms_K": 0.8006392894480907,
+      "normalization": 0.9868233896197505,
+      "normalization_unchanged": true
+    }
+  },
+  "hydrostatic_max_relative_residual": 5.105931873551148e-07,
+  "N2_identity_max_abs_residual": 1.3551077500243737e-09,
+  "reference_sha256": "a1e3c75967dcee06a4a1c3edc4eb9902a1ad7c42276d827186027186a0d8efb5",
+  "N2_panel_disagreement_remains": true,
+  "scratch_expiry_utc": "2026-12-27T14:24:16Z"
+}
