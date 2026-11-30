@@ -1,0 +1,45 @@
+Yin–Yang transport diagnosis — 2026-11-29
+
+The pinned Breeze source matches the current head of Greg Wagner's PR1103, 62cb313c24957026eaaa6ae4c8bb3b5442474488. His supplied examples use acoustic substepping; the failed decay run used explicit stepping. A method change alone is not being used as a substitute for diagnosis.
+
+CPU probe2401688 rebuilt the actual N32 model and reset theta exactly to300K, first on the initial flow and then on the t2 checkpoint's density/momentum. It did not evolve or overwrite either checkpoint. Both with and without the conservation fixer:
+- Interior mass flux identity rho_face*u = rho_u holds to~3.6e-15.
+- It fails ONLY at outgoing east/north transport faces (i=Nx+1, j=Ny+1), which are halo faces on connected panels.
+- At t2, max mass flux mismatch is0.03204517; max G(rho theta)-300G(rho) is1.98792e-4 density*K/s.
+- Away from the outgoing face rows, this tendency residual is~8e-17.
+Thus a constant specific scalar acquires a spurious edge tendency. The conservation fixer does not remove that local discrepancy.
+
+Mechanism: continuity transports the prognostic momentum. Scalar transport multiplies face density by velocity. compute_velocities! diagnoses interior velocity from momentum/density, then interpolates velocity halos independently of momentum halos. Interpolation of momentum/density is not the ratio of interpolated momentum to face density. The final east/north face used by the divergence is therefore inconsistent, while the other transport faces are interior and remain consistent.
+
+Source correction is isolated in source/Breeze-transport-fix and environment-transport-fix on Unity. After paired velocity halo reconstruction, recompute the two normal outgoing transport faces from the already-rotated momentum and face density. This changes neither the prognostic momentum interpolation nor the physical equations. Baseline sources/outputs remain untouched. A new regression checks face flux identity, constant-theta tendency, and20-step preservation with/without conservation fixing in Float32 andFloat64. CPU/GPU validation and long rerun must pass before declaring the failure resolved.
+
+Validation completed:
+- Original source: new regression gives 6 passes and 16 failures out of22 (CPU2402172). Failures include flux identity, constant-theta tendency, and20-step theta preservation, rather than test harness setup.
+- Corrected source: "Yin-Yang consistent boundary mass transport | 44 44" (CPU2402171, first testset); bothFloat32/Float64, with/without conservation fixer.
+- Actual N32 production driver: "Corrected transport driver and restart | 7 7" (CPU2402155, completed8m05s); restart discrepancy0.0, maximum theta error5.684341886080801e-13K. CPU receipt saved and fingerprinted on Unity.
+- Probe at the contaminated t2 density/momentum, after restoring uniformtheta in memory: corrected mass flux mismatch≤3.55e-15, theta tendency residual≤7.98e-17 (CPU2402100 diagnostic stage).
+- Production source quality: "Production-environment source quality | 14 pass, 1 error, 15 total". The only error is a stale explicit import of `fields` in unchanged Breeze.CompressibleEquations. Baseline source reproduces the identical14-pass/1-error result in2403319. Aqua and the other four ExplicitImports checks pass. No quality-check exception or source cleanup was added to hide this pre-existing issue.
+- Existing balanced-flow and conservation tests passed separately as2403318_0/1, because the stale-import error stopped the original sequential test harness before those files.
+- Follow-up analysis/movie pipeline passed on actual preflight output (2403467): native diagnostics, harmonic projection, checkpoint export, three-frame movie creation and full decode.
+- Full Pkg.test optional-backend QA could not resolve dependencies: test-only Reactant requires an LLVM version incompatible with production-pinned LLVM10.7.0. Production dependencies and compat entries were not changed. A separate test harness preserves production versions and runs Aqua/ExplicitImports for the loaded production modules.
+
+Reviewable patch: transport-fix.patch, containing two source edits and an automatically discovered regression test. Original baseline and bad-trajectory outputs are retained for comparison. Corrected runs must start at analytic t0, because the old checkpoints already contain spurious thermodynamic structure.
+
+Relaunch submitted2026-11-29 10:09:49EST:
+GPU2403517, six-hour V100 allocation, fresh perturbed case fromt0 to10a/U. CPU preflight receipt fingerprints verified immediately before submission; launcher must verify again on allocated GPU, then repeat the7 actual-driver validation checks onGPU before production.
+Both grid-test jobs passed, clearing the dependency. Current scheduler status is PENDING Priority. At10:12:27EST, scheduler estimated start11:30:54EST onNov29; this is not a reservation and may change. Expect roughly5GPUhours, plus startup/queue; a5h17m integration guard saves a checkpoint if the allocation cannot reacht10.
+Follow-upCPU2403526 dependsafterany:2403517 and runs native-budget/modal analysis plus a raw native-panel movie onUnity. Outputs: analysis/transport-2403517. This is analysis and evidence generation, not automatic scientific acceptance. Need compare corrected trajectory through the previous2–4a/U failure interval and review all budgets before interpreting long-time physics.
+
+Final numerical test summaries (CPU):
+Yin-Yang consistent boundary mass transport | Pass44 Total44 (Float32/Float64; fixer off/on)
+Corrected transport driver and restart | Pass7 Total7
+Yin-Yang AtmosphereModel [Float32] | Pass40 Total40
+Yin-Yang AtmosphereModel [Float64] | Pass40 Total40
+Yin-Yang conservation [SplitExplicitTimeDiscretization] | Pass3 Total3
+Yin-Yang conservation [ExplicitTimeStepping] | Pass3 Total3
+Existing tests retained their original expected values/tolerances. Grid jobs2403318_0 and_1 completed in10m03s and9m15s. Source/environment fingerprints re-verified after these tests; production sources unchanged since successful actual-driver preflight.
+GPU2403517 has not started as of10:12:27EST. No claim yet that the corrected long trajectory is validated. GPU-start validation and uniform-theta guard remain active; analysis2403526 will run afterward. The earlier long trajectory remains rejected.
+
+Update2026-11-29 12:14EST: FirstcorrectedGPU2403517stoppedafter25m02s(10:23:52–10:48:54EST), lastprogress.4a/U. GPUvalidation7/7PASS, zero restart error. Temperatureerror1.60696e-10K at.4; no thermalassertionfailure reported. Missingterminalexception/STATUSandfollowupanalysisexit0:53(no logfile) pointtoa storage/writefailure; exactGPUcause unconfirmed. Writeaccessworksagainand/workcurrentlyhas138GBfree.
+Recoveryanalysis2407921passed32s: allsavedfieldsreadable, finite; massdrift2.1227e-13, kineticchange−.133014%, axialmomentumdrift/MaU.0001157273. Fiveframe native-panelmovie generated anddecoded. Long-time behavior remains untested.
+Unchangedvalidateddriver resubmittedasGPU2408018; cleananalytic0→10a/U, sameperturbedcaseonly, sixhourallocation. Receiptverifiedagain. Slurmerrorlognowon/homeindependentallocation to preservefutureexceptionsif/workcannotwrite. Analysis/moviejob2408025runsafterward. Productionrootruns/transport-gpu-2408018; analysisrootanalysis/transport-2408018. Expected~5GPUhoursplusqueue; notyetconfirmedrunningat12:14EST.

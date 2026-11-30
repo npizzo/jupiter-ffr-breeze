@@ -1,0 +1,26 @@
+scope = "Smooth tilted solid-body equilibrium: initial full horizontal tendency = stored slow tendency minus pressure gradient, no long simulation or convergence certification; cell-center density normalization of face momentum tendency is a proxy."
+
+[[records]]
+density_relative_tendency_rms_per_TU = 3.811043456157323e-7
+panel = 1
+horizontal_acceleration_max_m_s_per_TU = 0.00700577453032546
+N = 32
+horizontal_acceleration_rms_m_s_per_TU = 0.003132208837908689
+[[records]]
+density_relative_tendency_rms_per_TU = 5.283396943066239e-7
+panel = 2
+horizontal_acceleration_max_m_s_per_TU = 0.006986595721954537
+N = 32
+horizontal_acceleration_rms_m_s_per_TU = 0.00181061697673048
+[[records]]
+density_relative_tendency_rms_per_TU = 1.1656146081999412e-7
+panel = 1
+horizontal_acceleration_max_m_s_per_TU = 0.002100274173178515
+N = 64
+horizontal_acceleration_rms_m_s_per_TU = 0.000887336392809966
+[[records]]
+density_relative_tendency_rms_per_TU = 1.4042833579416598e-7
+panel = 2
+horizontal_acceleration_max_m_s_per_TU = 0.002434215530262427
+N = 64
+horizontal_acceleration_rms_m_s_per_TU = 0.0007169563901290718

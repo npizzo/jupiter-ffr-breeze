@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-30",
+  "scope": "Spherical Yin\u2013Yang grid investigation; not Cai or Marcus/GRS validation.",
+  "runtime": {
+    "Julia": "1.12.7",
+    "Breeze_base_commit": "62cb313c24957026eaaa6ae4c8bb3b5442474488",
+    "Breeze_version": "0.15.0",
+    "Oceananigans_version": "0.117.2",
+    "Oceananigans_git_tree_sha1": "10751f2a96272e0caa66b342c2990b9885f4a21b",
+    "CUDA": "6.4.2",
+    "CUDA_runtime_compiler": "12.2",
+    "JLD2": "0.6.7"
+  },
+  "drivers": [
+    {
+      "file": "reproduction/scripts-v17-acoustic-overlap/driver.jl",
+      "executed_source_sha256": "59cd4b0d80e2ab1a8275d0f0a8d4405bd3d619cb9dbfea21945dd5dc41e9f6b2",
+      "published_source_sha256": "59cd4b0d80e2ab1a8275d0f0a8d4405bd3d619cb9dbfea21945dd5dc41e9f6b2",
+      "adaptation": "Byte-identical to executed source."
+    },
+    {
+      "file": "reproduction/scripts-v22-weno9-control/driver.jl",
+      "executed_source_sha256": "c504929ecb345dbcad990ea0570d929f6ef15344ecbe4633367bf087334f0576",
+      "published_source_sha256": "c504929ecb345dbcad990ea0570d929f6ef15344ecbe4633367bf087334f0576",
+      "adaptation": "Byte-identical to executed source."
+    },
+    {
+      "file": "reproduction/scripts-v24-horizontal-diffusion/driver.jl",
+      "executed_source_sha256": "5724a444a2b3f7b18f20caa942f30c12cca546a61a899fd66e519e63f200c8a2",
+      "published_source_sha256": "5724a444a2b3f7b18f20caa942f30c12cca546a61a899fd66e519e63f200c8a2",
+      "adaptation": "Byte-identical to executed source."
+    },
+    {
+      "file": "reproduction/scripts-v20-neutral-solid/driver.jl",
+      "executed_source_sha256": "dd8b25e7436fe6dd8bc863cb82fb20636951b3d48eafea03d018cff8755dbce1",
+      "published_source_sha256": "438207cd7f7bd17cabb7203645b68004ba37b61376376d03eb4a59b726c7bca3",
+      "adaptation": "Only frozen-driver path made relative; no equation changes."
+    }
+  ],
+  "media": [
+    {
+      "key": "diffusion-comparison",
+      "title": "Inviscid versus horizontal diffusion",
+      "file": "media/diffusion-comparison.mp4",
+      "bytes": 6670071,
+      "sha256": "e05714d2778558aa7b22bb9bd2ae68cb310b7047a00fb6211fa0c5c24742d610",
+      "caption": "Same WENO5 grid and initial state. Inviscid vorticity/tracer above; horizontal diffusion below. Three depths and identical color scales across both cases, all depths and all times. The diffusive case changes the physical equations.",
+      "poster": "figures/diffusion-comparison.png"
+    },
+    {
+      "key": "weno-comparison",
+      "title": "WENO5 versus WENO9",
+      "file": "media/weno-comparison.mp4",
+      "bytes": 8711330,
+      "sha256": "057d52ea8b0fb6611b0608ad3841688c2b3f122dabbe40dc480f2090f65162e5",
+      "caption": "WENO5 above, WENO9 below; same inviscid physical equations, grid, initial state and acoustic treatment. Identical color scales. Higher advection order did not repair panel agreement.",
+      "poster": "figures/weno-comparison.png"
+    },
+    {
+      "key": "n32",
+      "title": "Acoustic/state repair: N32",
+      "file": "media/n32.mp4",
+      "bytes": 2894473,
+      "sha256": "229db3722e9bff58d72fbd0f2a71f14ede3146215caf105772d825ea68ecd21d",
+      "caption": "Three-depth vorticity above saved tracer density c; t=0\u20133 a/U. Each individual movie has fixed scales across time/depth, but its limits may differ from other individual movies. Use the shared-scale comparisons for direct visual comparison.",
+      "poster": "figures/n32.png"
+    },
+    {
+      "key": "n64-narrow",
+      "title": "N64 with narrow overlap",
+      "file": "media/n64-narrow.mp4",
+      "bytes": 4221485,
+      "sha256": "54200f782b163ae715d8530c52fc84488f73989804a4c18f3d27bffea30a5f99",
+      "caption": "Three-depth vorticity above saved tracer density c; t=0\u20133 a/U. Each individual movie has fixed scales across time/depth, but its limits may differ from other individual movies. Use the shared-scale comparisons for direct visual comparison.",
+      "poster": "figures/n64-narrow.png"
+    },
+    {
+      "key": "n64-wide",
+      "title": "N64 with wider overlap, WENO5",
+      "file": "media/n64-wide.mp4",
+      "bytes": 4252277,
+      "sha256": "b7eb27540228168bbc5bead6cc535dfe2ddada7e633be8d5a00ff01186aba789",
+      "caption": "Three-depth vorticity above saved tracer density c; t=0\u20133 a/U. Each individual movie has fixed scales across time/depth, but its limits may differ from other individual movies. Use the shared-scale comparisons for direct visual comparison.",
+      "poster": "figures/n64-wide.png"
+    },
+    {
+      "key": "weno9",
+      "title": "N64 with wider overlap, WENO9",
+      "file": "media/weno9.mp4",
+      "bytes": 4876900,
+      "sha256": "ce8ace3f091e4e672d3e11f08120863d7274e760780bb174a253177b33a6dce4",
+      "caption": "Three-depth vorticity above saved tracer density c; t=0\u20133 a/U. Each individual movie has fixed scales across time/depth, but its limits may differ from other individual movies. Use the shared-scale comparisons for direct visual comparison.",
+      "poster": "figures/weno9.png"
+    },
+    {
+      "key": "diffusive",
+      "title": "Horizontal diffusion diagnostic",
+      "file": "media/diffusive.mp4",
+      "bytes": 2760724,
+      "sha256": "5d3b3aa82af373b6a7e8dadada3c9e3311875e6ef015f0ca8dad5063b6291e2e",
+      "caption": "Three-depth vorticity above saved tracer density c; t=0\u20133 a/U. Each individual movie has fixed scales across time/depth, but its limits may differ from other individual movies. Use the shared-scale comparisons for direct visual comparison.",
+      "poster": "figures/diffusive.png"
+    },
+    {
+      "key": "neutral",
+      "title": "Fully coupled smooth steady-flow control",
+      "file": "media/neutral.mp4",
+      "bytes": 310507,
+      "sha256": "9131ae280f051ffcd8a72443aef33342b4c123b3302fa928cca981d3139a1800",
+      "caption": "Smooth neutral tilted solid rotation; planetary rotation is zero. Velocity and pressure evolve; this is not a prescribed-velocity model. Accepted for this smooth reference only.",
+      "poster": "figures/neutral.png"
+    },
+    {
+      "key": "scalar-n32",
+      "title": "Prescribed-velocity scalar transport: N32",
+      "file": "media/scalar-n32.mp4",
+      "bytes": 302052,
+      "sha256": "b52882c2858dc642d4fa9bb5e3d40b0069870533edf7b014e4e896aca27357a6",
+      "caption": "Known tilted solid rotation, through one full revolution (2\u03c0 a/U). Three actual depths; this isolates scalar transport and does not validate evolving pressure or momentum.",
+      "poster": "figures/scalar-n32.png"
+    },
+    {
+      "key": "scalar-n64",
+      "title": "Prescribed-velocity scalar transport: N64",
+      "file": "media/scalar-n64.mp4",
+      "bytes": 269015,
+      "sha256": "a88dea3e30cdd4ada29af71b585f2f9c1a8066b1a8d2320023cf902ce4e008c7",
+      "caption": "Known tilted solid rotation, through one full revolution (2\u03c0 a/U). Three actual depths; this isolates scalar transport and does not validate evolving pressure or momentum.",
+      "poster": "figures/scalar-n64.png"
+    },
+    {
+      "key": "failed-vorticity",
+      "title": "Transport-only repair: failed trajectory",
+      "file": "media/failed-vorticity.mp4",
+      "bytes": 17483594,
+      "sha256": "09adf84fc600cc3f708394ec63d68dd1708992542ec7e9afacb4b3febd980089",
+      "caption": "FINITE DATA, FAILED SIMULATION. Job 2408018: t=0\u20135.5 a/U; NaNs occur at 5.504 a/U and the bad frame is excluded. Large artificial energy growth precedes failure. Finite frames are not evidence of physical validity.",
+      "poster": "figures/failed-vorticity.png"
+    },
+    {
+      "key": "failed-native",
+      "title": "Failed run: native-panel evidence",
+      "file": "media/failed-native.mp4",
+      "bytes": 8639565,
+      "sha256": "af40e60ee2b925769038012364e6639d7eec0e21befef1f34711fa1d39810de4",
+      "caption": "Native panel speed and density anomaly at three heights, t=0\u20135.5 a/U. Supplementary diagnostic confirming the failure is present in native fields, not only in the geographic movie.",
+      "poster": "figures/failed-native.png"
+    },
+    {
+      "key": "failed-vertical",
+      "title": "Failed run: vertical motion and density",
+      "file": "media/failed-vertical.mp4",
+      "bytes": 24245391,
+      "sha256": "a669e9481167f3456a97d3697c5395b24d620d849fdf1266a82188b1e1e8f628",
+      "caption": "Supplementary vertical-velocity/density-anomaly movie at three actual depths, t=3\u20135.5 a/U. This is a rejected trajectory, not physical instability evidence.",
+      "poster": "figures/failed-vertical.png"
+    },
+    {
+      "key": "historical-invalid-t10",
+      "title": "Historical pre-repair trajectory to 10 a/U",
+      "file": "media/historical-invalid-t10.mp4",
+      "bytes": 23012482,
+      "sha256": "d1b550e92b988bb45c8e18234281408295dcc5c65d227119fe4d3a2c7aa5c3d7",
+      "caption": "REJECTED HISTORICAL OUTPUT, before the transport repair. Combined sources include short 2375365 and long 2394711. Original rendering retained: its fixed ranges clip up to 2.27% of vorticity pixels, 3.45% of speed pixels and 5.99% of tracer pixels. This movie is context only and is not used for quantitative comparisons or validation. It is not a new accepted 10 a/U continuation."
+    }
+  ],
+  "raw_data": "Retained on Unity; not published. Current scratch workspace expiry 2026-12-27T14:24:16Z; not a permanent archive.",
+  "status": "Unresolved turbulent grid fidelity; diffusion passes preset RMS screen but is not accepted for production. No new long continuation released."
+}

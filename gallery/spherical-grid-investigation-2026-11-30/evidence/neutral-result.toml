@@ -1,0 +1,21 @@
+status = "COMPLETE"
+scope = "Fully coupled exact steady solid rotation: N64 H5 O6, R1e6m depth1e4m U10m/s tilted45deg, nonrotating planet, isentropic pressure balance with uniformtheta300K, no forcing or physical diffusion; same repaired solver and dt20. Native point-L2 retains redundant overlap; not an owned-volume norm. No extension of the turbulent research run."
+mass_relative_error = 1.1102230246251565e-15
+wall_seconds = 1155.167450614
+
+[checks]
+completed_3TU = true
+velocity_L2_under_1percent = true
+theta_under_1e6K = true
+velocity_max_under_0p5m_s = true
+mass = true
+energy_change_under_1percent = true
+
+[final_error]
+theta_max_error_K = 9.43600753089413e-12
+velocity_max_error_m_s = 0.09312048181164023
+rho_relative_max_error = 5.958532854011267e-6
+max_abs_w_m_s = 0.0007327334091100048
+time_aU = 3.0
+velocity_relative_point_L2 = 0.004439883396931361
+density_min = 0.4669682738595188

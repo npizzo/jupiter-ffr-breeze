@@ -1,0 +1,341 @@
+{
+  "status": "FAILED_RUN_VALID_PREFIX_REVIEW",
+  "source": "SPHERE_ROOT/runs/transport-gpu-2408018/data/decay",
+  "time_range_aU": [
+    0.0,
+    5.5
+  ],
+  "failure_time_aU": 5.504,
+  "excluded_maps": [
+    {
+      "time_s": 550400.0,
+      "bad_fields": [
+        "u",
+        "v",
+        "w",
+        "c",
+        "rho",
+        "theta"
+      ],
+      "id": 275200,
+      "after_first_bad": false
+    }
+  ],
+  "native_nonfinite_checkpoint_records": [
+    {
+      "panel": 1,
+      "nonpositive_density_cells": 0,
+      "time_aU": 5.504,
+      "nonfinite_density_cells": 31008,
+      "finite": false
+    },
+    {
+      "panel": 2,
+      "nonpositive_density_cells": 0,
+      "time_aU": 5.504,
+      "nonfinite_density_cells": 31008,
+      "finite": false
+    }
+  ],
+  "last_finite_native_checkpoints": [
+    {
+      "theta_error_K": 1.0536496120039374e-09,
+      "nonpositive_density_cells": 0,
+      "w_max_core": 1.7463870692934516,
+      "nonfinite_density_cells": 0,
+      "max_horizontal_speed": 156.77205276043352,
+      "finite": true,
+      "max_w_index": [
+        30,
+        1,
+        3
+      ],
+      "speed_max_core": 156.77205276043352,
+      "panel": 1,
+      "max_vertical_advective_CFL_proxy": 0.006447913865483993,
+      "min_density_index": [
+        61,
+        24,
+        8
+      ],
+      "max_abs_w": 4.0299461659274955,
+      "time_aU": 5.4,
+      "rho_max": 2.0193483860359414,
+      "rho_min": 0.2784353727048473,
+      "max_speed_index": [
+        13,
+        13,
+        1
+      ]
+    },
+    {
+      "theta_error_K": 1.1420979717513546e-09,
+      "nonpositive_density_cells": 0,
+      "w_max_core": 1.9902294815715837,
+      "nonfinite_density_cells": 0,
+      "max_horizontal_speed": 355.05050075122307,
+      "finite": true,
+      "max_w_index": [
+        35,
+        1,
+        3
+      ],
+      "speed_max_core": 154.42782687993133,
+      "panel": 2,
+      "max_vertical_advective_CFL_proxy": 0.008095647498808868,
+      "min_density_index": [
+        32,
+        1,
+        8
+      ],
+      "max_abs_w": 5.059779686755543,
+      "time_aU": 5.4,
+      "rho_max": 1.6718291465572643,
+      "rho_min": 0.19054454013348326,
+      "max_speed_index": [
+        32,
+        1,
+        3
+      ]
+    },
+    {
+      "theta_error_K": 1.0692247087717988e-09,
+      "nonpositive_density_cells": 0,
+      "w_max_core": 1.804252275796005,
+      "nonfinite_density_cells": 0,
+      "max_horizontal_speed": 541.1958267673558,
+      "finite": true,
+      "max_w_index": [
+        28,
+        1,
+        4
+      ],
+      "speed_max_core": 144.45976234714905,
+      "panel": 1,
+      "max_vertical_advective_CFL_proxy": 0.016136348052632917,
+      "min_density_index": [
+        19,
+        1,
+        8
+      ],
+      "max_abs_w": 10.085217532895573,
+      "time_aU": 5.5,
+      "rho_max": 1.677867825487317,
+      "rho_min": 0.09881309370498757,
+      "max_speed_index": [
+        19,
+        1,
+        7
+      ]
+    },
+    {
+      "theta_error_K": 1.1152678780490533e-09,
+      "nonpositive_density_cells": 0,
+      "w_max_core": 1.58608919497695,
+      "nonfinite_density_cells": 0,
+      "max_horizontal_speed": 184.0497578487191,
+      "finite": true,
+      "max_w_index": [
+        40,
+        1,
+        6
+      ],
+      "speed_max_core": 184.0497578487191,
+      "panel": 2,
+      "max_vertical_advective_CFL_proxy": 0.0060044099842705995,
+      "min_density_index": [
+        16,
+        6,
+        8
+      ],
+      "max_abs_w": 3.752756240169125,
+      "time_aU": 5.5,
+      "rho_max": 1.7123758944863214,
+      "rho_min": 0.21579149303704995,
+      "max_speed_index": [
+        83,
+        23,
+        6
+      ]
+    }
+  ],
+  "selected_times": [
+    {
+      "time_aU": 0.0,
+      "max_horizontal_speed": 20.104750168684877,
+      "max_abs_w": 0.0,
+      "minimum_density": 0.46580102127059214,
+      "maximum_density": 1.1044573601480783,
+      "theta_max_error_K": 1.7053025658242404e-13,
+      "vertical_advective_CFL_cell_center_proxy": 0.0,
+      "K_over_initial": 1.0,
+      "vertical_KE_fraction": 0.0,
+      "degree2_fraction": 1.1991726309673634e-08,
+      "barotropic_horizontal_energy_fraction": 0.9999530031572832
+    },
+    {
+      "time_aU": 1.0,
+      "max_horizontal_speed": 21.671720225716424,
+      "max_abs_w": 0.1853380087236892,
+      "minimum_density": 0.46582104701335336,
+      "maximum_density": 1.1043463417017658,
+      "theta_max_error_K": 4.5002934712101705e-10,
+      "vertical_advective_CFL_cell_center_proxy": 0.0002965408139579027,
+      "K_over_initial": 0.9947423086901592,
+      "vertical_KE_fraction": 3.3303050102452587e-06,
+      "degree2_fraction": 0.05865632931200284,
+      "barotropic_horizontal_energy_fraction": 0.9985037112914589
+    },
+    {
+      "time_aU": 2.0,
+      "max_horizontal_speed": 23.879713194890357,
+      "max_abs_w": 0.374443726147888,
+      "minimum_density": 0.4629158966316331,
+      "maximum_density": 1.1105734687027795,
+      "theta_max_error_K": 1.017042450257577e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.0005991099618366208,
+      "K_over_initial": 0.9679323079825684,
+      "vertical_KE_fraction": 2.1511790510736475e-05,
+      "degree2_fraction": 0.19932327698898367,
+      "barotropic_horizontal_energy_fraction": 0.9826937841203559
+    },
+    {
+      "time_aU": 3.0,
+      "max_horizontal_speed": 77.67204993713443,
+      "max_abs_w": 1.3842026223885036,
+      "minimum_density": 0.3407927476852413,
+      "maximum_density": 1.3262025287955266,
+      "theta_max_error_K": 1.3013732313993387e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.002214724195821606,
+      "K_over_initial": 4.373411030672829,
+      "vertical_KE_fraction": 0.00013599265490975857,
+      "degree2_fraction": 0.06186864723847795,
+      "barotropic_horizontal_energy_fraction": 0.9880815690114215
+    },
+    {
+      "time_aU": 4.0,
+      "max_horizontal_speed": 120.85365551051976,
+      "max_abs_w": 1.8959454783647613,
+      "minimum_density": 0.26051414510268817,
+      "maximum_density": 1.72191449165422,
+      "theta_max_error_K": 1.2731220522255171e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.003033512765383618,
+      "K_over_initial": 14.080934070112285,
+      "vertical_KE_fraction": 8.348721968477834e-05,
+      "degree2_fraction": 0.01646298586513758,
+      "barotropic_horizontal_energy_fraction": 0.9963014294673012
+    },
+    {
+      "time_aU": 5.0,
+      "max_horizontal_speed": 156.6344332738779,
+      "max_abs_w": 1.8647439921981546,
+      "minimum_density": 0.2633341259290192,
+      "maximum_density": 1.7884970423274242,
+      "theta_max_error_K": 1.1371525943104643e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.0029835903875170475,
+      "K_over_initial": 20.577378410216912,
+      "vertical_KE_fraction": 4.290065066113528e-05,
+      "degree2_fraction": 0.012235403123957291,
+      "barotropic_horizontal_energy_fraction": 0.9985621872734987
+    },
+    {
+      "time_aU": 5.4,
+      "max_horizontal_speed": 171.65941921726656,
+      "max_abs_w": 1.7409272169535637,
+      "minimum_density": 0.2757676741973775,
+      "maximum_density": 2.0193483860359414,
+      "theta_max_error_K": 1.0536496120039374e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.002785483547125702,
+      "K_over_initial": 24.533865745762398,
+      "vertical_KE_fraction": 3.5883433604023816e-05,
+      "degree2_fraction": 0.01663777151538872,
+      "barotropic_horizontal_energy_fraction": 0.9982343555088866
+    },
+    {
+      "time_aU": 5.5,
+      "max_horizontal_speed": 215.28554976213678,
+      "max_abs_w": 1.7765848873884909,
+      "minimum_density": 0.2015285823896424,
+      "maximum_density": 1.677867825487317,
+      "theta_max_error_K": 1.0692247087717988e-09,
+      "vertical_advective_CFL_cell_center_proxy": 0.0028425358198215854,
+      "K_over_initial": 23.707353724029485,
+      "vertical_KE_fraction": 4.183077664685905e-05,
+      "degree2_fraction": 0.03146097885340944,
+      "barotropic_horizontal_energy_fraction": 0.9978385876136809
+    }
+  ],
+  "native_mass_relative_error": 3.0329072586710026e-12,
+  "native_axial_momentum_error_scaled_MaU": 0.13740908582003325,
+  "limitations": [
+    "Finite output is not a certificate of physical validity.",
+    "Degree2 is from remapped velocities; native energy uses the Yin\u2013Yang integration weights.",
+    "CFL proxy uses centered vertical velocity only and is not the full solver stability condition.",
+    "Tracer is the saved field c, initialized directly; no normalization by instantaneous extrema."
+  ],
+  "media": [
+    {
+      "file": "spherical_vorticity_tracer.mp4",
+      "frames": 276,
+      "duration_seconds": 27.6,
+      "time_range_aU": [
+        0.0,
+        5.5
+      ],
+      "fixed_ranges": {
+        "zeta": [
+          -239.47294055177576,
+          239.47294055177576
+        ],
+        "tracer": [
+          -0.0188003663743217,
+          1.2349389393935497
+        ]
+      },
+      "sha256": "09adf84fc600cc3f708394ec63d68dd1708992542ec7e9afacb4b3febd980089",
+      "full_decode_pass": true
+    },
+    {
+      "file": "spherical_vertical_motion_density.mp4",
+      "frames": 126,
+      "duration_seconds": 21.0,
+      "time_range_aU": [
+        3.0,
+        5.5
+      ],
+      "fixed_ranges": {
+        "w": [
+          -2.4414349510337807,
+          2.4414349510337807
+        ],
+        "density": [
+          -162.43747757883872,
+          162.43747757883872
+        ]
+      },
+      "sha256": "a669e9481167f3456a97d3697c5395b24d620d849fdf1266a82188b1e1e8f628",
+      "full_decode_pass": true
+    },
+    {
+      "file": "spherical_native_panels.mp4",
+      "frames": 56,
+      "duration_seconds": 14.0,
+      "time_range_aU": [
+        0.0,
+        5.5
+      ],
+      "fixed_ranges": {
+        "speed": [
+          0,
+          534.0994186494128
+        ],
+        "density": [
+          -165.69211693396483,
+          165.69211693396483
+        ]
+      },
+      "sha256": "af40e60ee2b925769038012364e6639d7eec0e21befef1f34711fa1d39810de4",
+      "full_decode_pass": true
+    }
+  ]
+}

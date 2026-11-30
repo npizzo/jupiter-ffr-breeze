@@ -1,0 +1,488 @@
+[[records]]
+narrow_native_mass_ratio = 1.0
+uniform_native_mass_ratio = 1.0
+c_native_mass_ratio = 1.0
+time_aU = 0.0
+narrow_native_relative_L2 = 0.0
+uniform_native_relative_L2 = 0.0
+c_native_relative_L2 = 0.0
+[[records]]
+narrow_native_mass_ratio = 0.9999999996233598
+uniform_native_mass_ratio = 1.0000000000063562
+c_native_mass_ratio = 0.9999997417955899
+time_aU = 0.10471975511965977
+narrow_native_relative_L2 = 0.0012112062229233304
+uniform_native_relative_L2 = 3.2265151673022774e-10
+c_native_relative_L2 = 1.9476997633032806e-5
+[[records]]
+narrow_native_mass_ratio = 0.9999999997129547
+uniform_native_mass_ratio = 0.9999999996841306
+c_native_mass_ratio = 0.9999989470435001
+time_aU = 0.20943951023931953
+narrow_native_relative_L2 = 0.0023665926514240304
+uniform_native_relative_L2 = 3.943874364158389e-9
+c_native_relative_L2 = 3.883169338126805e-5
+[[records]]
+narrow_native_mass_ratio = 1.0000000026037792
+uniform_native_mass_ratio = 0.9999999984343819
+c_native_mass_ratio = 0.9999975440079943
+time_aU = 0.3141592653589793
+narrow_native_relative_L2 = 0.0034841502758322035
+uniform_native_relative_L2 = 1.1937262158543738e-8
+c_native_relative_L2 = 5.791364936485212e-5
+[[records]]
+narrow_native_mass_ratio = 1.0000000104489555
+uniform_native_mass_ratio = 0.9999999966514124
+c_native_mass_ratio = 0.999995395923149
+time_aU = 0.41887902047863906
+narrow_native_relative_L2 = 0.004543552358212851
+uniform_native_relative_L2 = 1.911892628398136e-8
+c_native_relative_L2 = 7.65785935574463e-5
+[[records]]
+narrow_native_mass_ratio = 1.000000023887763
+uniform_native_mass_ratio = 0.9999999947635125
+c_native_mass_ratio = 0.9999924002112607
+time_aU = 0.5235987755982988
+narrow_native_relative_L2 = 0.0055576483431762575
+uniform_native_relative_L2 = 2.4573595367607606e-8
+c_native_relative_L2 = 9.473939376308142e-5
+[[records]]
+narrow_native_mass_ratio = 1.0000000166175096
+uniform_native_mass_ratio = 0.9999999928607407
+c_native_mass_ratio = 0.9999884954123949
+time_aU = 0.6283185307179586
+narrow_native_relative_L2 = 0.006510566439874106
+uniform_native_relative_L2 = 2.9123148996002272e-8
+c_native_relative_L2 = 0.00011237827955197278
+[[records]]
+narrow_native_mass_ratio = 0.9999998595432091
+uniform_native_mass_ratio = 0.9999999909920981
+c_native_mass_ratio = 0.9999836566366764
+time_aU = 0.7330382858376183
+narrow_native_relative_L2 = 0.007420139462938516
+uniform_native_relative_L2 = 3.2999728245960054e-8
+c_native_relative_L2 = 0.0001294874273877862
+[[records]]
+narrow_native_mass_ratio = 0.9999992155935322
+uniform_native_mass_ratio = 0.9999999891685197
+c_native_mass_ratio = 0.9999780125067669
+time_aU = 0.8377580409572781
+narrow_native_relative_L2 = 0.008282597935500138
+uniform_native_relative_L2 = 3.6409230139414826e-8
+c_native_relative_L2 = 0.00014600093367729428
+[[records]]
+narrow_native_mass_ratio = 0.9999965708822652
+uniform_native_mass_ratio = 0.9999999873959875
+c_native_mass_ratio = 0.9999718824504649
+time_aU = 0.9424777960769379
+narrow_native_relative_L2 = 0.009099524033201514
+uniform_native_relative_L2 = 3.945389225823098e-8
+c_native_relative_L2 = 0.00016191618099449035
+[[records]]
+narrow_native_mass_ratio = 0.999984056359303
+uniform_native_mass_ratio = 0.999999985677288
+c_native_mass_ratio = 0.9999658397543042
+time_aU = 1.0471975511965976
+narrow_native_relative_L2 = 0.009883131682189617
+uniform_native_relative_L2 = 4.219847367112473e-8
+c_native_relative_L2 = 0.0001774869029330688
+[[records]]
+narrow_native_mass_ratio = 0.9999364073705508
+uniform_native_mass_ratio = 0.9999999840157127
+c_native_mass_ratio = 0.9999608967166824
+time_aU = 1.1519173063162575
+narrow_native_relative_L2 = 0.01063497663653865
+uniform_native_relative_L2 = 4.468701181117723e-8
+c_native_relative_L2 = 0.0001933195819844115
+[[records]]
+narrow_native_mass_ratio = 0.999832017141468
+uniform_native_mass_ratio = 0.9999999824043979
+c_native_mass_ratio = 0.9999583877638334
+time_aU = 1.2566370614359172
+narrow_native_relative_L2 = 0.01136317570008119
+uniform_native_relative_L2 = 4.695657145886647e-8
+c_native_relative_L2 = 0.00021033612782962477
+[[records]]
+narrow_native_mass_ratio = 0.9997808650807483
+uniform_native_mass_ratio = 0.9999999808283037
+c_native_mass_ratio = 0.9999598953040943
+time_aU = 1.3613568165555772
+narrow_native_relative_L2 = 0.012067254601933065
+uniform_native_relative_L2 = 4.9060204835346324e-8
+c_native_relative_L2 = 0.0002293268879826975
+[[records]]
+narrow_native_mass_ratio = 0.9997048819107522
+uniform_native_mass_ratio = 0.9999999792654487
+c_native_mass_ratio = 0.9999670537056775
+time_aU = 1.4660765716752366
+narrow_native_relative_L2 = 0.012753104729800843
+uniform_native_relative_L2 = 5.10938904984167e-8
+c_native_relative_L2 = 0.0002503453910864708
+[[records]]
+narrow_native_mass_ratio = 0.999428906564631
+uniform_native_mass_ratio = 0.9999999777043934
+c_native_mass_ratio = 0.9999812436735279
+time_aU = 1.5707963267948966
+narrow_native_relative_L2 = 0.013289982868835908
+uniform_native_relative_L2 = 5.3145966562752227e-8
+c_native_relative_L2 = 0.00027240978051659936
+[[records]]
+narrow_native_mass_ratio = 0.99911028098312
+uniform_native_mass_ratio = 0.9999999761421692
+c_native_mass_ratio = 1.0000032883493621
+time_aU = 1.6755160819145563
+narrow_native_relative_L2 = 0.013819854545253609
+uniform_native_relative_L2 = 5.523789016861684e-8
+c_native_relative_L2 = 0.0002939077344901232
+[[records]]
+narrow_native_mass_ratio = 0.9992190563404749
+uniform_native_mass_ratio = 0.9999999745753853
+c_native_mass_ratio = 1.0000331488322483
+time_aU = 1.7802358370342162
+narrow_native_relative_L2 = 0.014332870427384044
+uniform_native_relative_L2 = 5.736151050247581e-8
+c_native_relative_L2 = 0.0003136504052902058
+[[records]]
+narrow_native_mass_ratio = 0.9999951085502679
+uniform_native_mass_ratio = 0.9999999730063835
+c_native_mass_ratio = 1.000069703175866
+time_aU = 1.8849555921538759
+narrow_native_relative_L2 = 0.014496123159568164
+uniform_native_relative_L2 = 5.950853566619492e-8
+c_native_relative_L2 = 0.0003320626261223328
+[[records]]
+narrow_native_mass_ratio = 1.0010042485651875
+uniform_native_mass_ratio = 0.9999999714344802
+c_native_mass_ratio = 1.000110733547949
+time_aU = 1.9896753472735353
+narrow_native_relative_L2 = 0.014429595200302061
+uniform_native_relative_L2 = 6.167633708057369e-8
+c_native_relative_L2 = 0.0003516450118002117
+[[records]]
+narrow_native_mass_ratio = 1.0015182331690287
+uniform_native_mass_ratio = 0.999999969860336
+c_native_mass_ratio = 1.0001531362545055
+time_aU = 2.0943951023931953
+narrow_native_relative_L2 = 0.014882817488549551
+uniform_native_relative_L2 = 6.38455408258374e-8
+c_native_relative_L2 = 0.0003759541711739327
+[[records]]
+narrow_native_mass_ratio = 1.0013647479632868
+uniform_native_mass_ratio = 0.9999999682866377
+c_native_mass_ratio = 1.0001933370903646
+time_aU = 2.199114857512855
+narrow_native_relative_L2 = 0.015101640780674963
+uniform_native_relative_L2 = 6.59940390598451e-8
+c_native_relative_L2 = 0.00040703538718084444
+[[records]]
+narrow_native_mass_ratio = 1.0010927372383085
+uniform_native_mass_ratio = 0.9999999667123376
+c_native_mass_ratio = 1.0002278922762569
+time_aU = 2.303834612632515
+narrow_native_relative_L2 = 0.015462751715901911
+uniform_native_relative_L2 = 6.810243884404124e-8
+c_native_relative_L2 = 0.0004432187226133403
+[[records]]
+narrow_native_mass_ratio = 1.00099422139729
+uniform_native_mass_ratio = 0.9999999651380675
+c_native_mass_ratio = 1.0002540973419818
+time_aU = 2.4085543677521746
+narrow_native_relative_L2 = 0.016113763715375116
+uniform_native_relative_L2 = 7.016065602722049e-8
+c_native_relative_L2 = 0.00047953516152317874
+[[records]]
+narrow_native_mass_ratio = 1.000845250090419
+uniform_native_mass_ratio = 0.9999999635638961
+c_native_mass_ratio = 1.0002703962473338
+time_aU = 2.5132741228718345
+narrow_native_relative_L2 = 0.016721358484648133
+uniform_native_relative_L2 = 7.215750787472213e-8
+c_native_relative_L2 = 0.0005103554967732016
+[[records]]
+narrow_native_mass_ratio = 1.000714787207056
+uniform_native_mass_ratio = 0.9999999619892358
+c_native_mass_ratio = 1.0002764999072873
+time_aU = 2.617993877991494
+narrow_native_relative_L2 = 0.017289875787316694
+uniform_native_relative_L2 = 7.408015815915265e-8
+c_native_relative_L2 = 0.0005321407372514824
+[[records]]
+narrow_native_mass_ratio = 1.000659615497146
+uniform_native_mass_ratio = 0.9999999604149886
+c_native_mass_ratio = 1.000273180385691
+time_aU = 2.7227136331111543
+narrow_native_relative_L2 = 0.0178690316247012
+uniform_native_relative_L2 = 7.593340869480496e-8
+c_native_relative_L2 = 0.0005447148933858186
+[[records]]
+narrow_native_mass_ratio = 1.0006412325766572
+uniform_native_mass_ratio = 0.9999999588412894
+c_native_mass_ratio = 1.0002618237263
+time_aU = 2.8274333882308134
+narrow_native_relative_L2 = 0.018439813010662325
+uniform_native_relative_L2 = 7.772264342626763e-8
+c_native_relative_L2 = 0.0005506856230094388
+[[records]]
+narrow_native_mass_ratio = 1.000635815070995
+uniform_native_mass_ratio = 0.999999957268078
+c_native_mass_ratio = 1.0002439254818372
+time_aU = 2.9321531433504733
+narrow_native_relative_L2 = 0.018980223548903496
+uniform_native_relative_L2 = 7.946427173959115e-8
+c_native_relative_L2 = 0.000553727867956573
+[[records]]
+narrow_native_mass_ratio = 1.0006351024375368
+uniform_native_mass_ratio = 0.9999999556940251
+c_native_mass_ratio = 1.0002207216639587
+time_aU = 3.036872898470133
+narrow_native_relative_L2 = 0.019491467691116676
+uniform_native_relative_L2 = 8.116847382458958e-8
+c_native_relative_L2 = 0.0005569599399781222
+[[records]]
+narrow_native_mass_ratio = 1.000635410536152
+uniform_native_mass_ratio = 0.9999999541201166
+c_native_mass_ratio = 1.000193076169757
+time_aU = 3.141592653589793
+narrow_native_relative_L2 = 0.019974560157756786
+uniform_native_relative_L2 = 8.283688208896055e-8
+c_native_relative_L2 = 0.0005622668714857733
+[[records]]
+narrow_native_mass_ratio = 1.0006351910617837
+uniform_native_mass_ratio = 0.9999999525475993
+c_native_mass_ratio = 1.000161646788854
+time_aU = 3.2463124087094526
+narrow_native_relative_L2 = 0.02046214878758844
+uniform_native_relative_L2 = 8.44727312230582e-8
+c_native_relative_L2 = 0.0005704520457462711
+[[records]]
+narrow_native_mass_ratio = 1.0006348120115314
+uniform_native_mass_ratio = 0.9999999509752339
+c_native_mass_ratio = 1.0001272342506717
+time_aU = 3.3510321638291125
+narrow_native_relative_L2 = 0.02096795462186043
+uniform_native_relative_L2 = 8.607762566653503e-8
+c_native_relative_L2 = 0.0005815723898754122
+[[records]]
+narrow_native_mass_ratio = 1.0006346165507993
+uniform_native_mass_ratio = 0.9999999494024174
+c_native_mass_ratio = 1.000091138201939
+time_aU = 3.4557519189487724
+narrow_native_relative_L2 = 0.021495510417528882
+uniform_native_relative_L2 = 8.765123687865179e-8
+c_native_relative_L2 = 0.0005951805350083258
+[[records]]
+narrow_native_mass_ratio = 1.00063443039831
+uniform_native_mass_ratio = 0.9999999478285319
+c_native_mass_ratio = 1.0000553243618302
+time_aU = 3.5604716740684323
+narrow_native_relative_L2 = 0.022035783810715373
+uniform_native_relative_L2 = 8.91912602372383e-8
+c_native_relative_L2 = 0.000610630732581526
+[[records]]
+narrow_native_mass_ratio = 1.000629765336503
+uniform_native_mass_ratio = 0.9999999462537627
+c_native_mass_ratio = 1.0000222700137078
+time_aU = 3.665191429188092
+narrow_native_relative_L2 = 0.022584874877880436
+uniform_native_relative_L2 = 9.0697978640799e-8
+c_native_relative_L2 = 0.0006274028269368854
+[[records]]
+narrow_native_mass_ratio = 1.000618866918084
+uniform_native_mass_ratio = 0.9999999446799932
+c_native_mass_ratio = 0.9999945002839853
+time_aU = 3.7699111843077517
+narrow_native_relative_L2 = 0.023136815364410857
+uniform_native_relative_L2 = 9.217516375390984e-8
+c_native_relative_L2 = 0.0006450978100717709
+[[records]]
+narrow_native_mass_ratio = 1.0004878461341253
+uniform_native_mass_ratio = 0.9999999431062218
+c_native_mass_ratio = 0.9999739766301065
+time_aU = 3.8746309394274117
+narrow_native_relative_L2 = 0.02374892942818642
+uniform_native_relative_L2 = 9.36301533941263e-8
+c_native_relative_L2 = 0.0006630949948074304
+[[records]]
+narrow_native_mass_ratio = 1.0000138822166
+uniform_native_mass_ratio = 0.9999999415324542
+c_native_mass_ratio = 0.9999615894373044
+time_aU = 3.9793506945470707
+narrow_native_relative_L2 = 0.02433484708141427
+uniform_native_relative_L2 = 9.506548966834085e-8
+c_native_relative_L2 = 0.0006804544212535135
+[[records]]
+narrow_native_mass_ratio = 0.9995414831425404
+uniform_native_mass_ratio = 0.9999999399593178
+c_native_mass_ratio = 0.9999569666867382
+time_aU = 4.084070449666731
+narrow_native_relative_L2 = 0.024639270894654758
+uniform_native_relative_L2 = 9.647968870974613e-8
+c_native_relative_L2 = 0.0006964694482011552
+[[records]]
+narrow_native_mass_ratio = 0.9994371235595882
+uniform_native_mass_ratio = 0.9999999383856698
+c_native_mass_ratio = 0.9999586587325593
+time_aU = 4.1887902047863905
+narrow_native_relative_L2 = 0.025030673491535028
+uniform_native_relative_L2 = 9.787269694916323e-8
+c_native_relative_L2 = 0.0007114030760537268
+[[records]]
+narrow_native_mass_ratio = 0.9996299081630486
+uniform_native_mass_ratio = 0.9999999368116971
+c_native_mass_ratio = 0.9999645985941501
+time_aU = 4.29350995990605
+narrow_native_relative_L2 = 0.02529594420569263
+uniform_native_relative_L2 = 9.924399298077938e-8
+c_native_relative_L2 = 0.0007265237258704287
+[[records]]
+narrow_native_mass_ratio = 0.9999152762971795
+uniform_native_mass_ratio = 0.9999999352387463
+c_native_mass_ratio = 0.9999726443242569
+time_aU = 4.39822971502571
+narrow_native_relative_L2 = 0.02547693403718516
+uniform_native_relative_L2 = 1.00595392371499e-7
+c_native_relative_L2 = 0.0007431808410912226
+[[records]]
+narrow_native_mass_ratio = 1.0001822372363278
+uniform_native_mass_ratio = 0.9999999336663395
+c_native_mass_ratio = 0.9999809915569378
+time_aU = 4.50294947014537
+narrow_native_relative_L2 = 0.025537610585007933
+uniform_native_relative_L2 = 1.0192996699135514e-7
+c_native_relative_L2 = 0.000761641951761942
+[[records]]
+narrow_native_mass_ratio = 1.0004244554751542
+uniform_native_mass_ratio = 0.9999999320928653
+c_native_mass_ratio = 0.9999883708308143
+time_aU = 4.60766922526503
+narrow_native_relative_L2 = 0.025905882708830805
+uniform_native_relative_L2 = 1.0324844883790108e-7
+c_native_relative_L2 = 0.0007806572191907457
+[[records]]
+narrow_native_mass_ratio = 1.0005532361196892
+uniform_native_mass_ratio = 0.9999999305204015
+c_native_mass_ratio = 0.9999940809503757
+time_aU = 4.71238898038469
+narrow_native_relative_L2 = 0.02621308678565826
+uniform_native_relative_L2 = 1.0454537026252896e-7
+c_native_relative_L2 = 0.0007979589918223119
+[[records]]
+narrow_native_mass_ratio = 1.0004547748687924
+uniform_native_mass_ratio = 0.999999928947985
+c_native_mass_ratio = 0.9999978821559977
+time_aU = 4.817108735504349
+narrow_native_relative_L2 = 0.026514252878073033
+uniform_native_relative_L2 = 1.0583063323456715e-7
+c_native_relative_L2 = 0.0008112741479403392
+[[records]]
+narrow_native_mass_ratio = 1.000174636781734
+uniform_native_mass_ratio = 0.9999999273735645
+c_native_mass_ratio = 0.9999998627975801
+time_aU = 4.9218284906240095
+narrow_native_relative_L2 = 0.02698279325743099
+uniform_native_relative_L2 = 1.07149839023355e-7
+c_native_relative_L2 = 0.0008192219517530519
+[[records]]
+narrow_native_mass_ratio = 1.0001348630334426
+uniform_native_mass_ratio = 0.9999999258008653
+c_native_mass_ratio = 1.0000003286457595
+time_aU = 5.026548245743669
+narrow_native_relative_L2 = 0.027402845762984747
+uniform_native_relative_L2 = 1.0853667346089484e-7
+c_native_relative_L2 = 0.0008216755006844685
+[[records]]
+narrow_native_mass_ratio = 1.0001585602148257
+uniform_native_mass_ratio = 0.99999992422821
+c_native_mass_ratio = 0.9999997184708815
+time_aU = 5.1312680008633285
+narrow_native_relative_L2 = 0.027831119844606556
+uniform_native_relative_L2 = 1.0998640956833086e-7
+c_native_relative_L2 = 0.0008195446211555597
+[[records]]
+narrow_native_mass_ratio = 1.000162130568584
+uniform_native_mass_ratio = 0.999999922654308
+c_native_mass_ratio = 0.9999985439918054
+time_aU = 5.235987755982988
+narrow_native_relative_L2 = 0.02827348880148686
+uniform_native_relative_L2 = 1.1147396688216873e-7
+c_native_relative_L2 = 0.0008142252497643594
+[[records]]
+narrow_native_mass_ratio = 1.000174049994072
+uniform_native_mass_ratio = 0.9999999210812421
+c_native_mass_ratio = 0.9999973342802835
+time_aU = 5.340707511102648
+narrow_native_relative_L2 = 0.028723176874766377
+uniform_native_relative_L2 = 1.1297932751729569e-7
+c_native_relative_L2 = 0.0008070401741186142
+[[records]]
+narrow_native_mass_ratio = 1.0001782337363854
+uniform_native_mass_ratio = 0.9999999195080185
+c_native_mass_ratio = 0.9999965706770273
+time_aU = 5.445427266222309
+narrow_native_relative_L2 = 0.029166878976854237
+uniform_native_relative_L2 = 1.1449330163197656e-7
+c_native_relative_L2 = 0.0007989162006292157
+[[records]]
+narrow_native_mass_ratio = 1.0001798495061553
+uniform_native_mass_ratio = 0.9999999179345941
+c_native_mass_ratio = 0.9999966190766258
+time_aU = 5.550147021341967
+narrow_native_relative_L2 = 0.029600574363240578
+uniform_native_relative_L2 = 1.1600566271997367e-7
+c_native_relative_L2 = 0.0007903463828074987
+[[records]]
+narrow_native_mass_ratio = 1.0001805834476163
+uniform_native_mass_ratio = 0.9999999163612046
+c_native_mass_ratio = 0.9999976704280086
+time_aU = 5.654866776461627
+narrow_native_relative_L2 = 0.030014665384555436
+uniform_native_relative_L2 = 1.1750734960199614e-7
+c_native_relative_L2 = 0.000781521911190561
+[[records]]
+narrow_native_mass_ratio = 1.00018064837676
+uniform_native_mass_ratio = 0.9999999147876588
+c_native_mass_ratio = 0.999999708813365
+time_aU = 5.759586531581287
+narrow_native_relative_L2 = 0.03040856643705222
+uniform_native_relative_L2 = 1.1899026525870728e-7
+c_native_relative_L2 = 0.0007724867136548729
+[[records]]
+narrow_native_mass_ratio = 1.0001805018930021
+uniform_native_mass_ratio = 0.9999999132144649
+c_native_mass_ratio = 1.0000025166462374
+time_aU = 5.864306286700947
+narrow_native_relative_L2 = 0.03076765336348013
+uniform_native_relative_L2 = 1.2044367938348055e-7
+c_native_relative_L2 = 0.0007632329342291906
+[[records]]
+narrow_native_mass_ratio = 1.000180380286333
+uniform_native_mass_ratio = 0.9999999116417448
+c_native_mass_ratio = 1.0000057207781576
+time_aU = 5.969026041820607
+narrow_native_relative_L2 = 0.03109620640064987
+uniform_native_relative_L2 = 1.2186070298394485e-7
+c_native_relative_L2 = 0.0007537379015894086
+[[records]]
+narrow_native_mass_ratio = 1.0001803522558166
+uniform_native_mass_ratio = 0.9999999100687468
+c_native_mass_ratio = 1.0000088627407289
+time_aU = 6.073745796940266
+narrow_native_relative_L2 = 0.03138525302373314
+uniform_native_relative_L2 = 1.232452634629579e-7
+c_native_relative_L2 = 0.0007439833038597286
+[[records]]
+narrow_native_mass_ratio = 1.0001803845754444
+uniform_native_mass_ratio = 0.9999999084953046
+c_native_mass_ratio = 1.0000114811947654
+time_aU = 6.178465552059927
+narrow_native_relative_L2 = 0.03163547110624212
+uniform_native_relative_L2 = 1.2459673827122042e-7
+c_native_relative_L2 = 0.000733979192964441
+[[records]]
+narrow_native_mass_ratio = 1.000180412535297
+uniform_native_mass_ratio = 0.9999999069238118
+c_native_mass_ratio = 1.0000131835804917
+time_aU = 6.283185307179586
+narrow_native_relative_L2 = 0.0318572842171653
+uniform_native_relative_L2 = 1.2589642752073703e-7
+c_native_relative_L2 = 0.0007237982677383164

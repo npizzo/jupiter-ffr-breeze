@@ -1,0 +1,67 @@
+{
+  "scope": "Isolated scalar transport reference, not a replacement or validation of the turbulent compressible research run. Prescribed velocities and no conservation fixer; mass errors are measured directly.",
+  "cases": [
+    {
+      "N": 32,
+      "final_native_errors": {
+        "narrow_native_mass_ratio": 1.000180412535297,
+        "uniform_native_mass_ratio": 0.9999999069238118,
+        "c_native_mass_ratio": 1.0000131835804917,
+        "time_aU": 6.283185307179586,
+        "narrow_native_relative_L2": 0.0318572842171653,
+        "uniform_native_relative_L2": 1.2589642752073703e-07,
+        "c_native_relative_L2": 0.0007237982677383164
+      },
+      "runtime": {
+        "status": "COMPLETE",
+        "N": 32,
+        "final_time": 628318.5307179586,
+        "wall_seconds": 156.039526119
+      }
+    },
+    {
+      "N": 64,
+      "final_native_errors": {
+        "narrow_native_mass_ratio": 1.0000191584278966,
+        "uniform_native_mass_ratio": 0.9999999929146609,
+        "c_native_mass_ratio": 1.0000061736055506,
+        "time_aU": 6.283185307179586,
+        "narrow_native_relative_L2": 0.001586469441397091,
+        "uniform_native_relative_L2": 9.176864994225652e-09,
+        "c_native_relative_L2": 0.0001661909722868718
+      },
+      "runtime": {
+        "status": "COMPLETE",
+        "N": 64,
+        "final_time": 628318.5307179586,
+        "wall_seconds": 494.881127965
+      }
+    }
+  ],
+  "media": [
+    {
+      "file": "analytic_transport_N32.mp4",
+      "frames": 61,
+      "duration_seconds": 10.16,
+      "full_decode_pass": true,
+      "sha256": "b52882c2858dc642d4fa9bb5e3d40b0069870533edf7b014e4e896aca27357a6"
+    },
+    {
+      "file": "analytic_transport_N64.mp4",
+      "frames": 61,
+      "duration_seconds": 10.16,
+      "full_decode_pass": true,
+      "sha256": "a88dea3e30cdd4ada29af71b585f2f9c1a8066b1a8d2320023cf902ce4e008c7"
+    }
+  ],
+  "fixed_scales": {
+    "zeta": [
+      -1.9992769975546962,
+      1.9992769975546962
+    ],
+    "c": [
+      0.0,
+      1.0001847833211863
+    ]
+  }
+}

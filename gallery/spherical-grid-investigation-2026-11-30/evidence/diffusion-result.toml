@@ -1,0 +1,10 @@
+theta_max_error_K = 3.637978807091713e-12
+kinetic_energy_relative_change = -0.202714249038779
+status = "COMPLETE"
+scope = "USER-AUTHORIZED DIAGNOSTIC: horizontal viscosity and scalar diffusivity 1e4 m2/s; no vertical diffusion; otherwise same N64 H5 O6 perturbed initialization, rotation and repaired solver; target3a/U. This changes the inviscid physical model and is a diagnostic, not production."
+axial_momentum_error_scaled_MaU = 0.0008947274676215059
+initial_time_a_over_U = 0.0
+mass_relative_error = 4.440892098500626e-16
+final_time_a_over_U = 3.0
+latest_checkpoint = "SPHERE_ROOT/runs/horizontal-diffusion-gpu-2452834/data/decay/checkpoint_iteration15000.jld2"
+wall_seconds = 662.379374888

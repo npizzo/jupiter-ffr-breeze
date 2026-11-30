@@ -1,0 +1,106 @@
+{
+  "status": "PASS",
+  "media": [
+    {
+      "key": "diffusion-comparison",
+      "sha256": "e05714d2778558aa7b22bb9bd2ae68cb310b7047a00fb6211fa0c5c24742d610",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "weno-comparison",
+      "sha256": "057d52ea8b0fb6611b0608ad3841688c2b3f122dabbe40dc480f2090f65162e5",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "n32",
+      "sha256": "229db3722e9bff58d72fbd0f2a71f14ede3146215caf105772d825ea68ecd21d",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "n64-narrow",
+      "sha256": "54200f782b163ae715d8530c52fc84488f73989804a4c18f3d27bffea30a5f99",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "n64-wide",
+      "sha256": "b7eb27540228168bbc5bead6cc535dfe2ddada7e633be8d5a00ff01186aba789",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "weno9",
+      "sha256": "ce8ace3f091e4e672d3e11f08120863d7274e760780bb174a253177b33a6dce4",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "diffusive",
+      "sha256": "5d3b3aa82af373b6a7e8dadada3c9e3311875e6ef015f0ca8dad5063b6291e2e",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "neutral",
+      "sha256": "9131ae280f051ffcd8a72443aef33342b4c123b3302fa928cca981d3139a1800",
+      "frames": 151,
+      "duration_seconds": 15.1,
+      "full_decode_pass": true
+    },
+    {
+      "key": "scalar-n32",
+      "sha256": "b52882c2858dc642d4fa9bb5e3d40b0069870533edf7b014e4e896aca27357a6",
+      "frames": 61,
+      "duration_seconds": 10.16,
+      "full_decode_pass": true
+    },
+    {
+      "key": "scalar-n64",
+      "sha256": "a88dea3e30cdd4ada29af71b585f2f9c1a8066b1a8d2320023cf902ce4e008c7",
+      "frames": 61,
+      "duration_seconds": 10.16,
+      "full_decode_pass": true
+    },
+    {
+      "key": "failed-vorticity",
+      "sha256": "09adf84fc600cc3f708394ec63d68dd1708992542ec7e9afacb4b3febd980089",
+      "frames": 276,
+      "duration_seconds": 27.6,
+      "full_decode_pass": true
+    },
+    {
+      "key": "failed-native",
+      "sha256": "af40e60ee2b925769038012364e6639d7eec0e21befef1f34711fa1d39810de4",
+      "frames": 56,
+      "duration_seconds": 14.0,
+      "full_decode_pass": true
+    },
+    {
+      "key": "failed-vertical",
+      "sha256": "a669e9481167f3456a97d3697c5395b24d620d849fdf1266a82188b1e1e8f628",
+      "frames": 126,
+      "duration_seconds": 21.0,
+      "full_decode_pass": true
+    },
+    {
+      "key": "historical-invalid-t10",
+      "sha256": "d1b550e92b988bb45c8e18234281408295dcc5c65d227119fe4d3a2c7aa5c3d7",
+      "frames": 251,
+      "duration_seconds": 20.91,
+      "full_decode_pass": true
+    }
+  ],
+  "patched_base_matches_production_src": true,
+  "different_source_files": [],
+  "limits": "Decoder and source-comparison checks do not establish scientific validity."
+}

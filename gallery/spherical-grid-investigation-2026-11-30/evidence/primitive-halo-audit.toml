@@ -1,0 +1,75 @@
+source = "SPHERE_ROOT/runs/acoustic-overlap-gpu-2445121/data/decay"
+scope = "Offline reconstruction from conserved native checkpoints using the pinned production scalar and paired-vector halo fill. Compares interpolated primitive velocity with velocity derived from interpolated conserved momentum/density in the three halo layers used by WENO5. The installed normal-face repair is retained. Nonzero truncation inconsistency alone does not establish a defective operator or the cause of the turbulent artifact; no state evolution or new source repair."
+
+[[records]]
+physical_interior_error = 0.0
+panel = 1
+v_halo_rms_inconsistency_m_s = 4.9354251760214715e-6
+time_aU = 0.0
+u_halo_rms_inconsistency_m_s = 2.6249328642317777e-6
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 1.610368717130939e-5
+v_halo_max_inconsistency_m_s = 2.0608021630508233e-5
+[[records]]
+physical_interior_error = 0.0
+panel = 2
+v_halo_rms_inconsistency_m_s = 8.2708115529562e-6
+time_aU = 0.0
+u_halo_rms_inconsistency_m_s = 5.549594553311453e-6
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 4.196490653285423e-5
+v_halo_max_inconsistency_m_s = 5.0824790072567794e-5
+[[records]]
+physical_interior_error = 0.0
+panel = 1
+v_halo_rms_inconsistency_m_s = 4.383682988419216e-6
+time_aU = 1.0
+u_halo_rms_inconsistency_m_s = 2.8493241902186754e-6
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 4.002843609285378e-5
+v_halo_max_inconsistency_m_s = 3.6267698632741485e-5
+[[records]]
+physical_interior_error = 0.0
+panel = 2
+v_halo_rms_inconsistency_m_s = 4.961537104684345e-6
+time_aU = 1.0
+u_halo_rms_inconsistency_m_s = 4.585478994117446e-6
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 3.053911870543047e-5
+v_halo_max_inconsistency_m_s = 8.971319662376409e-5
+[[records]]
+physical_interior_error = 0.0
+panel = 1
+v_halo_rms_inconsistency_m_s = 1.1424312761924967e-5
+time_aU = 2.0
+u_halo_rms_inconsistency_m_s = 8.380242162821062e-6
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 0.00011328098322188618
+v_halo_max_inconsistency_m_s = 0.00017850813488173856
+[[records]]
+physical_interior_error = 0.0
+panel = 2
+v_halo_rms_inconsistency_m_s = 2.7722040713794766e-5
+time_aU = 2.0
+u_halo_rms_inconsistency_m_s = 3.6346488403046326e-5
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 0.0011327564746412833
+v_halo_max_inconsistency_m_s = 0.000467656103413816
+[[records]]
+physical_interior_error = 0.0
+panel = 1
+v_halo_rms_inconsistency_m_s = 2.59594868061516e-5
+time_aU = 3.0
+u_halo_rms_inconsistency_m_s = 2.6851381984088645e-5
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 0.00036959209500864176
+v_halo_max_inconsistency_m_s = 0.0002925590713109827
+[[records]]
+physical_interior_error = 0.0
+panel = 2
+v_halo_rms_inconsistency_m_s = 2.0009876624631488e-5
+time_aU = 3.0
+u_halo_rms_inconsistency_m_s = 2.1334116147703705e-5
+normal_transport_face_error = 0.0
+u_halo_max_inconsistency_m_s = 0.0006417410041663629
+v_halo_max_inconsistency_m_s = 0.00036733863901972086

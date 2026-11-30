@@ -1,0 +1,82 @@
+{
+  "status": "DIAGNOSTIC_COMPLETE_NUMERIC_SCREEN_PASS_RESIDUAL_SEAM_NOT_ACCEPTED_FOR_PRODUCTION",
+  "gpu_job": "2452834",
+  "cpu_tests_passed": 12,
+  "gpu_tests_passed": 12,
+  "restart_relative_error": 0.0,
+  "final_time_a_over_U": 3.0,
+  "gpu_allocation_seconds": 1378,
+  "integration_seconds": 662.379374888,
+  "horizontal_nu_m2_s": 10000.0,
+  "horizontal_kappa_m2_s": 10000.0,
+  "numerical_checks": {
+    "completed_3aU": true,
+    "mass": true,
+    "temperature": true,
+    "energy": true,
+    "all_native_cells_finite": true,
+    "native_density_positive": true,
+    "overlap_u": true,
+    "overlap_v": true,
+    "overlap_tracer": true
+  },
+  "visual_review_pass": false,
+  "visual_assessment": "The small-scale noise is substantially reduced, but late vorticity retains discontinuities and structure aligned with the actual ownership boundary. Reviewed actual movie contact sheet, final individual/shared frames, native overlap plot, and vorticity ownership overlay. Do not certify the original inviscid coupling or promote this diagnostic to production.",
+  "overlap_rms": {
+    "u": 0.3280501708134637,
+    "v": 0.3392242438477456,
+    "c": 0.004760140227401263
+  },
+  "same_point_comparison": {
+    "time_aU": 3.0,
+    "rho": {
+      "inviscid_rms": 5.226928798240071e-05,
+      "diffusive_rms": 1.5004327250482896e-05,
+      "diffusive_over_inviscid": 0.28705819095019847,
+      "common_samples": 4356
+    },
+    "c": {
+      "inviscid_rms": 0.016254949005965285,
+      "diffusive_rms": 0.004659847488167844,
+      "diffusive_over_inviscid": 0.28667253809641363,
+      "common_samples": 4356
+    },
+    "u": {
+      "inviscid_rms": 0.8890381031735091,
+      "diffusive_rms": 0.3293950859460219,
+      "diffusive_over_inviscid": 0.370507276088858,
+      "common_samples": 4272
+    },
+    "v": {
+      "inviscid_rms": 0.9641683625096956,
+      "diffusive_rms": 0.33260260445832923,
+      "diffusive_over_inviscid": 0.3449632008175176,
+      "common_samples": 4272
+    }
+  },
+  "additional_seam_diagnostic": {
+    "case": "Horizontal diffusion",
+    "time_aU": 3.0,
+    "u": {
+      "seam_adjacent_rms": 0.4264034943418551,
+      "seam_adjacent_max": 6.337778526761836,
+      "samples": 2820
+    },
+    "v": {
+      "seam_adjacent_rms": 0.36531777449232405,
+      "seam_adjacent_max": 2.5377649679829624,
+      "samples": 2820
+    },
+    "c": {
+      "seam_adjacent_rms": 0.005694673535257646,
+      "seam_adjacent_max": 0.04786584616288156,
+      "samples": 2820
+    }
+  },
+  "additional_diagnostic_scope": "Post-run localization only, not a change to preset RMS acceptance thresholds.",
+  "movie_sha256": "5d3b3aa82af373b6a7e8dadada3c9e3311875e6ef015f0ca8dad5063b6291e2e",
+  "shared_movie_sha256": "e05714d2778558aa7b22bb9bd2ae68cb310b7047a00fb6211fa0c5c24742d610",
+  "long_run_released": false,
+  "additional_simulations_submitted": false,
+  "limitation": "Changed physical equations. Reduced panel disagreement establishes sensitivity to horizontal dissipation; it does not isolate a unique cause or establish resolution convergence."
+}

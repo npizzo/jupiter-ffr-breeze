@@ -1,0 +1,20 @@
+[
+  {
+    "matrix": "matrix-N32-s4-symmetricfalse.txt",
+    "dimension": 7752,
+    "growth_rate_lower_bound": 3.7882343074112116e-05,
+    "efold_turnovers": 0.2639752240360697,
+    "eigenvalue_real": -1.3977647988963972e-09,
+    "eigenvalue_imag": -8.093151190424342e-12,
+    "eigen_residual": 7.132508234306698e-15
+  },
+  {
+    "matrix": "matrix-N32-s4-symmetrictrue.txt",
+    "dimension": 7752,
+    "growth_rate_lower_bound": 4.731390614674805e-05,
+    "efold_turnovers": 0.21135435254455978,
+    "eigenvalue_real": -8.040548779363807e-10,
+    "eigenvalue_imag": 7.666524644536675e-12,
+    "eigen_residual": 6.579499449463878e-15
+  }
+]

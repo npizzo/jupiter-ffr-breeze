@@ -1,0 +1,158 @@
+{
+  "method": "Cells adjacent to an actual ownership-mask switch, both panel interpolants valid; all three saved depths. No new acceptance thresholds.",
+  "records": [
+    {
+      "case": "Inviscid WENO5",
+      "time_aU": 0.0,
+      "u": {
+        "seam_adjacent_rms": 2.501729846128465e-05,
+        "seam_adjacent_max": 5.977649644517413e-05,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 2.6659619666052632e-05,
+        "seam_adjacent_max": 8.800634015493358e-05,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 1.811212053317038e-08,
+        "seam_adjacent_max": 8.380290315856964e-08,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Inviscid WENO5",
+      "time_aU": 1.0,
+      "u": {
+        "seam_adjacent_rms": 0.04861556252748612,
+        "seam_adjacent_max": 0.7326231286312987,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 0.05662004253263797,
+        "seam_adjacent_max": 0.5451086685971775,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.0037725177541958663,
+        "seam_adjacent_max": 0.06779292997026387,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Inviscid WENO5",
+      "time_aU": 2.0,
+      "u": {
+        "seam_adjacent_rms": 0.3732816715237146,
+        "seam_adjacent_max": 3.6760950890656674,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 0.4481290838980436,
+        "seam_adjacent_max": 4.428604919700104,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.013879772651129383,
+        "seam_adjacent_max": 0.145044826877595,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Inviscid WENO5",
+      "time_aU": 3.0,
+      "u": {
+        "seam_adjacent_rms": 0.9032821021460962,
+        "seam_adjacent_max": 9.122221122346751,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 1.066942703731318,
+        "seam_adjacent_max": 7.52445031107516,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.01698362124288314,
+        "seam_adjacent_max": 0.2950629972689307,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Horizontal diffusion",
+      "time_aU": 0.0,
+      "u": {
+        "seam_adjacent_rms": 2.501729846128465e-05,
+        "seam_adjacent_max": 5.977649644517413e-05,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 2.6659619666052632e-05,
+        "seam_adjacent_max": 8.800634015493358e-05,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 1.811212053317038e-08,
+        "seam_adjacent_max": 8.380290315856964e-08,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Horizontal diffusion",
+      "time_aU": 1.0,
+      "u": {
+        "seam_adjacent_rms": 0.033261389331702564,
+        "seam_adjacent_max": 0.2270031753861641,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 0.03779889366022791,
+        "seam_adjacent_max": 0.4773943774006293,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.0012591459636444344,
+        "seam_adjacent_max": 0.02001300809324774,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Horizontal diffusion",
+      "time_aU": 2.0,
+      "u": {
+        "seam_adjacent_rms": 0.18059919907408764,
+        "seam_adjacent_max": 2.1537483380673454,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 0.17762950502083188,
+        "seam_adjacent_max": 1.553808946254604,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.006850948541004183,
+        "seam_adjacent_max": 0.0782543653023795,
+        "samples": 2820
+      }
+    },
+    {
+      "case": "Horizontal diffusion",
+      "time_aU": 3.0,
+      "u": {
+        "seam_adjacent_rms": 0.4264034943418551,
+        "seam_adjacent_max": 6.337778526761836,
+        "samples": 2820
+      },
+      "v": {
+        "seam_adjacent_rms": 0.36531777449232405,
+        "seam_adjacent_max": 2.5377649679829624,
+        "samples": 2820
+      },
+      "c": {
+        "seam_adjacent_rms": 0.005694673535257646,
+        "seam_adjacent_max": 0.04786584616288156,
+        "samples": 2820
+      }
+    }
+  ],
+  "limitation": "Panel disagreement is not exact physical error. This analysis checks spatial alignment; it does not establish the causal mechanism."
+}

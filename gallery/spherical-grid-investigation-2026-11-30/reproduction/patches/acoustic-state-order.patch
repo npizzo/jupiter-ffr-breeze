@@ -1,0 +1,55 @@
+--- a/src/AtmosphereModels/update_atmosphere_model_state.jl
++++ b/src/AtmosphereModels/update_atmosphere_model_state.jl
+@@ -38,6 +38,11 @@
+ # every RK stage as part of `compute_tendencies!`.)
+ function TimeSteppers.update_state!(model::AtmosphereModel, callbacks=[]; compute_tendencies=true)
+     fix_negative_moisture!(model)  # fix negative moisture from advection
++    # Acoustic seam corrections change prognostic densities. Apply them before
++    # diagnosing total density, specific tracers, pressure, velocities and tendencies.
++    for callback in callbacks
++        callback.callsite isa TendencyCallsite && prepare_state_update!(callback.func, model)
++    end
+     compute_total_density!(model)  # diagnose total air density ρ = ρᵈ + Σρˣ (no-op unless compressible)
+     @apply_regionally tracer_density_to_specific!(model) # convert tracer density to specific tracer distribution
+ 
+@@ -63,6 +68,9 @@
+ 
+     return nothing
+ end
++
++# Most callbacks do not modify the state before diagnostics are refreshed.
++prepare_state_update!(callback, model) = nothing
+ 
+ #####
+ ##### Compute forcing-specific quantities (e.g., horizontal averages for subsidence)
+--- a/src/AtmosphereModels/multi_region_atmosphere_model.jl
++++ b/src/AtmosphereModels/multi_region_atmosphere_model.jl
+@@ -209,10 +209,25 @@
+     @inbounds ρc[i, j, k] += a * max(0, ρc[i, j, k])
+ end
+ 
++# The completed acoustic stage changes dry and thermodynamic density. Its seam
++# correction must precede all derived-state and tendency computations; applying it
++# at TracerTendencyCallsite leaves total density, pressure and velocity stale.
++function prepare_state_update!(fixer::ConservationFixer, model)
++    isnothing(fixer.acoustic_budgets) && return nothing
++    correcting(fixer, model.clock) || return nothing
++    names = (:ρᵈ, thermodynamic_density_name(model.formulation))
++    contents = NamedTuple{names}(map(names) do name
++        compute!(fixer.positive_contents[name])
++        owned_integral_value(fixer.positive_contents[name])
++    end)
++    correct_acoustic_state!(fixer, model, contents, fixer.acoustic_budgets)
++    return nothing
++end
++
+ # At the `TracerTendencyCallsite` of every stage, the tendencies about to be integrated have just been computed
+-# from the current state, so the fixer evaluates their fluxes from the same state and corrects them. The state
+-# of the acoustic loop is corrected afterwards, from the budget of the uncorrected state, and the entry
+-# divergences of its third stage are recorded last, from the state that stage starts from.
++# from the current state, so the fixer evaluates their fluxes from the same state and corrects them. The acoustic state
++# has already been corrected by prepare_state_update! before diagnostics. The call below is idempotent
++# for that correction, and records the third-stage entry fluxes after tendency corrections.
+ function (fixer::ConservationFixer)(model)
+     grid = model.grid
+     arch = architecture(grid)

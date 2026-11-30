@@ -1,0 +1,136 @@
+--- a/src/AtmosphereModels/update_atmosphere_model_state.jl
++++ b/src/AtmosphereModels/update_atmosphere_model_state.jl
+@@ -165,9 +165,13 @@
+     @apply_regionally launch_compute_velocities!(model)
+ 
+     fill_horizontal_velocity_halos!(model.velocities)
+-
+-    return nothing
+-end
++    reconcile_transport_velocity!(model, model.grid)
++
++    return nothing
++end
++
++# Most grids already have identical mass and scalar transport at boundary faces.
++reconcile_transport_velocity!(model, grid) = nothing
+ 
+ # Per-dim launch size from `Base.length(::Face, ::AbstractTopology, N)`:
+ # N+1 for Bounded (covers the boundary face), N for Periodic (halo refilled afterwards), N for Flat.
+--- a/src/AtmosphereModels/multi_region_atmosphere_model.jl
++++ b/src/AtmosphereModels/multi_region_atmosphere_model.jl
+@@ -7,8 +7,8 @@
+ using Oceananigans.AbstractOperations: Integral
+ using Oceananigans.Fields: compute!
+ using Oceananigans.MultiRegion: MultiRegion, ImmersedMultiRegionGrid, MultiRegionGrids
+-using Oceananigans.Operators: div_xyᶜᶜᶜ
+-using Oceananigans.Utils: Utils, @apply_regionally, regions
++using Oceananigans.Operators: div_xyᶜᶜᶜ, ℑxᶠᵃᵃ, ℑyᵃᶠᵃ
++using Oceananigans.Utils: Utils, @apply_regionally, regions, KernelParameters
+ using GPUArraysCore: @allowscalar
+ 
+ const MultiRegionAtmosphereModel = AtmosphereModel{<:Any, <:Any, <:Any, <:Any, <:MultiRegionGrids}
+@@ -44,6 +44,39 @@
+     scalars = Base.structdiff(prognostic_fields(model), momentum)
+     fill_halo_regions!(scalars, args...; kwargs...)
+     return nothing
++end
++
++# On a connected panel the final east/north face is a halo node. Momentum and
++# velocity are interpolated independently there, so interpolation of velocity
++# need not equal interpolated momentum divided by face density. Continuity uses
++# momentum, whereas scalar advection uses face density times velocity. Their
++# disagreement creates a tendency even for a spatially constant specific scalar.
++# Reconcile only these two normal transport faces after the paired velocity halo
++# fill; the momentum interpolation and other velocity halo values are unchanged.
++function reconcile_transport_velocity!(model::AtmosphereModel, grid::MultiRegion.YinYangGrid)
++    @apply_regionally launch_reconcile_transport_velocity!(model)
++    return nothing
++end
++
++function launch_reconcile_transport_velocity!(model)
++    grid = model.grid
++    Nx, Ny, Nz = size(grid)
++    density = continuity_density(model.dynamics)
++    launch!(grid.architecture, grid, KernelParameters(1:Ny, 1:Nz),
++            _reconcile_east_transport_velocity!, model.velocities.u, model.momentum.ρu, density, grid, Nx + 1)
++    launch!(grid.architecture, grid, KernelParameters(1:Nx, 1:Nz),
++            _reconcile_north_transport_velocity!, model.velocities.v, model.momentum.ρv, density, grid, Ny + 1)
++    return nothing
++end
++
++@kernel function _reconcile_east_transport_velocity!(u, ρu, density, grid, i)
++    j, k = @index(Global, NTuple)
++    @inbounds u[i, j, k] = ρu[i, j, k] / ℑxᶠᵃᵃ(i, j, k, grid, density)
++end
++
++@kernel function _reconcile_north_transport_velocity!(v, ρv, density, grid, j)
++    i, k = @index(Global, NTuple)
++    @inbounds v[i, j, k] = ρv[i, j, k] / ℑyᵃᶠᵃ(i, j, k, grid, density)
+ end
+ 
+ # Copy `src` into `dst`, halos included. `set!` would not do: under Reactant it copies interiors only.
+--- /dev/null
++++ b/test/yin_yang_transport_consistency.jl
+@@ -0,0 +1,61 @@
++include(joinpath(@__DIR__, "setup.jl"))
++
++using Breeze
++using Oceananigans
++using Oceananigans: prognostic_fields
++using Oceananigans.TimeSteppers: update_state!
++using Oceananigans.Utils: getregion
++using Test: @test, @testset
++
++function transport_residuals(model, region)
++    state = prognostic_fields(model)
++    density = getregion(state.ρᵈ, region)
++    Nx, Ny, Nz = size(density)
++    ρ = Array(parent(density))
++    ρu = Array(parent(getregion(state.ρu, region)))
++    ρv = Array(parent(getregion(state.ρv, region)))
++    u = Array(parent(getregion(model.velocities.u, region)))
++    v = Array(parent(getregion(model.velocities.v, region)))
++    xs, ys, zs = 4:Nx+4, 4:Ny+4, 4:Nz+3
++    x_flux = (ρ[3:Nx+3, 4:Ny+3, zs] .+ ρ[xs, 4:Ny+3, zs]) .* u[xs, 4:Ny+3, zs] ./ 2 .- ρu[xs, 4:Ny+3, zs]
++    y_flux = (ρ[4:Nx+3, 3:Ny+3, zs] .+ ρ[4:Nx+3, ys, zs]) .* v[4:Nx+3, ys, zs] ./ 2 .- ρv[4:Nx+3, ys, zs]
++    Gθ = Array(interior(getregion(model.timestepper.Gⁿ.ρθ, region)))
++    Gρ = Array(interior(getregion(model.timestepper.Gⁿ.ρᵈ, region)))
++    θ₀ = eltype(ρ)(300)
++    return (; x_error=maximum(abs, x_flux), y_error=maximum(abs, y_flux),
++              momentum_scale=max(one(θ₀), maximum(abs, ρu), maximum(abs, ρv)),
++              tendency_error=maximum(abs, Gθ .- θ₀ .* Gρ),
++              tendency_scale=max(one(θ₀), maximum(abs, Gθ), θ₀ * maximum(abs, Gρ)))
++end
++
++@testset "Yin-Yang consistent boundary mass transport" begin
++    for FT in test_float_types(), fixer in (false, true)
++        grid = YinYangGrid(default_arch, FT; size=(48, 16, 8), z=(0, 10000), radius=1e6, halo=(3, 3, 3))
++        dynamics = CompressibleDynamics(ExplicitTimeStepping(); reference_temperature=300)
++        model = AtmosphereModel(grid; dynamics, advection=WENO(order=5))
++        surface_pressure = Field{Center, Center, Nothing}(grid)
++        set!(surface_pressure, (λ, φ) -> FT(1e5) * (1 + FT(0.02) * sind(λ) * cosd(φ)))
++        set!(model; θ=FT(300),
++             u=(λ, φ, z) -> FT(10) * cosd(φ) + FT(2) * sind(2λ),
++             v=(λ, φ, z) -> FT(3) * cosd(λ) * cosd(φ),
++             ρ=HydrostaticallyBalancedDensity(; surface_pressure))
++        simulation = Simulation(model; Δt=FT(1), stop_time=FT(20), verbose=false)
++        fixer && add_conservation_fixer!(simulation)
++        callbacks = Tuple(cb for cb in values(simulation.callbacks) if cb.callsite isa Oceananigans.Simulations.ModelCallsite)
++        update_state!(model, callbacks)
++        for region in 1:2
++            residual = transport_residuals(model, region)
++            @test residual.x_error ≤ 16eps(FT) * residual.momentum_scale
++            @test residual.y_error ≤ 16eps(FT) * residual.momentum_scale
++            @test residual.tendency_error ≤ 512eps(FT) * residual.tendency_scale
++        end
++        run!(simulation)
++        @test model.clock.time == 20
++        for region in 1:2
++            state = prognostic_fields(model)
++            θ = Array(interior(getregion(state.ρθ, region))) ./ Array(interior(getregion(state.ρᵈ, region)))
++            @test all(isfinite, θ)
++            @test maximum(abs, θ .- FT(300)) ≤ 512eps(FT) * FT(300)
++        end
++    end
++end
