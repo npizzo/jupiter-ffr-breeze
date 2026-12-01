@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETED",
+  "parent_job": "2515730",
+  "cpu_check_job": "2518494",
+  "successful_gpu_job": "2518947",
+  "analysis_job": "2519013",
+  "cpu_restart_errors": {
+    "F": 0.0,
+    "G": 0.0
+  },
+  "gpu_allocations": [
+    {
+      "job": "2518562",
+      "state": "CANCELLED",
+      "seconds": 891,
+      "cleanup_seconds": 893,
+      "reason": "Cold-node startup did not reach first restart check or turbulence integration."
+    },
+    {
+      "job": "2518947",
+      "state": "COMPLETED",
+      "seconds": 397
+    }
+  ],
+  "gpu_seconds_total": 1288,
+  "gpu_seconds_including_cleanup": 1290,
+  "gpu_seconds_cap": 1800,
+  "workspace_expiry_utc": "2026-12-31T15:14:26Z",
+  "media_validation": "201 frames,16.75s,full decode passed on Unity; start/middle/end frames available, final and plots visually checked",
+  "data_locality": "All scientific computation and media generation on Unity; raw fields and checkpoints retained there.",
+  "diagnostics_serialization": "Public results.json removes whitespace only; values unchanged from Unity output."
+}

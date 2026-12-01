@@ -1,0 +1,12 @@
+{
+  "file": "fg-evolution.mp4",
+  "frames": 201,
+  "seconds": 16.75,
+  "width": 900,
+  "height": 736,
+  "full_decode_pass": true,
+  "bitrate_target": 250000,
+  "bytes": 423089,
+  "sha256": "6b55368be9e15ac8e30899817c5a30d2877bffd29e705a5428b5113d5648077c",
+  "note": "Compact web encode of the verified original render; same frames, timestamps and fixed scales. Original retained on Unity."
+}
