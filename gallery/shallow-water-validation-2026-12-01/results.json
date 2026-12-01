@@ -1,0 +1,2260 @@
+{
+  "status": "PASS_PRELIMINARY",
+  "checks": [
+    {
+      "name": "conservative_rest_n32_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_rest_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_inertial_n32_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_inertial_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n32_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n64_f1.0_a0.1 mass",
+      "value": 2.2204460492503126e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n128_f1.0_a0.1 mass",
+      "value": 2.2204460492503136e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n128_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n32_f1.0_a0.1 mass",
+      "value": 6.661338147750933e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n64_f1.0_a0.1 mass",
+      "value": 6.661338147750942e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a0.1 mass",
+      "value": 2.2304213997290463e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n128_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n128_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a-0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a-0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f-1.0_a-0.1 mass",
+      "value": 2.2304213997290463e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f-1.0_a-0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_rest_n32_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_rest_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_inertial_n32_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_inertial_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n32_f1.0_a0.1 mass",
+      "value": 2.220446049250313e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n64_f1.0_a0.1 mass",
+      "value": 2.2204460492503126e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n128_f1.0_a0.1 mass",
+      "value": 1.1102230246251568e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n128_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n32_f1.0_a0.1 mass",
+      "value": 1.7763568394002489e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n32_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n64_f1.0_a0.1 mass",
+      "value": 4.440892098500628e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a0.1 mass",
+      "value": 2.2304213997290463e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n128_f1.0_a0.1 mass",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n128_f1.0_a0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a-0.1 mass",
+      "value": 2.2110397554029765e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a-0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f-1.0_a-0.1 mass",
+      "value": 1.1152106998645232e-16,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f-1.0_a-0.1 positive finite state",
+      "value": 0.0,
+      "limit": 0.0,
+      "pass_test": true
+    },
+    {
+      "name": "conservative rest",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "conservative inertial",
+      "value": 2.0776568338144497e-06,
+      "limit": 1e-05,
+      "pass_test": true
+    },
+    {
+      "name": "conservative jet",
+      "value": 0.0027437108982632658,
+      "limit": 0.02,
+      "pass_test": true
+    },
+    {
+      "name": "conservative wave128",
+      "value": 0.0012615625143072755,
+      "limit": 0.02,
+      "pass_test": true
+    },
+    {
+      "name": "conservative wave refinement64/32",
+      "value": 0.25021683923161764,
+      "limit": 0.6,
+      "pass_test": true
+    },
+    {
+      "name": "conservative wave refinement128/64",
+      "value": 0.25005426407168213,
+      "limit": 0.6,
+      "pass_test": true
+    },
+    {
+      "name": "conservative hemispheric reflection",
+      "value": 4.551914400963142e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant rest",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant inertial",
+      "value": 2.0776568338144497e-06,
+      "limit": 1e-05,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant jet",
+      "value": 0.0027497263220331155,
+      "limit": 0.02,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant wave128",
+      "value": 0.0012615625619557041,
+      "limit": 0.02,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant wave refinement64/32",
+      "value": 0.2502168396475945,
+      "limit": 0.6,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant wave refinement128/64",
+      "value": 0.250054271257925,
+      "limit": 0.6,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant hemispheric reflection",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative CPU serialized restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant CPU serialized restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n64_f1.0_a0.1 CPU/GPU",
+      "value": 1.0587911840678754e-21,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a0.1 CPU/GPU",
+      "value": 5.329070518200751e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n64_f1.0_a0.1 CPU/GPU",
+      "value": 1.376428539288238e-21,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a0.1 CPU/GPU",
+      "value": 4.6629367034256575e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative GPU serialized restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant GPU serialized restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_rest_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_inertial_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_wave_n128_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 3.4271925850458982e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_jet_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 4.9960036108132044e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 4.440892098500626e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n128_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 6.661338147750939e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f1.0_a-0.1 host O0/O2 equivalence",
+      "value": 5.329070518200751e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative_vortex_n64_f-1.0_a-0.1 host O0/O2 equivalence",
+      "value": 4.440892098500626e-15,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_rest_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_inertial_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_wave_n128_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n32_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_jet_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n128_f1.0_a0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f1.0_a-0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant_vortex_n64_f-1.0_a-0.1 host O0/O2 equivalence",
+      "value": 0.0,
+      "limit": 1e-10,
+      "pass_test": true
+    },
+    {
+      "name": "conservative O0 CPU restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    },
+    {
+      "name": "vector_invariant O0 CPU restart",
+      "value": 0.0,
+      "limit": 1e-12,
+      "pass_test": true
+    }
+  ],
+  "cpu_runs": [
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_rest_n32_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.0,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.606081137,
+      "kind": "rest",
+      "n": 32,
+      "final": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.0,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.0,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 315,
+      "time": 6.283185307179561,
+      "dt": 0.019946620022792336,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_inertial_n32_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 2.0776568338144497e-06,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.15468984,
+      "kind": "inertial",
+      "n": 32,
+      "final": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 4.999979226098403e-05,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 5.000000000000005e-05,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 223,
+      "time": 4.442882938158362,
+      "dt": 0.019923241875149624,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_wave_n32_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.02016313126693365,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.389341107,
+      "kind": "wave",
+      "n": 32,
+      "final": {
+        "hmax": 1.000000996959261,
+        "energy_centered_estimate": 9.951848166749047e-13,
+        "hmin": 0.9999990030477599,
+        "mass": 1.0,
+        "zeta_rms": 7.059671413264416e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009951847266,
+        "energy_centered_estimate": 9.951963200814237e-13,
+        "hmin": 0.9999990048152734,
+        "mass": 1.0,
+        "zeta_rms": 7.05971445614113e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 393,
+      "time": 4.442882938158373,
+      "dt": 0.01130504564416887,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_wave_n64_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.00504515497462434,
+      "mass_relative_drift": 2.2204460492503126e-16,
+      "integration_seconds": 0.89966246,
+      "kind": "wave",
+      "n": 64,
+      "final": {
+        "hmax": 1.000000999032963,
+        "energy_centered_estimate": 9.987940516413615e-13,
+        "hmin": 0.9999990009743105,
+        "mass": 1.0000000000000004,
+        "zeta_rms": 7.06822087805649e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009987954561,
+        "energy_centered_estimate": 9.987961816585886e-13,
+        "hmin": 0.9999990012045438,
+        "mass": 1.0000000000000002,
+        "zeta_rms": 7.068228446857215e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 785,
+      "time": 4.442882938158345,
+      "dt": 0.00565972348809983,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_wave_n128_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.0012615625143072755,
+      "mass_relative_drift": 2.2204460492503136e-16,
+      "integration_seconds": 7.007467914,
+      "kind": "wave",
+      "n": 128,
+      "final": {
+        "hmax": 1.000000999732546,
+        "energy_centered_estimate": 9.996985958621098e-13,
+        "hmin": 0.9999990002748426,
+        "mass": 1.0,
+        "zeta_rms": 7.070356959069253e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009996988186,
+        "energy_centered_estimate": 9.996988640485165e-13,
+        "hmin": 0.9999990003011813,
+        "mass": 0.9999999999999998,
+        "zeta_rms": 7.070357906469788e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_jet_n32_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.0027437108982632658,
+      "mass_relative_drift": 6.661338147750933e-16,
+      "integration_seconds": 0.199619614,
+      "kind": "jet",
+      "n": 32,
+      "final": {
+        "hmax": 1.0496699451153382,
+        "energy_centered_estimate": 0.0012500000316821177,
+        "hmin": 0.9503048300442447,
+        "mass": 1.0000000000000002,
+        "zeta_rms": 0.035352837273809494,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.04975923633361,
+        "energy_centered_estimate": 0.0012500000000000007,
+        "hmin": 0.9502407636663901,
+        "mass": 1.0000000000000009,
+        "zeta_rms": 0.03529857228070564,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 883,
+      "time": 10.000000000000218,
+      "dt": 0.011325028312570781,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "conservative_jet_n64_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": 0.0006933313467858263,
+      "mass_relative_drift": 6.661338147750942e-16,
+      "integration_seconds": 0.944126582,
+      "kind": "jet",
+      "n": 64,
+      "final": {
+        "hmax": 1.0499167808072734,
+        "energy_centered_estimate": 0.0012500000034408373,
+        "hmin": 0.9500769654834866,
+        "mass": 1.0000000000000002,
+        "zeta_rms": 0.03535520123199222,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0499397728102586,
+        "energy_centered_estimate": 0.0012499999999999998,
+        "hmin": 0.9500602271897414,
+        "mass": 0.9999999999999996,
+        "zeta_rms": 0.03534114223428608,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": 0.1,
+      "id": "conservative_vortex_n64_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": null,
+      "mass_relative_drift": 2.2304213997290463e-16,
+      "integration_seconds": 0.478401664,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0001047973261188,
+        "energy_centered_estimate": 0.0002201070809287214,
+        "hmin": 0.8963931795768867,
+        "mass": 0.9955275938080823,
+        "zeta_rms": 0.020863694813102292,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 0.9999999999999999,
+        "energy_centered_estimate": 0.00022011285987843507,
+        "hmin": 0.8959621778149787,
+        "mass": 0.9955275938080825,
+        "zeta_rms": 0.02081530211125431,
+        "finite": true
+      },
+      "velocity_relative_change": 0.004227162285010792
+    },
+    {
+      "f": 1.0,
+      "steps": 925,
+      "time": 10.000000000000073,
+      "dt": 0.010810810810810811,
+      "L": 12.0,
+      "a": 0.1,
+      "id": "conservative_vortex_n128_f1.0_a0.1",
+      "formulation": "conservative",
+      "reference_relative_error": null,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 7.411540169,
+      "kind": "vortex",
+      "n": 128,
+      "final": {
+        "hmax": 1.0000275010980504,
+        "energy_centered_estimate": 0.0002204702020077274,
+        "hmin": 0.8953492311395591,
+        "mass": 0.9955275938087527,
+        "zeta_rms": 0.020882404071553267,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.0002204704521336358,
+        "hmin": 0.8952414097875298,
+        "mass": 0.9955275938087527,
+        "zeta_rms": 0.020870218050196097,
+        "finite": true
+      },
+      "velocity_relative_change": 0.0010504274896539086
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": -0.1,
+      "id": "conservative_vortex_n64_f1.0_a-0.1",
+      "formulation": "conservative",
+      "reference_relative_error": null,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.577240854,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0937226190208804,
+        "energy_centered_estimate": 0.00021525783133812736,
+        "hmin": 0.9998880384947693,
+        "mass": 1.0042542400354182,
+        "zeta_rms": 0.02086379144333963,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0942120674954423,
+        "energy_centered_estimate": 0.00021526435129123173,
+        "hmin": 1.0,
+        "mass": 1.0042542400354182,
+        "zeta_rms": 0.020823491759894973,
+        "finite": true
+      },
+      "velocity_relative_change": 0.004067612990546139
+    },
+    {
+      "f": -1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": -0.1,
+      "id": "conservative_vortex_n64_f-1.0_a-0.1",
+      "formulation": "conservative",
+      "reference_relative_error": null,
+      "mass_relative_drift": 2.2304213997290463e-16,
+      "integration_seconds": 0.473540455,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0001047973261188,
+        "energy_centered_estimate": 0.00022010708092872074,
+        "hmin": 0.8963931795768871,
+        "mass": 0.9955275938080823,
+        "zeta_rms": 0.02086369481310223,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 0.9999999999999999,
+        "energy_centered_estimate": 0.00022011285987843507,
+        "hmin": 0.8959621778149787,
+        "mass": 0.9955275938080825,
+        "zeta_rms": 0.02081530211125431,
+        "finite": true
+      },
+      "velocity_relative_change": 0.004227162285009448
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_rest_n32_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.0,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.220545807,
+      "kind": "rest",
+      "n": 32,
+      "final": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.0,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.0,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 315,
+      "time": 6.283185307179561,
+      "dt": 0.019946620022792336,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_inertial_n32_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 2.0776568338144497e-06,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 0.105708512,
+      "kind": "inertial",
+      "n": 32,
+      "final": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 4.999979226098403e-05,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 5.000000000000005e-05,
+        "hmin": 1.0,
+        "mass": 1.0,
+        "zeta_rms": 0.0,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 223,
+      "time": 4.442882938158362,
+      "dt": 0.019923241875149624,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_wave_n32_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.020163131415499157,
+      "mass_relative_drift": 2.220446049250313e-16,
+      "integration_seconds": 0.131480747,
+      "kind": "wave",
+      "n": 32,
+      "final": {
+        "hmax": 1.0000009969592718,
+        "energy_centered_estimate": 9.951848164276718e-13,
+        "hmin": 0.9999990030477695,
+        "mass": 1.0000000000000002,
+        "zeta_rms": 7.05967141430122e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009951847266,
+        "energy_centered_estimate": 9.951963200814233e-13,
+        "hmin": 0.9999990048152734,
+        "mass": 1.0,
+        "zeta_rms": 7.05971445614113e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 393,
+      "time": 4.442882938158373,
+      "dt": 0.01130504564416887,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_wave_n64_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.005045155020185328,
+      "mass_relative_drift": 2.2204460492503126e-16,
+      "integration_seconds": 0.432845085,
+      "kind": "wave",
+      "n": 64,
+      "final": {
+        "hmax": 1.0000009990329652,
+        "energy_centered_estimate": 9.987940518339482e-13,
+        "hmin": 0.9999990009743136,
+        "mass": 1.0000000000000004,
+        "zeta_rms": 7.068220878596746e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009987954561,
+        "energy_centered_estimate": 9.987961816585886e-13,
+        "hmin": 0.9999990012045438,
+        "mass": 1.0000000000000002,
+        "zeta_rms": 7.068228446857215e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 785,
+      "time": 4.442882938158345,
+      "dt": 0.00565972348809983,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_wave_n128_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.0012615625619557041,
+      "mass_relative_drift": 1.1102230246251568e-16,
+      "integration_seconds": 1.843533418,
+      "kind": "wave",
+      "n": 128,
+      "final": {
+        "hmax": 1.0000009997325485,
+        "energy_centered_estimate": 9.996985957132995e-13,
+        "hmin": 0.9999990002748447,
+        "mass": 0.9999999999999999,
+        "zeta_rms": 7.070356958718933e-07,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0000009996988186,
+        "energy_centered_estimate": 9.996988640485167e-13,
+        "hmin": 0.9999990003011813,
+        "mass": 0.9999999999999998,
+        "zeta_rms": 7.070357906469788e-07,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_jet_n32_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.0027497263220331155,
+      "mass_relative_drift": 1.7763568394002489e-15,
+      "integration_seconds": 0.163978326,
+      "kind": "jet",
+      "n": 32,
+      "final": {
+        "hmax": 1.0496791687813698,
+        "energy_centered_estimate": 0.001249999972220803,
+        "hmin": 0.9503145277255117,
+        "mass": 0.9999999999999991,
+        "zeta_rms": 0.035353021192736284,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.04975923633361,
+        "energy_centered_estimate": 0.0012500000000000007,
+        "hmin": 0.9502407636663901,
+        "mass": 1.0000000000000009,
+        "zeta_rms": 0.03529857228070564,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 883,
+      "time": 10.000000000000218,
+      "dt": 0.011325028312570781,
+      "L": 6.283185307179586,
+      "a": 0.1,
+      "id": "vector_invariant_jet_n64_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": 0.0006947344917582636,
+      "mass_relative_drift": 4.440892098500628e-16,
+      "integration_seconds": 0.594514945,
+      "kind": "jet",
+      "n": 64,
+      "final": {
+        "hmax": 1.0499190652916266,
+        "energy_centered_estimate": 0.0012499999999306688,
+        "hmin": 0.9500793718926179,
+        "mass": 1.0,
+        "zeta_rms": 0.035355248350153946,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0499397728102586,
+        "energy_centered_estimate": 0.0012499999999999998,
+        "hmin": 0.9500602271897414,
+        "mass": 0.9999999999999996,
+        "zeta_rms": 0.03534114223428608,
+        "finite": true
+      }
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": 0.1,
+      "id": "vector_invariant_vortex_n64_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": null,
+      "mass_relative_drift": 2.2304213997290463e-16,
+      "integration_seconds": 0.482505013,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0001152629647065,
+        "energy_centered_estimate": 0.00022013725249136605,
+        "hmin": 0.8964634892955166,
+        "mass": 0.9955275938080823,
+        "zeta_rms": 0.020873512805388104,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 0.9999999999999999,
+        "energy_centered_estimate": 0.00022014215519221782,
+        "hmin": 0.8959621778149787,
+        "mass": 0.9955275938080825,
+        "zeta_rms": 0.020819869208946892,
+        "finite": true
+      },
+      "velocity_relative_change": 0.005246907227315011
+    },
+    {
+      "f": 1.0,
+      "steps": 925,
+      "time": 10.000000000000073,
+      "dt": 0.010810810810810811,
+      "L": 12.0,
+      "a": 0.1,
+      "id": "vector_invariant_vortex_n128_f1.0_a0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": null,
+      "mass_relative_drift": 0.0,
+      "integration_seconds": 4.537232296,
+      "kind": "vortex",
+      "n": 128,
+      "final": {
+        "hmax": 1.0000303237206773,
+        "energy_centered_estimate": 0.0002204775658855955,
+        "hmin": 0.8953673550665762,
+        "mass": 0.9955275938087527,
+        "zeta_rms": 0.020884800259229976,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0,
+        "energy_centered_estimate": 0.00022047783398615334,
+        "hmin": 0.8952414097875298,
+        "mass": 0.9955275938087527,
+        "zeta_rms": 0.02087136649343984,
+        "finite": true
+      },
+      "velocity_relative_change": 0.001307448575877421
+    },
+    {
+      "f": 1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": -0.1,
+      "id": "vector_invariant_vortex_n64_f1.0_a-0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": null,
+      "mass_relative_drift": 2.2110397554029765e-16,
+      "integration_seconds": 0.45934287,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0937947853171597,
+        "energy_centered_estimate": 0.00021523274428533252,
+        "hmin": 0.999899982828109,
+        "mass": 1.0042542400354184,
+        "zeta_rms": 0.020856758168410563,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 1.0942120674954423,
+        "energy_centered_estimate": 0.00021523741176963316,
+        "hmin": 1.0,
+        "mass": 1.0042542400354182,
+        "zeta_rms": 0.020819869208946892,
+        "finite": true
+      },
+      "velocity_relative_change": 0.0046087407044387635
+    },
+    {
+      "f": -1.0,
+      "steps": 500,
+      "time": 9.999999999999876,
+      "dt": 0.02,
+      "L": 12.0,
+      "a": -0.1,
+      "id": "vector_invariant_vortex_n64_f-1.0_a-0.1",
+      "formulation": "vector_invariant",
+      "reference_relative_error": null,
+      "mass_relative_drift": 1.1152106998645232e-16,
+      "integration_seconds": 0.588472036,
+      "kind": "vortex",
+      "n": 64,
+      "final": {
+        "hmax": 1.0001152629647065,
+        "energy_centered_estimate": 0.0002201372524913661,
+        "hmin": 0.8964634892955166,
+        "mass": 0.9955275938080824,
+        "zeta_rms": 0.0208735128053881,
+        "finite": true
+      },
+      "initial": {
+        "hmax": 0.9999999999999999,
+        "energy_centered_estimate": 0.00022014215519221782,
+        "hmin": 0.8959621778149787,
+        "mass": 0.9955275938080825,
+        "zeta_rms": 0.020819869208946892,
+        "finite": true
+      },
+      "velocity_relative_change": 0.005246907227315011
+    }
+  ],
+  "cpu_restart": [
+    {
+      "max_absolute_error": 0.0,
+      "pass": true,
+      "formulation": "conservative"
+    },
+    {
+      "max_absolute_error": 0.0,
+      "pass": true,
+      "formulation": "vector_invariant"
+    }
+  ],
+  "cpu_failures": [],
+  "gpu": {
+    "failures": [],
+    "complete": true,
+    "restart": [
+      {
+        "max_absolute_error": 0.0,
+        "pass": true,
+        "formulation": "conservative"
+      },
+      {
+        "max_absolute_error": 0.0,
+        "pass": true,
+        "formulation": "vector_invariant"
+      }
+    ],
+    "runs": [
+      {
+        "f": 1.0,
+        "steps": 50,
+        "time": 1.0000000000000004,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_rest_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 1.429421693,
+        "kind": "rest",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 393,
+        "time": 4.442882938158373,
+        "dt": 0.01130504564416887,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_wave_n64_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0050451549746243956,
+        "mass_relative_drift": 1.1102230246251565e-15,
+        "integration_seconds": 1.471091847,
+        "kind": "wave",
+        "n": 64,
+        "final": {
+          "hmax": 1.000000999032963,
+          "energy_centered_estimate": 9.987940516413613e-13,
+          "hmin": 0.9999990009743105,
+          "mass": 1.000000000000001,
+          "zeta_rms": 7.068220878056495e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009987954561,
+          "energy_centered_estimate": 9.987961816585874e-13,
+          "hmin": 0.9999990012045438,
+          "mass": 1.0,
+          "zeta_rms": 7.068228446857209e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 100,
+        "time": 2.0000000000000013,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_jet_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0032125457355382356,
+        "mass_relative_drift": 1.2878587085651732e-14,
+        "integration_seconds": 0.075100395,
+        "kind": "jet",
+        "n": 32,
+        "final": {
+          "hmax": 1.049595299532734,
+          "energy_centered_estimate": 0.0012500000372116177,
+          "hmin": 0.9503885790042337,
+          "mass": 0.9999999999999936,
+          "zeta_rms": 0.035408918413194504,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.04975923633361,
+          "energy_centered_estimate": 0.0012500000000000046,
+          "hmin": 0.9502407636663901,
+          "mass": 1.0000000000000064,
+          "zeta_rms": 0.03529857228070572,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "conservative_vortex_n64_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.3382528398374257e-15,
+        "integration_seconds": 0.200058904,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0001047973261177,
+          "energy_centered_estimate": 0.0002201070809287206,
+          "hmin": 0.8963931795768872,
+          "mass": 0.9955275938080828,
+          "zeta_rms": 0.02086369481310225,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201128598784354,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020815302111254288,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 50,
+        "time": 1.0000000000000004,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_rest_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 2.217435937,
+        "kind": "rest",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 393,
+        "time": 4.442882938158373,
+        "dt": 0.01130504564416887,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_wave_n64_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0050451550201853265,
+        "mass_relative_drift": 6.661338147750939e-16,
+        "integration_seconds": 1.957727811,
+        "kind": "wave",
+        "n": 64,
+        "final": {
+          "hmax": 1.0000009990329652,
+          "energy_centered_estimate": 9.987940518339496e-13,
+          "hmin": 0.9999990009743136,
+          "mass": 1.0000000000000007,
+          "zeta_rms": 7.068220878596753e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009987954561,
+          "energy_centered_estimate": 9.987961816585892e-13,
+          "hmin": 0.9999990012045438,
+          "mass": 1.0,
+          "zeta_rms": 7.068228446857209e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 100,
+        "time": 2.0000000000000013,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_jet_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0032187240734385942,
+        "mass_relative_drift": 6.7723604502134115e-15,
+        "integration_seconds": 0.023977329,
+        "kind": "jet",
+        "n": 32,
+        "final": {
+          "hmax": 1.049601076035685,
+          "energy_centered_estimate": 0.0012500000060780175,
+          "hmin": 0.9503950760236053,
+          "mass": 0.9999999999999997,
+          "zeta_rms": 0.03540918194219255,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.04975923633361,
+          "energy_centered_estimate": 0.0012500000000000046,
+          "hmin": 0.9502407636663901,
+          "mass": 1.0000000000000064,
+          "zeta_rms": 0.03529857228070572,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "vector_invariant_vortex_n64_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.7843371197832343e-15,
+        "integration_seconds": 0.135537402,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0001152629647072,
+          "energy_centered_estimate": 0.00022013725249136633,
+          "hmin": 0.8964634892955157,
+          "mass": 0.9955275938080823,
+          "zeta_rms": 0.02087351280538811,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201421551922184,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020819869208946892,
+          "finite": true
+        }
+      }
+    ]
+  },
+  "media": [
+    {
+      "file": "conservative-vortex.mp4",
+      "frames": 53,
+      "duration": 5.3,
+      "bytes": 53458,
+      "decode": "PASS"
+    },
+    {
+      "file": "vector_invariant-vortex.mp4",
+      "frames": 53,
+      "duration": 5.3,
+      "bytes": 53888,
+      "decode": "PASS"
+    }
+  ],
+  "limitations": [
+    "No forced turbulence, beta, imposed strain, positivity stress test or Polvani reproduction yet.",
+    "Energy is a cell-centered diagnostic estimate, not a closed native discrete energy budget.",
+    "Short gradient-wind vortex test ends at tf=10 (two inverse peak-vorticity times).",
+    "Gaussian velocity has exponentially small but nonzero periodic-boundary mismatch.",
+    "Numerical advection differs between formulations; effects cannot be attributed solely to variable choice."
+  ],
+  "environment": {
+    "julia": "1.12.7",
+    "utc": "2026-12-01T05:28:50.214",
+    "oceananigans": "0.117.2",
+    "slurm_job_id": "2500820",
+    "mode": "cpu",
+    "source_sha256": "e6a18fff3b6af107c9f4b8585b93875f947b602a45cf8f693eecbeca40dc6234"
+  },
+  "cpu_o0_preflight": {
+    "failures": [],
+    "complete": true,
+    "restart": [
+      {
+        "max_absolute_error": 0.0,
+        "pass": true,
+        "formulation": "conservative"
+      },
+      {
+        "max_absolute_error": 0.0,
+        "pass": true,
+        "formulation": "vector_invariant"
+      }
+    ],
+    "runs": [
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_rest_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 3.342574609,
+        "kind": "rest",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 315,
+        "time": 6.283185307179561,
+        "dt": 0.019946620022792336,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_inertial_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 2.077656833814469e-06,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 1.095585682,
+        "kind": "inertial",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 4.999979226098309e-05,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 5.000000000000093e-05,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 223,
+        "time": 4.442882938158362,
+        "dt": 0.019923241875149624,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_wave_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.02016313126693366,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 0.991698807,
+        "kind": "wave",
+        "n": 32,
+        "final": {
+          "hmax": 1.000000996959261,
+          "energy_centered_estimate": 9.951848166749027e-13,
+          "hmin": 0.9999990030477599,
+          "mass": 1.0,
+          "zeta_rms": 7.059671413264414e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009951847266,
+          "energy_centered_estimate": 9.951963200814229e-13,
+          "hmin": 0.9999990048152734,
+          "mass": 1.0,
+          "zeta_rms": 7.059714456141125e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 393,
+        "time": 4.442882938158373,
+        "dt": 0.01130504564416887,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_wave_n64_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.005045154974624342,
+        "mass_relative_drift": 1.1102230246251565e-15,
+        "integration_seconds": 3.605076642,
+        "kind": "wave",
+        "n": 64,
+        "final": {
+          "hmax": 1.000000999032963,
+          "energy_centered_estimate": 9.987940516413611e-13,
+          "hmin": 0.9999990009743105,
+          "mass": 1.000000000000001,
+          "zeta_rms": 7.068220878056499e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009987954561,
+          "energy_centered_estimate": 9.987961816585874e-13,
+          "hmin": 0.9999990012045438,
+          "mass": 1.0,
+          "zeta_rms": 7.068228446857209e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 785,
+        "time": 4.442882938158345,
+        "dt": 0.00565972348809983,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_wave_n128_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0012615625143072731,
+        "mass_relative_drift": 2.220446049250313e-16,
+        "integration_seconds": 13.913835542,
+        "kind": "wave",
+        "n": 128,
+        "final": {
+          "hmax": 1.000000999732546,
+          "energy_centered_estimate": 9.996985958621092e-13,
+          "hmin": 0.9999990002748426,
+          "mass": 1.0000000000000002,
+          "zeta_rms": 7.07035695906925e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009996988186,
+          "energy_centered_estimate": 9.996988640485199e-13,
+          "hmin": 0.9999990003011813,
+          "mass": 1.0,
+          "zeta_rms": 7.070357906469788e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_jet_n32_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.0027437108982595205,
+        "mass_relative_drift": 1.5543122344752091e-15,
+        "integration_seconds": 2.381170794,
+        "kind": "jet",
+        "n": 32,
+        "final": {
+          "hmax": 1.0496699451153386,
+          "energy_centered_estimate": 0.0012500000316821198,
+          "hmin": 0.9503048300442442,
+          "mass": 1.0000000000000049,
+          "zeta_rms": 0.03535283727380947,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.04975923633361,
+          "energy_centered_estimate": 0.0012500000000000046,
+          "hmin": 0.9502407636663901,
+          "mass": 1.0000000000000064,
+          "zeta_rms": 0.03529857228070572,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 883,
+        "time": 10.000000000000218,
+        "dt": 0.011325028312570781,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "conservative_jet_n64_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": 0.000693331346784195,
+        "mass_relative_drift": 5.10702591327572e-15,
+        "integration_seconds": 11.013818091,
+        "kind": "jet",
+        "n": 64,
+        "final": {
+          "hmax": 1.0499167808072742,
+          "energy_centered_estimate": 0.001250000003440838,
+          "hmin": 0.9500769654834851,
+          "mass": 0.9999999999999949,
+          "zeta_rms": 0.035355201231992095,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0499397728102586,
+          "energy_centered_estimate": 0.0012499999999999998,
+          "hmin": 0.9500602271897414,
+          "mass": 1.0,
+          "zeta_rms": 0.03534114223428587,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "conservative_vortex_n64_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.3382528398374257e-15,
+        "integration_seconds": 4.183701212,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0001047973261192,
+          "energy_centered_estimate": 0.0002201070809287207,
+          "hmin": 0.8963931795768872,
+          "mass": 0.9955275938080828,
+          "zeta_rms": 0.02086369481310228,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201128598784354,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020815302111254288,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 925,
+        "time": 10.000000000000073,
+        "dt": 0.010810810810810811,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "conservative_vortex_n128_f1.0_a0.1",
+        "formulation": "conservative",
+        "reference_relative_error": null,
+        "mass_relative_drift": 5.576053499318861e-16,
+        "integration_seconds": 16.448539633,
+        "kind": "vortex",
+        "n": 128,
+        "final": {
+          "hmax": 1.0000275010980502,
+          "energy_centered_estimate": 0.00022047020200772772,
+          "hmin": 0.8953492311395593,
+          "mass": 0.9955275938087524,
+          "zeta_rms": 0.02088240407155328,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0002204704521336359,
+          "hmin": 0.8952414097875298,
+          "mass": 0.995527593808753,
+          "zeta_rms": 0.0208702180501961,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": -0.1,
+        "id": "conservative_vortex_n64_f1.0_a-0.1",
+        "formulation": "conservative",
+        "reference_relative_error": null,
+        "mass_relative_drift": 4.422079510805952e-16,
+        "integration_seconds": 4.272796505,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0937226190208817,
+          "energy_centered_estimate": 0.00021525783133812792,
+          "hmin": 0.9998880384947703,
+          "mass": 1.0042542400354189,
+          "zeta_rms": 0.02086379144333961,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0942120674954423,
+          "energy_centered_estimate": 0.000215264351291232,
+          "hmin": 1.0,
+          "mass": 1.0042542400354184,
+          "zeta_rms": 0.02082349175989498,
+          "finite": true
+        }
+      },
+      {
+        "f": -1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": -0.1,
+        "id": "conservative_vortex_n64_f-1.0_a-0.1",
+        "formulation": "conservative",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.3382528398374257e-15,
+        "integration_seconds": 4.356269675,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.000104797326119,
+          "energy_centered_estimate": 0.00022010708092872052,
+          "hmin": 0.8963931795768871,
+          "mass": 0.9955275938080828,
+          "zeta_rms": 0.02086369481310223,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201128598784354,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020815302111254288,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_rest_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 2.108963171,
+        "kind": "rest",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.0,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 315,
+        "time": 6.283185307179561,
+        "dt": 0.019946620022792336,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_inertial_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 2.077656833814469e-06,
+        "mass_relative_drift": 0.0,
+        "integration_seconds": 1.203257127,
+        "kind": "inertial",
+        "n": 32,
+        "final": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 4.999979226098309e-05,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 5.000000000000093e-05,
+          "hmin": 1.0,
+          "mass": 1.0,
+          "zeta_rms": 0.0,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 223,
+        "time": 4.442882938158362,
+        "dt": 0.019923241875149624,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_wave_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.020163131415499164,
+        "mass_relative_drift": 3.3306690738754696e-16,
+        "integration_seconds": 1.064201785,
+        "kind": "wave",
+        "n": 32,
+        "final": {
+          "hmax": 1.0000009969592718,
+          "energy_centered_estimate": 9.951848164276694e-13,
+          "hmin": 0.9999990030477695,
+          "mass": 0.9999999999999997,
+          "zeta_rms": 7.059671414301219e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009951847266,
+          "energy_centered_estimate": 9.95196320081419e-13,
+          "hmin": 0.9999990048152734,
+          "mass": 1.0,
+          "zeta_rms": 7.059714456141125e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 393,
+        "time": 4.442882938158373,
+        "dt": 0.01130504564416887,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_wave_n64_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0050451550201853265,
+        "mass_relative_drift": 6.661338147750939e-16,
+        "integration_seconds": 2.949409711,
+        "kind": "wave",
+        "n": 64,
+        "final": {
+          "hmax": 1.0000009990329652,
+          "energy_centered_estimate": 9.987940518339496e-13,
+          "hmin": 0.9999990009743136,
+          "mass": 1.0000000000000007,
+          "zeta_rms": 7.068220878596746e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009987954561,
+          "energy_centered_estimate": 9.987961816585892e-13,
+          "hmin": 0.9999990012045438,
+          "mass": 1.0,
+          "zeta_rms": 7.068228446857209e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 785,
+        "time": 4.442882938158345,
+        "dt": 0.00565972348809983,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_wave_n128_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0012615625619557028,
+        "mass_relative_drift": 1.4432899320127035e-15,
+        "integration_seconds": 12.810881577,
+        "kind": "wave",
+        "n": 128,
+        "final": {
+          "hmax": 1.0000009997325485,
+          "energy_centered_estimate": 9.996985957133013e-13,
+          "hmin": 0.9999990002748447,
+          "mass": 0.9999999999999986,
+          "zeta_rms": 7.070356958718934e-07,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0000009996988186,
+          "energy_centered_estimate": 9.996988640485138e-13,
+          "hmin": 0.9999990003011813,
+          "mass": 1.0,
+          "zeta_rms": 7.070357906469788e-07,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_jet_n32_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0027497263220331177,
+        "mass_relative_drift": 6.2172489379008364e-15,
+        "integration_seconds": 2.687195249,
+        "kind": "jet",
+        "n": 32,
+        "final": {
+          "hmax": 1.0496791687813698,
+          "energy_centered_estimate": 0.0012499999722207936,
+          "hmin": 0.9503145277255117,
+          "mass": 1.0000000000000002,
+          "zeta_rms": 0.03535302119273632,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.04975923633361,
+          "energy_centered_estimate": 0.0012500000000000046,
+          "hmin": 0.9502407636663901,
+          "mass": 1.0000000000000064,
+          "zeta_rms": 0.03529857228070572,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 883,
+        "time": 10.000000000000218,
+        "dt": 0.011325028312570781,
+        "L": 6.283185307179586,
+        "a": 0.1,
+        "id": "vector_invariant_jet_n64_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": 0.0006947344917582637,
+        "mass_relative_drift": 3.774758283725532e-15,
+        "integration_seconds": 6.814324356,
+        "kind": "jet",
+        "n": 64,
+        "final": {
+          "hmax": 1.0499190652916266,
+          "energy_centered_estimate": 0.0012499999999306616,
+          "hmin": 0.9500793718926179,
+          "mass": 0.9999999999999962,
+          "zeta_rms": 0.03535524835015399,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0499397728102586,
+          "energy_centered_estimate": 0.0012499999999999998,
+          "hmin": 0.9500602271897414,
+          "mass": 1.0,
+          "zeta_rms": 0.03534114223428587,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "vector_invariant_vortex_n64_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.56129497981033e-15,
+        "integration_seconds": 3.758426765,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0001152629647065,
+          "energy_centered_estimate": 0.00022013725249136616,
+          "hmin": 0.8964634892955166,
+          "mass": 0.9955275938080825,
+          "zeta_rms": 0.0208735128053881,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201421551922184,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020819869208946892,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 925,
+        "time": 10.000000000000073,
+        "dt": 0.010810810810810811,
+        "L": 12.0,
+        "a": 0.1,
+        "id": "vector_invariant_vortex_n128_f1.0_a0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.1152106998637723e-16,
+        "integration_seconds": 15.235428782,
+        "kind": "vortex",
+        "n": 128,
+        "final": {
+          "hmax": 1.0000303237206773,
+          "energy_centered_estimate": 0.00022047756588559564,
+          "hmin": 0.8953673550665762,
+          "mass": 0.9955275938087531,
+          "zeta_rms": 0.020884800259229976,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0,
+          "energy_centered_estimate": 0.00022047783398615334,
+          "hmin": 0.8952414097875298,
+          "mass": 0.995527593808753,
+          "zeta_rms": 0.020871366493439836,
+          "finite": true
+        }
+      },
+      {
+        "f": 1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": -0.1,
+        "id": "vector_invariant_vortex_n64_f1.0_a-0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": null,
+        "mass_relative_drift": 2.211039755402976e-16,
+        "integration_seconds": 3.742491037,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0937947853171597,
+          "energy_centered_estimate": 0.00021523274428533255,
+          "hmin": 0.999899982828109,
+          "mass": 1.0042542400354186,
+          "zeta_rms": 0.02085675816841057,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 1.0942120674954423,
+          "energy_centered_estimate": 0.0002152374117696334,
+          "hmin": 1.0,
+          "mass": 1.0042542400354184,
+          "zeta_rms": 0.020819869208946892,
+          "finite": true
+        }
+      },
+      {
+        "f": -1.0,
+        "steps": 500,
+        "time": 9.999999999999876,
+        "dt": 0.02,
+        "L": 12.0,
+        "a": -0.1,
+        "id": "vector_invariant_vortex_n64_f-1.0_a-0.1",
+        "formulation": "vector_invariant",
+        "reference_relative_error": null,
+        "mass_relative_drift": 1.56129497981033e-15,
+        "integration_seconds": 3.530913407,
+        "kind": "vortex",
+        "n": 64,
+        "final": {
+          "hmax": 1.0001152629647065,
+          "energy_centered_estimate": 0.00022013725249136624,
+          "hmin": 0.8964634892955166,
+          "mass": 0.9955275938080825,
+          "zeta_rms": 0.020873512805388097,
+          "finite": true
+        },
+        "initial": {
+          "hmax": 0.9999999999999999,
+          "energy_centered_estimate": 0.0002201421551922184,
+          "hmin": 0.8959621778149787,
+          "mass": 0.9955275938080841,
+          "zeta_rms": 0.020819869208946892,
+          "finite": true
+        }
+      }
+    ]
+  },
+  "operational_notes": [
+    "First GPU allocation 2501154 was stopped after 13m44s during startup, without producing a test state.",
+    "The replacement allocation uses Julia host optimization -O0 with the identical frozen scientific driver and a complete CPU preflight."
+  ],
+  "gpu_environment": {
+    "julia": "1.12.7",
+    "utc": "2026-12-01T05:56:18.345",
+    "oceananigans": "0.117.2",
+    "slurm_job_id": "2502296",
+    "mode": "gpu",
+    "source_sha256": "e6a18fff3b6af107c9f4b8585b93875f947b602a45cf8f693eecbeca40dc6234"
+  },
+  "gpu_hardware": "name, driver_version, memory.total [MiB]\nNVIDIA A100-SXM4-80GB, 595.91.07, 81920 MiB\n"
+}
