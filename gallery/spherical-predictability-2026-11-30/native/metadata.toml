@@ -1,0 +1,180 @@
+shape = [204, 76, 3, 4]
+fields = ["native_vertical_vorticity", "native_horizontal_divergence", "relative_horizontal_mass_divergence", "horizontal_speed"]
+status = "COMPLETE"
+heights_m = [625.0, 4375.0, 9375.0]
+scope = "Checkpoint reconstruction with pinned halo exchange and installed normal-face repair; no time evolution. Native operators before remapping. Edge distance is logical-cell distance, not physical great-circle distance. Instantaneous owned mass-divergence/face budget is not the time-integrated fixer correction or full acoustic energy budget."
+geometry_fields = ["longitude", "latitude", "own_edge_distance_cells", "other_edge_signed_distance_cells", "area", "owned_fraction"]
+
+[[records]]
+panel = 1
+case = "inviscid"
+ownership_face_sum_kg_s = -1.2173896767728586e7
+time_aU = 0.0
+mass = 4.787238240000846e16
+owned_horizontal_mass_divergence_kg_s = -1.2173896767656144e7
+[[records]]
+panel = 2
+case = "inviscid"
+ownership_face_sum_kg_s = -1.6165231460067969e7
+time_aU = 0.0
+mass = 4.788369988094508e16
+owned_horizontal_mass_divergence_kg_s = -1.6165231460053679e7
+[[records]]
+panel = 1
+case = "inviscid"
+ownership_face_sum_kg_s = 2.1260175865717334e8
+time_aU = 1.0
+mass = 4.787446408020016e16
+owned_horizontal_mass_divergence_kg_s = 2.1260175865718356e8
+[[records]]
+panel = 2
+case = "inviscid"
+ownership_face_sum_kg_s = 1.411375557580605e8
+time_aU = 1.0
+mass = 4.788161820075452e16
+owned_horizontal_mass_divergence_kg_s = 1.4113755575799042e8
+[[records]]
+panel = 1
+case = "inviscid"
+ownership_face_sum_kg_s = 7.984657553166245e8
+time_aU = 2.0
+mass = 4.78725469325246e16
+owned_horizontal_mass_divergence_kg_s = 7.984657553167436e8
+[[records]]
+panel = 2
+case = "inviscid"
+ownership_face_sum_kg_s = 1.1462875672548983e9
+time_aU = 2.0
+mass = 4.7883535348429896e16
+owned_horizontal_mass_divergence_kg_s = 1.1462875672548335e9
+[[records]]
+panel = 1
+case = "inviscid"
+ownership_face_sum_kg_s = 8.654281020406477e8
+time_aU = 3.0
+mass = 4.787998305200976e16
+owned_horizontal_mass_divergence_kg_s = 8.654281020407723e8
+[[records]]
+panel = 2
+case = "inviscid"
+ownership_face_sum_kg_s = 4.0018023126011753e8
+time_aU = 3.0
+mass = 4.7876099228945384e16
+owned_horizontal_mass_divergence_kg_s = 4.0018023126002985e8
+[[records]]
+panel = 1
+case = "diffusive"
+ownership_face_sum_kg_s = -1.2173896767728586e7
+time_aU = 0.0
+mass = 4.787238240000846e16
+owned_horizontal_mass_divergence_kg_s = -1.2173896767656144e7
+[[records]]
+panel = 2
+case = "diffusive"
+ownership_face_sum_kg_s = -1.6165231460067969e7
+time_aU = 0.0
+mass = 4.788369988094508e16
+owned_horizontal_mass_divergence_kg_s = -1.6165231460053679e7
+[[records]]
+panel = 1
+case = "diffusive"
+ownership_face_sum_kg_s = 5.851805718601114e7
+time_aU = 1.0
+mass = 4.787468503217165e16
+owned_horizontal_mass_divergence_kg_s = 5.8518057185816914e7
+[[records]]
+panel = 2
+case = "diffusive"
+ownership_face_sum_kg_s = -2.383227875682536e7
+time_aU = 1.0
+mass = 4.788139724878296e16
+owned_horizontal_mass_divergence_kg_s = -2.383227875678665e7
+[[records]]
+panel = 1
+case = "diffusive"
+ownership_face_sum_kg_s = 4.91642388250286e8
+time_aU = 2.0
+mass = 4.78724432181824e16
+owned_horizontal_mass_divergence_kg_s = 4.91642388250328e8
+[[records]]
+panel = 2
+case = "diffusive"
+ownership_face_sum_kg_s = 7.026115159602002e8
+time_aU = 2.0
+mass = 4.788363906277118e16
+owned_horizontal_mass_divergence_kg_s = 7.026115159600794e8
+[[records]]
+panel = 1
+case = "diffusive"
+ownership_face_sum_kg_s = 2.815004540004984e8
+time_aU = 3.0
+mass = 4.788015507742788e16
+owned_horizontal_mass_divergence_kg_s = 2.815004540004797e8
+[[records]]
+panel = 2
+case = "diffusive"
+ownership_face_sum_kg_s = 5.752082865762732e8
+time_aU = 3.0
+mass = 4.787592720352652e16
+owned_horizontal_mass_divergence_kg_s = 5.75208286576171e8
+[[records]]
+panel = 1
+case = "neutral"
+ownership_face_sum_kg_s = 4.583969712257385e-6
+time_aU = 0.0
+mass = 4.789568222623443e16
+owned_horizontal_mass_divergence_kg_s = 3.381930152590584e-14
+[[records]]
+panel = 2
+case = "neutral"
+ownership_face_sum_kg_s = 0.0005574640817940235
+time_aU = 0.0
+mass = 4.789145836011993e16
+owned_horizontal_mass_divergence_kg_s = 3.972463409007004e-6
+[[records]]
+panel = 1
+case = "neutral"
+ownership_face_sum_kg_s = 2.6175679014366115e6
+time_aU = 1.0
+mass = 4.7895683710928744e16
+owned_horizontal_mass_divergence_kg_s = 2.617567901424482e6
+[[records]]
+panel = 2
+case = "neutral"
+ownership_face_sum_kg_s = 2.4760250543817924e6
+time_aU = 1.0
+mass = 4.7891456875424776e16
+owned_horizontal_mass_divergence_kg_s = 2.47602505368196e6
+[[records]]
+panel = 1
+case = "neutral"
+ownership_face_sum_kg_s = 3.9402951037272885e6
+time_aU = 2.0
+mass = 4.789568278091538e16
+owned_horizontal_mass_divergence_kg_s = 3.9402951037285384e6
+[[records]]
+panel = 2
+case = "neutral"
+ownership_face_sum_kg_s = 3.865136892779789e6
+time_aU = 2.0
+mass = 4.789145780543806e16
+owned_horizontal_mass_divergence_kg_s = 3.865136892130839e6
+[[records]]
+panel = 1
+case = "neutral"
+ownership_face_sum_kg_s = 5.133466725088609e6
+time_aU = 3.0
+mass = 4.789568330136448e16
+owned_horizontal_mass_divergence_kg_s = 5.133466725083226e6
+[[records]]
+panel = 2
+case = "neutral"
+ownership_face_sum_kg_s = 5.3167004548859885e6
+time_aU = 3.0
+mass = 4.789145728498812e16
+owned_horizontal_mass_divergence_kg_s = 5.316700454301635e6
+
+[cases]
+inviscid = "acoustic-overlap-gpu-2445121/data/decay"
+diffusive = "horizontal-diffusion-gpu-2452834/data/decay"
+neutral = "neutral-solid-gpu-2446456/data/solid"

@@ -1,0 +1,24 @@
+restart_time_aU = 1.6
+status = "COMPLETE"
+scope = "Unchanged rotating control continued from an exact saved state on an A100. Same physical/numerical settings and original initial-state reference. Nine original GPU checks reused; this device verifies exact restoration. No extension beyond the original3a/U target."
+mass_relative_error = 1.3322676295501878e-15
+wall_seconds = 650.009606969
+restart_checkpoint = "/work/pi_nicholas_pizzo_uri_edu/sphere-shell-20261128/runs/rotating-balance-gpu-2493049/data/solid/checkpoint_iteration8000.jld2"
+original_source = "/work/pi_nicholas_pizzo_uri_edu/sphere-shell-20261128/runs/rotating-balance-gpu-2493049/data"
+
+[checks]
+completed_3TU = true
+velocity_L2_under_1percent = true
+theta_under_1e6K = true
+velocity_max_under_0p5m_s = true
+mass = true
+energy_change_under_1percent = true
+
+[final_error]
+theta_max_error_K = 1.233502189279534e-11
+velocity_max_error_m_s = 0.05423949160449304
+rho_relative_max_error = 5.827037008687697e-6
+max_abs_w_m_s = 0.0007612659986550235
+time_aU = 3.0
+velocity_relative_point_L2 = 0.0022886043461262675
+density_min = 0.4669685579651185

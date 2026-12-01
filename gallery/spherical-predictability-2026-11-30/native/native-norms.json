@@ -1,0 +1,437 @@
+{
+  "records": [
+    {
+      "case": "inviscid",
+      "time_aU": 0,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.564801752811515e-05,
+          5.521421656864714e-05,
+          5.456498755285752e-05
+        ],
+        "native_horizontal_divergence": [
+          7.557528149500446e-09,
+          7.498619661330851e-09,
+          7.4104568821973815e-09
+        ],
+        "relative_horizontal_mass_divergence": [
+          2.0010576540349545e-08,
+          2.2256743239246695e-08,
+          2.6546896962836383e-08
+        ],
+        "horizontal_speed": [
+          10.074553154717774,
+          9.99601754794818,
+          9.87848070628237
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.00013580947687277705,
+        0.0001358095817950783,
+        0.0001358097420075248
+      ]
+    },
+    {
+      "case": "inviscid",
+      "time_aU": 1,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.4975371917799646e-05,
+          5.482680973117857e-05,
+          5.575391444908919e-05
+        ],
+        "native_horizontal_divergence": [
+          1.3084711373914121e-05,
+          3.602375069260136e-06,
+          1.6448491897802488e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          1.3084066978518286e-05,
+          3.60279599801451e-06,
+          1.6449165813175156e-05
+        ],
+        "horizontal_speed": [
+          9.930898783046047,
+          9.98667599350168,
+          10.070320911975994
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.23801042025652255,
+        0.0657046267496312,
+        0.29501949881603684
+      ]
+    },
+    {
+      "case": "inviscid",
+      "time_aU": 2,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.621435734176495e-05,
+          5.428376717589624e-05,
+          5.5613254282960916e-05
+        ],
+        "native_horizontal_divergence": [
+          4.3972649050962266e-05,
+          1.4697765044372877e-05,
+          4.999176737709393e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          4.3969627877228304e-05,
+          1.4696835750131425e-05,
+          4.9986059913700024e-05
+        ],
+        "horizontal_speed": [
+          9.818266101220303,
+          9.771553679096312,
+          10.18473244084709
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.7822316420629504,
+        0.2707580149466702,
+        0.898918216918852
+      ]
+    },
+    {
+      "case": "inviscid",
+      "time_aU": 3,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.311056860634878e-05,
+          5.564653528738847e-05,
+          5.235946104406692e-05
+        ],
+        "native_horizontal_divergence": [
+          6.645859493840557e-05,
+          3.2745987458842185e-05,
+          7.712986773028721e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          6.645381869622988e-05,
+          3.274330352303953e-05,
+          7.711822065418376e-05
+        ],
+        "horizontal_speed": [
+          9.195898434977268,
+          9.144643222717923,
+          10.282195427543462
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        1.2513252386919687,
+        0.5884640847758875,
+        1.473083683297904
+      ]
+    },
+    {
+      "case": "diffusive",
+      "time_aU": 0,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.564801752811515e-05,
+          5.521421656864714e-05,
+          5.456498755285752e-05
+        ],
+        "native_horizontal_divergence": [
+          7.557528149500446e-09,
+          7.498619661330851e-09,
+          7.4104568821973815e-09
+        ],
+        "relative_horizontal_mass_divergence": [
+          2.0010576540349545e-08,
+          2.2256743239246695e-08,
+          2.6546896962836383e-08
+        ],
+        "horizontal_speed": [
+          10.074553154717774,
+          9.99601754794818,
+          9.87848070628237
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.00013580947687277705,
+        0.0001358095817950783,
+        0.0001358097420075248
+      ]
+    },
+    {
+      "case": "diffusive",
+      "time_aU": 1,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          5.2570842180334185e-05,
+          5.253877324806286e-05,
+          5.313657845423212e-05
+        ],
+        "native_horizontal_divergence": [
+          8.544996513182349e-06,
+          1.606456304542686e-06,
+          1.1119727905876917e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          8.544092761470776e-06,
+          1.607132070341603e-06,
+          1.1120921174396979e-05
+        ],
+        "horizontal_speed": [
+          9.642134455310973,
+          9.687673765234694,
+          9.76490506633429
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.16254250757236072,
+        0.030576585733316817,
+        0.20926691611230896
+      ]
+    },
+    {
+      "case": "diffusive",
+      "time_aU": 2,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          4.913690351490547e-05,
+          4.775828955833805e-05,
+          4.9025898599802064e-05
+        ],
+        "native_horizontal_divergence": [
+          2.4814098033135964e-05,
+          7.677959535764195e-06,
+          2.7594193713535827e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          2.4813303990103914e-05,
+          7.677940381237787e-06,
+          2.759297484766953e-05
+        ],
+        "horizontal_speed": [
+          9.274526759841534,
+          9.327846658937261,
+          9.57676742279035
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.5049992217276922,
+        0.16076705440602848,
+        0.5628493204946015
+      ]
+    },
+    {
+      "case": "diffusive",
+      "time_aU": 3,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          4.5247067661647785e-05,
+          4.4268668583228653e-05,
+          4.4121236571151686e-05
+        ],
+        "native_horizontal_divergence": [
+          4.2722092168775984e-05,
+          1.759112747590635e-05,
+          5.199009761825981e-05
+        ],
+        "relative_horizontal_mass_divergence": [
+          4.2718043557049975e-05,
+          1.7588674980056374e-05,
+          5.197935883147325e-05
+        ],
+        "horizontal_speed": [
+          8.837775785273683,
+          8.770363052534764,
+          9.559728133271541
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.944195820340154,
+        0.3973719571627418,
+        1.1783463397363871
+      ]
+    },
+    {
+      "case": "neutral",
+      "time_aU": 0,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          1.1544929956381046e-05,
+          1.1544929956381046e-05,
+          1.1544929956381046e-05
+        ],
+        "native_horizontal_divergence": [
+          8.662306961040018e-20,
+          8.866059597262259e-20,
+          8.737887098147301e-20
+        ],
+        "relative_horizontal_mass_divergence": [
+          2.63174641978939e-13,
+          3.0068161272239674e-13,
+          3.7126650196993355e-13
+        ],
+        "horizontal_speed": [
+          8.164924253496933,
+          8.164924253496933,
+          8.164924253496933
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        7.503126475230141e-15,
+        7.679613155523619e-15,
+        7.568592560683096e-15
+      ]
+    },
+    {
+      "case": "neutral",
+      "time_aU": 1,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          1.1530143161908943e-05,
+          1.1545459906627542e-05,
+          1.1566409159508836e-05
+        ],
+        "native_horizontal_divergence": [
+          5.156496511851445e-08,
+          2.126098854159752e-09,
+          7.450770917999985e-08
+        ],
+        "relative_horizontal_mass_divergence": [
+          5.156720802989751e-08,
+          2.1261492490682285e-09,
+          7.451219217516012e-08
+        ],
+        "horizontal_speed": [
+          8.154463786964083,
+          8.165304328290999,
+          8.180105610649925
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.004472187759893981,
+        0.00018415020894397535,
+        0.006441732101336435
+      ]
+    },
+    {
+      "case": "neutral",
+      "time_aU": 2,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          1.1506122824159354e-05,
+          1.1546432259275763e-05,
+          1.1601475193593272e-05
+        ],
+        "native_horizontal_divergence": [
+          8.126478040899808e-08,
+          3.770647974767289e-09,
+          1.1603402858042738e-07
+        ],
+        "relative_horizontal_mass_divergence": [
+          8.126674058733609e-08,
+          3.77072051669425e-09,
+          1.1603797369396094e-07
+        ],
+        "horizontal_speed": [
+          8.137314768433663,
+          8.16597953649209,
+          8.204585250580134
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.007062742302590999,
+        0.0003265639021731721,
+        0.01000166156839307
+      ]
+    },
+    {
+      "case": "neutral",
+      "time_aU": 3,
+      "heights_m": [
+        625.0,
+        4375.0,
+        9375.0
+      ],
+      "per_height_rms": {
+        "native_vertical_vorticity": [
+          1.149885984897311e-05,
+          1.1546852575908495e-05,
+          1.1611915526500878e-05
+        ],
+        "native_horizontal_divergence": [
+          1.1970257050998686e-07,
+          6.569084869359904e-09,
+          1.677101241174379e-07
+        ],
+        "relative_horizontal_mass_divergence": [
+          1.1970384376521728e-07,
+          6.569176567707942e-09,
+          1.6771275862624532e-07
+        ],
+        "horizontal_speed": [
+          8.131970550076353,
+          8.166282394462629,
+          8.211531027915589
+        ]
+      },
+      "per_height_horizontal_divergence_to_vorticity_rms": [
+        0.010409951254486917,
+        0.0005689069663074879,
+        0.014442933531051572
+      ]
+    }
+  ],
+  "definition": "Native operator RMS with exact cell areas and ownership fractions on each of three heights. Horizontal divergence/vorticity norm ratio is not a compressive kinetic-energy fraction and does not identify acoustic modes or their source."
+}

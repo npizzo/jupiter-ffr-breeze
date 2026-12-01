@@ -1,0 +1,256 @@
+[[records]]
+theta_max_error_K = 0.0
+velocity_max_error_m_s = 0.0
+rho_relative_max_error = 0.0
+max_abs_w_m_s = 0.0
+time_aU = 0.0
+velocity_relative_point_L2 = 0.0
+density_min = 0.46696853877435196
+[[records]]
+theta_max_error_K = 2.6716406864579767e-12
+velocity_max_error_m_s = 0.005754429363261981
+rho_relative_max_error = 5.8460271112892315e-6
+max_abs_w_m_s = 5.082182433268432e-5
+time_aU = 0.1
+velocity_relative_point_L2 = 0.00031514799086257124
+density_min = 0.4669685553176846
+[[records]]
+theta_max_error_K = 3.865352482534945e-12
+velocity_max_error_m_s = 0.011354003707526594
+rho_relative_max_error = 5.847288211846546e-6
+max_abs_w_m_s = 9.356578284337144e-5
+time_aU = 0.2
+velocity_relative_point_L2 = 0.0006243795726732276
+density_min = 0.46696856994190933
+[[records]]
+theta_max_error_K = 4.320099833421409e-12
+velocity_max_error_m_s = 0.01673124402084758
+rho_relative_max_error = 5.847836877181933e-6
+max_abs_w_m_s = 0.00012155354560579082
+time_aU = 0.3
+velocity_relative_point_L2 = 0.0009231242788414279
+density_min = 0.46696854445680913
+[[records]]
+theta_max_error_K = 5.343281372915953e-12
+velocity_max_error_m_s = 0.021804632004428726
+rho_relative_max_error = 5.8497961197279125e-6
+max_abs_w_m_s = 0.00013035549658297217
+time_aU = 0.4
+velocity_relative_point_L2 = 0.0012066299864674074
+density_min = 0.46696853515155384
+[[records]]
+theta_max_error_K = 6.30961949354969e-12
+velocity_max_error_m_s = 0.026457814339648777
+rho_relative_max_error = 5.856405803417175e-6
+max_abs_w_m_s = 0.00013023998088218644
+time_aU = 0.5
+velocity_relative_point_L2 = 0.0014699037330288655
+density_min = 0.46696857013852683
+[[records]]
+theta_max_error_K = 6.252776074688882e-12
+velocity_max_error_m_s = 0.03063448183981965
+rho_relative_max_error = 5.830812070506397e-6
+max_abs_w_m_s = 0.00015620736812100322
+time_aU = 0.6
+velocity_relative_point_L2 = 0.0017089938591382588
+density_min = 0.46696856845072116
+[[records]]
+theta_max_error_K = 6.934897101018578e-12
+velocity_max_error_m_s = 0.03434982270000564
+rho_relative_max_error = 5.86286131198932e-6
+max_abs_w_m_s = 0.0001821511103805724
+time_aU = 0.7
+velocity_relative_point_L2 = 0.0019209595317247366
+density_min = 0.466968535843095
+[[records]]
+theta_max_error_K = 7.275957614183426e-12
+velocity_max_error_m_s = 0.03759554778235419
+rho_relative_max_error = 5.836633463651708e-6
+max_abs_w_m_s = 0.00020806030974516976
+time_aU = 0.8
+velocity_relative_point_L2 = 0.0021032327636195005
+density_min = 0.46696853649887266
+[[records]]
+theta_max_error_K = 7.503331289626658e-12
+velocity_max_error_m_s = 0.040438819414747584
+rho_relative_max_error = 5.8514022378552966e-6
+max_abs_w_m_s = 0.0002339231958618457
+time_aU = 0.9
+velocity_relative_point_L2 = 0.00225378330755143
+density_min = 0.46696855981357505
+[[records]]
+theta_max_error_K = 7.958078640513122e-12
+velocity_max_error_m_s = 0.04290377154725089
+rho_relative_max_error = 5.798138971169209e-6
+max_abs_w_m_s = 0.0002597458760648182
+time_aU = 1.0
+velocity_relative_point_L2 = 0.0023717982503944886
+density_min = 0.46696856893454847
+[[records]]
+theta_max_error_K = 8.071765478234738e-12
+velocity_max_error_m_s = 0.044801094735420044
+rho_relative_max_error = 5.842874967409983e-6
+max_abs_w_m_s = 0.00028553159984174724
+time_aU = 1.1
+velocity_relative_point_L2 = 0.0024575772223365596
+density_min = 0.466968539465579
+[[records]]
+theta_max_error_K = 8.185452315956354e-12
+velocity_max_error_m_s = 0.046402294027495294
+rho_relative_max_error = 5.840784168986701e-6
+max_abs_w_m_s = 0.00031125668113898006
+time_aU = 1.2
+velocity_relative_point_L2 = 0.0025120812301747345
+density_min = 0.46696852866479527
+[[records]]
+theta_max_error_K = 8.697043085703626e-12
+velocity_max_error_m_s = 0.047611894572936464
+rho_relative_max_error = 5.81570213964433e-6
+max_abs_w_m_s = 0.0003369215962615272
+time_aU = 1.3
+velocity_relative_point_L2 = 0.0025372742940921807
+density_min = 0.4669685598565181
+[[records]]
+theta_max_error_K = 8.981260180007666e-12
+velocity_max_error_m_s = 0.04873854940421474
+rho_relative_max_error = 5.831290625035734e-6
+max_abs_w_m_s = 0.00036253905259383087
+time_aU = 1.4
+velocity_relative_point_L2 = 0.002536120213071819
+density_min = 0.46696856532763137
+[[records]]
+theta_max_error_K = 9.492850949754938e-12
+velocity_max_error_m_s = 0.049666720228874084
+rho_relative_max_error = 5.829639672105813e-6
+max_abs_w_m_s = 0.0003880957700980581
+time_aU = 1.5
+velocity_relative_point_L2 = 0.0025124038038809153
+density_min = 0.4669685393489365
+[[records]]
+theta_max_error_K = 9.379164112033322e-12
+velocity_max_error_m_s = 0.050465713869792594
+rho_relative_max_error = 5.853496793939428e-6
+max_abs_w_m_s = 0.00041356781563672135
+time_aU = 1.6
+velocity_relative_point_L2 = 0.0024707887581674752
+density_min = 0.4669685324880515
+[[records]]
+theta_max_error_K = 9.379164112033322e-12
+velocity_max_error_m_s = 0.05046731372447155
+rho_relative_max_error = 5.853081937345905e-6
+max_abs_w_m_s = 0.0004136186956214179
+time_aU = 1.6002
+velocity_relative_point_L2 = 0.0024706907697403077
+density_min = 0.46696853269306116
+[[records]]
+theta_max_error_K = 9.094947017729282e-12
+velocity_max_error_m_s = 0.05111908777239371
+rho_relative_max_error = 5.827115228784763e-6
+max_abs_w_m_s = 0.0004389663450241144
+time_aU = 1.7
+velocity_relative_point_L2 = 0.002416604613191313
+density_min = 0.46696855398775233
+[[records]]
+theta_max_error_K = 9.72022462519817e-12
+velocity_max_error_m_s = 0.051670114533681755
+rho_relative_max_error = 5.840558080727476e-6
+max_abs_w_m_s = 0.000464314870621407
+time_aU = 1.8
+velocity_relative_point_L2 = 0.0023556001239316265
+density_min = 0.4669685629580992
+[[records]]
+theta_max_error_K = 1.0402345651527867e-11
+velocity_max_error_m_s = 0.052121622425708836
+rho_relative_max_error = 5.8379669294339465e-6
+max_abs_w_m_s = 0.0004895932771392658
+time_aU = 1.9
+velocity_relative_point_L2 = 0.0022935959366779967
+density_min = 0.46696853870638905
+[[records]]
+theta_max_error_K = 1.0174971976084635e-11
+velocity_max_error_m_s = 0.05245295017937579
+rho_relative_max_error = 5.862219541796776e-6
+max_abs_w_m_s = 0.0005147320141717713
+time_aU = 2.0
+velocity_relative_point_L2 = 0.002236180336816235
+density_min = 0.4669685307761669
+[[records]]
+theta_max_error_K = 1.0857093002414331e-11
+velocity_max_error_m_s = 0.05281254930739898
+rho_relative_max_error = 5.826613308723694e-6
+max_abs_w_m_s = 0.0005398137826456972
+time_aU = 2.1
+velocity_relative_point_L2 = 0.0021883641275706506
+density_min = 0.46696855509455676
+[[records]]
+theta_max_error_K = 1.0913936421275139e-11
+velocity_max_error_m_s = 0.05312758303785792
+rho_relative_max_error = 5.824233881179808e-6
+max_abs_w_m_s = 0.0005648458813708266
+time_aU = 2.2
+velocity_relative_point_L2 = 0.0021538128520420976
+density_min = 0.4669685590892931
+[[records]]
+theta_max_error_K = 1.1084466677857563e-11
+velocity_max_error_m_s = 0.053277800531429165
+rho_relative_max_error = 5.849270083846392e-6
+max_abs_w_m_s = 0.0005898002329334766
+time_aU = 2.3
+velocity_relative_point_L2 = 0.002134499875915463
+density_min = 0.4669685373544655
+[[records]]
+theta_max_error_K = 1.1880274541908875e-11
+velocity_max_error_m_s = 0.05359663336874654
+rho_relative_max_error = 5.850170174515057e-6
+max_abs_w_m_s = 0.0006146652069998124
+time_aU = 2.4
+velocity_relative_point_L2 = 0.0021306876473965986
+density_min = 0.4669685326953174
+[[records]]
+theta_max_error_K = 1.1709744285326451e-11
+velocity_max_error_m_s = 0.05366515240732994
+rho_relative_max_error = 5.821619155854663e-6
+max_abs_w_m_s = 0.0006394411825291839
+time_aU = 2.5
+velocity_relative_point_L2 = 0.002140910871960302
+density_min = 0.4669685509657572
+[[records]]
+theta_max_error_K = 1.1425527191022411e-11
+velocity_max_error_m_s = 0.053956119377874145
+rho_relative_max_error = 5.817745128977592e-6
+max_abs_w_m_s = 0.0006641188911118358
+time_aU = 2.6
+velocity_relative_point_L2 = 0.0021623669589053394
+density_min = 0.4669685585777795
+[[records]]
+theta_max_error_K = 1.1709744285326451e-11
+velocity_max_error_m_s = 0.053949544884225986
+rho_relative_max_error = 5.850560108822123e-6
+max_abs_w_m_s = 0.0006886393119290519
+time_aU = 2.7
+velocity_relative_point_L2 = 0.002191505347100633
+density_min = 0.46696854137667976
+[[records]]
+theta_max_error_K = 1.1993961379630491e-11
+velocity_max_error_m_s = 0.05419735955451799
+rho_relative_max_error = 5.838825151815996e-6
+max_abs_w_m_s = 0.0007130076415310749
+time_aU = 2.8
+velocity_relative_point_L2 = 0.0022245496777248733
+density_min = 0.46696853524378185
+[[records]]
+theta_max_error_K = 1.1993961379630491e-11
+velocity_max_error_m_s = 0.054212965625412224
+rho_relative_max_error = 5.825923147906309e-6
+max_abs_w_m_s = 0.0007372229278498644
+time_aU = 2.9
+velocity_relative_point_L2 = 0.002257929262186843
+density_min = 0.4669685517480622
+[[records]]
+theta_max_error_K = 1.233502189279534e-11
+velocity_max_error_m_s = 0.05423949160449304
+rho_relative_max_error = 5.827037008687697e-6
+max_abs_w_m_s = 0.0007612659986550235
+time_aU = 3.0
+velocity_relative_point_L2 = 0.0022886043461262675
+density_min = 0.4669685579651185
