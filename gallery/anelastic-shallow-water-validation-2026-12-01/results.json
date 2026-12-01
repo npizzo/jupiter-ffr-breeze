@@ -1,0 +1,526 @@
+{
+  "status": "INITIAL_VALIDATION_COMPLETE_NOT_PRODUCTION_RELEASE",
+  "wave": {
+    "status": "PASS",
+    "cases": {
+      "F": {
+        "status": "PASS",
+        "frequency_relative_error": 9.787869104149749e-05,
+        "measured_period": 3224.6749521862857,
+        "expected_period": 3224.359325222931,
+        "fit_rms_residual": 1.0491563535990653e-05,
+        "amplitudes": [
+          1.003462130416756,
+          1.0034780315554397
+        ],
+        "relative_amplitude_loss": -1.5846276806952275e-05,
+        "thresholds": {
+          "frequency": 0.03,
+          "residual": 0.05,
+          "amplitude_change": 0.1
+        },
+        "max_constraint": 1.7602743492274237e-15
+      },
+      "G": {
+        "status": "PASS",
+        "frequency_relative_error": 0.00048417315488924473,
+        "measured_period": 18546.899625427035,
+        "expected_period": 18537.91971452198,
+        "fit_rms_residual": 4.349420900333846e-06,
+        "amplitudes": [
+          1.0038526625876016,
+          1.0038635454284097
+        ],
+        "relative_amplitude_loss": -1.0841073808665058e-05,
+        "thresholds": {
+          "frequency": 0.03,
+          "residual": 0.05,
+          "amplitude_change": 0.1
+        },
+        "max_constraint": 1.1600378565723256e-16
+      }
+    },
+    "production_released": false
+  },
+  "cpu_rest_restart": {
+    "oceananigans": "0.118.1",
+    "mode": "cpu",
+    "status": "PASS",
+    "scope": "Rest and serialized restart fixtures, not wave or turbulence validation",
+    "breeze": "0.15.3",
+    "julia": "1.12.7",
+    "long_run_released": false,
+    "F_rest": {
+      "max_theta_departure": 2.220446049250313e-16,
+      "max_u": 0.0,
+      "constraint_relative_Uell": 3.0222383734820557e-26,
+      "min_temperature": 123.61822068797146,
+      "time": 100.0,
+      "tracer_max": 0.5000000000000001,
+      "finite": true,
+      "tracer_min": 0.49999999999999994,
+      "max_v": 0.0,
+      "constraint_absolute": 5.245925019719729e-31,
+      "boundary_w": 0.0,
+      "max_w": 7.588164345549311e-29
+    },
+    "G_restart": {
+      "continuation_relative_error": 0.0,
+      "restore_error": 0.0
+    },
+    "G_rest": {
+      "max_theta_departure": 2.220446049250313e-16,
+      "max_u": 0.0,
+      "constraint_relative_Uell": 3.5953117915148954e-26,
+      "min_temperature": 120.97128025191961,
+      "time": 100.0,
+      "tracer_max": 0.5000000000000001,
+      "finite": true,
+      "tracer_min": 0.49999999999999994,
+      "max_v": 0.0,
+      "constraint_absolute": 6.2406513815358165e-31,
+      "boundary_w": 0.0,
+      "max_w": 1.054869816218408e-28
+    },
+    "F_restart": {
+      "continuation_relative_error": 0.0,
+      "restore_error": 0.0
+    }
+  },
+  "gpu_rest_restart": {
+    "oceananigans": "0.118.1",
+    "mode": "gpu_fixture",
+    "status": "PASS",
+    "scope": "Rest and serialized restart fixtures, not wave or turbulence validation",
+    "breeze": "0.15.3",
+    "julia": "1.12.7",
+    "long_run_released": false,
+    "F_rest": {
+      "max_theta_departure": 0.0,
+      "max_u": 0.0,
+      "constraint_relative_Uell": 0.0,
+      "min_temperature": 123.61822068797146,
+      "time": 100.0,
+      "tracer_max": 0.5,
+      "finite": true,
+      "tracer_min": 0.5,
+      "max_v": 0.0,
+      "constraint_absolute": 0.0,
+      "boundary_w": 0.0,
+      "max_w": 0.0
+    },
+    "G_restart": {
+      "continuation_relative_error": 0.0,
+      "restore_error": 0.0
+    },
+    "G_rest": {
+      "max_theta_departure": 2.220446049250313e-16,
+      "max_u": 0.0,
+      "constraint_relative_Uell": 2.4219721844417503e-27,
+      "min_temperature": 120.97128025191961,
+      "time": 100.0,
+      "tracer_max": 0.5,
+      "finite": true,
+      "tracer_min": 0.5,
+      "max_v": 0.0,
+      "constraint_absolute": 4.2039981329433215e-32,
+      "boundary_w": 0.0,
+      "max_w": 8.414516322357459e-30
+    },
+    "F_restart": {
+      "continuation_relative_error": 0.0,
+      "restore_error": 0.0
+    }
+  },
+  "cpu_gpu": {
+    "status": "PASS",
+    "G": {
+      "\u03c1q\u1d5b": 0.0,
+      "dye": 1.3877787807814457e-17,
+      "\u03c1w": 7.140395711241653e-18,
+      "\u03c1\u03b8": 1.2792247756239287e-16,
+      "\u03c1u": 2.7755575615628914e-17,
+      "\u03c1v": 3.122502256758253e-17
+    },
+    "F": {
+      "\u03c1q\u1d5b": 0.0,
+      "dye": 1.3877787807814457e-17,
+      "\u03c1w": 6.817127313112762e-18,
+      "\u03c1\u03b8": 1.2792247756239287e-16,
+      "\u03c1u": 3.122502256758253e-17,
+      "\u03c1v": 2.7755575615628914e-17
+    }
+  },
+  "shear": {
+    "F": {
+      "min_Ri_transition_core": 1.7901884673413075,
+      "fraction_transition_core_Ri_below_quarter": 0.0,
+      "vertical_shear_integral_fraction_outside_transition": 0.00028795040548869116,
+      "max_interface_slope": 0.0016241906090402396,
+      "max_adjacent_interface_jump_over_transition_width": 0.07910214152642765,
+      "note": "Velocity collocated horizontally before vertical differentiation. Ri<1/4 is a susceptibility screen, not proof of instability in this rotating, nonparallel flow. Large interface motion between horizontal cells can make an initially thin transition poorly resolved in horizontal advection."
+    },
+    "G": {
+      "min_Ri_transition_core": 0.040132332928258026,
+      "fraction_transition_core_Ri_below_quarter": 0.02664120964214359,
+      "vertical_shear_integral_fraction_outside_transition": 0.06264308428082087,
+      "max_interface_slope": 0.05740225932921326,
+      "max_adjacent_interface_jump_over_transition_width": 2.7966016336019135,
+      "note": "Velocity collocated horizontally before vertical differentiation. Ri<1/4 is a susceptibility screen, not proof of instability in this rotating, nonparallel flow. Large interface motion between horizontal cells can make an initially thin transition poorly resolved in horizontal advection."
+    }
+  },
+  "cases": {
+    "F": {
+      "calibration": {
+        "label": "F",
+        "c_target": 20.0,
+        "max_N2": 0.007867035750246387,
+        "c_box": 19.995284570072037,
+        "jump": 2.7366151472731097,
+        "c_seed": 19.49090567303708,
+        "omega_seed": 0.001951654180317889,
+        "density_ratio": 2.0231678344283965,
+        "scope": "Linear vertical-mode prediction; time integration not yet checked",
+        "fr_target": 0.05,
+        "c_long": 20.000091480896675,
+        "iterations": [
+          {
+            "c_long": 20.102727831334366,
+            "jump": 2.7648,
+            "relative_error": 0.005136391566718412
+          },
+          {
+            "c_long": 20.000091480896675,
+            "jump": 2.7366151472731097,
+            "relative_error": 4.574044833782764e-06
+          }
+        ]
+      },
+      "mapping": {
+        "label": "F",
+        "status": "MAPPING_PASS",
+        "grid": [
+          200,
+          200,
+          256
+        ],
+        "jump_K": 2.7366151472731097,
+        "layer_mass_max_error": 4.440892098500626e-16,
+        "velocity": [
+          {
+            "component": "u",
+            "layer_velocity_max_error": 8.881784197001252e-16,
+            "column_transport_U_error": 1.9956170611817846e-15,
+            "core_amplification_max": 1.0117386035515563
+          },
+          {
+            "component": "v",
+            "layer_velocity_max_error": 8.881784197001252e-16,
+            "column_transport_U_error": 2.3282199047120818e-15,
+            "core_amplification_max": 1.0117417669975364
+          }
+        ],
+        "constraint_relative": 6.484337007244188e-15,
+        "top_mass_flux_roundoff_before_zero": 6.559828131165208e-17,
+        "min_h": 0.9808814357227418,
+        "max_h": 1.0062479878140165,
+        "interface_min_m": 980.468131738159,
+        "interface_max_m": 1006.4052438540606,
+        "max_w": 0.007372234643468344,
+        "max_theta_relative_departure": 0.006007441225535759,
+        "min_N2": 0.0,
+        "min_Ri_in_transition": 1.7184536436835378,
+        "fraction_transition_Ri_below_quarter": 0.0,
+        "upper_to_lower_reference_mass": 13.613990077255442,
+        "full_3d_evolution_validated": false,
+        "input_hashes": {
+          "u": "92390abdc5f8ac1cc5723ad827374e785f725f763c449576b396a5b53afbe571",
+          "v": "a4f42d6c7f3472d486b5a658053768087a11dd88a908ea035df77e70697609c6",
+          "h": "bf346119fffc0cb156b2c7e799c5d822d732ddd2aa099744ec8abf1aae45fd46"
+        }
+      },
+      "full_check": {
+        "status": "IMPLEMENTATION_PASS",
+        "duration_turnovers": 0.0012,
+        "physical_balance_accepted": false,
+        "restart_relative_error": 0.0,
+        "restore_error": 0.0,
+        "wall_seconds": 161.96198105812073,
+        "initial": {
+          "max_theta_departure": 0.006007441225535759,
+          "max_u": 3.203115659650373,
+          "constraint_relative_Uell": 6.484337007244188e-15,
+          "min_temperature": 123.59046636268606,
+          "time": 0.0,
+          "tracer_max": 0.8999506529926643,
+          "finite": true,
+          "tracer_min": 0.10004934700733574,
+          "max_v": 2.9626966885190633,
+          "constraint_absolute": 1.1255348367311307e-19,
+          "boundary_w": 0.0,
+          "max_w": 0.007372234643468344
+        },
+        "final": {
+          "max_theta_departure": 0.006008006768590812,
+          "max_u": 3.203525421380064,
+          "constraint_relative_Uell": 1.2125220341612077e-13,
+          "min_temperature": 123.59046636268606,
+          "time": 12.0,
+          "tracer_max": 0.899951825697218,
+          "finite": true,
+          "tracer_min": 0.10004834008540077,
+          "max_v": 2.9624120114761276,
+          "constraint_absolute": 2.1046651156901228e-18,
+          "boundary_w": 0.0,
+          "max_w": 0.007342436491551629
+        }
+      },
+      "pressure_balance": {
+        "time": 1.0,
+        "interpretation": "Initial projected pressure force versus shallow-water target; finite-depth/nonhydrostatic mismatch is measured, not removed. Relative error undefined physically for zero target.",
+        "x": {
+          "target_rms": 9.637298649627766e-05,
+          "relative_rms_error": 0.03573174575818949,
+          "regression_slope": 1.0138043911493333,
+          "actual_rms": 9.775497057892605e-05
+        },
+        "vertical": {
+          "max_force_residual": 3.503854924255534e-05,
+          "force_residual_rms": 2.825480302661499e-06,
+          "buoyancy_rms": 0.0023197596491224626
+        },
+        "y": {
+          "target_rms": 9.67396795038902e-05,
+          "relative_rms_error": 0.03589145569337867,
+          "regression_slope": 1.0139744334815282,
+          "actual_rms": 9.814368327848455e-05
+        }
+      }
+    },
+    "G": {
+      "calibration": {
+        "label": "G",
+        "c_target": 3.3333333333333335,
+        "max_N2": 0.00022015322206137,
+        "c_box": 3.323637781197773,
+        "jump": 0.07595091544463232,
+        "c_seed": 3.24348569195155,
+        "omega_seed": 0.0003394141928955598,
+        "density_ratio": 2.014832709080424,
+        "scope": "Linear vertical-mode prediction; time integration not yet checked",
+        "fr_target": 0.3,
+        "c_long": 3.3333337908859595,
+        "iterations": [
+          {
+            "c_long": 3.3519138569574496,
+            "jump": 0.07680000000000002,
+            "relative_error": 0.0055741570872347435
+          },
+          {
+            "c_long": 3.3333337908859595,
+            "jump": 0.07595091544463232,
+            "relative_error": 1.3726578784734045e-07
+          }
+        ]
+      },
+      "mapping": {
+        "label": "G",
+        "status": "MAPPING_PASS",
+        "grid": [
+          200,
+          200,
+          256
+        ],
+        "jump_K": 0.07595091544463232,
+        "layer_mass_max_error": 4.440892098500626e-16,
+        "velocity": [
+          {
+            "component": "u",
+            "layer_velocity_max_error": 8.881784197001252e-16,
+            "column_transport_U_error": 1.33017790534223e-15,
+            "core_amplification_max": 1.0338531980314738
+          },
+          {
+            "component": "v",
+            "layer_velocity_max_error": 1.3322676295501878e-15,
+            "column_transport_U_error": 1.33017790534223e-15,
+            "core_amplification_max": 1.034717921690278
+          }
+        ],
+        "constraint_relative": 6.558449213224185e-15,
+        "top_mass_flux_roundoff_before_zero": 6.634809075842935e-17,
+        "min_h": 0.31256459505619144,
+        "max_h": 1.2246756070916882,
+        "interface_min_m": 309.23179443479546,
+        "interface_max_m": 1229.1471087776147,
+        "max_w": 0.053603667939751715,
+        "max_theta_relative_departure": 0.00047469322152893234,
+        "min_N2": 0.0,
+        "min_Ri_in_transition": 5.7321262116843866e-06,
+        "fraction_transition_Ri_below_quarter": 0.12201647477355244,
+        "upper_to_lower_reference_mass": 13.76720670680942,
+        "full_3d_evolution_validated": false,
+        "input_hashes": {
+          "u": "a53c5c5e2135a3e795792cefbb99228e1c8ff462cf71c583172432fb21c5b2bc",
+          "v": "5287f8d3f20f7b1a16a7333f4911dd0f68d7eef3753cac1314a710f8b7452c32",
+          "h": "a3c0b34ca17d8af448a1d8223e58b2c61bd06821445ca3bb81416b29adc2e66f"
+        }
+      },
+      "full_check": {
+        "status": "IMPLEMENTATION_PASS",
+        "duration_turnovers": 0.0012,
+        "physical_balance_accepted": false,
+        "restart_relative_error": 0.0,
+        "restore_error": 0.0,
+        "wall_seconds": 52.51284599304199,
+        "initial": {
+          "max_theta_departure": 0.00047469322152893234,
+          "max_u": 3.371559248762317,
+          "constraint_relative_Uell": 6.558449213224185e-15,
+          "min_temperature": 120.97044413724603,
+          "time": 0.0,
+          "tracer_max": 0.8999506529926643,
+          "finite": true,
+          "tracer_min": 0.10004934700733574,
+          "max_v": 3.1497489209344596,
+          "constraint_absolute": 1.1383990462199788e-19,
+          "boundary_w": 0.0,
+          "max_w": 0.053603667939751715
+        },
+        "final": {
+          "max_theta_departure": 0.0004750838262856938,
+          "max_u": 3.381220528295259,
+          "constraint_relative_Uell": 1.1184628241462876e-13,
+          "min_temperature": 120.97044413724603,
+          "time": 12.0,
+          "tracer_max": 0.8999518685724143,
+          "finite": true,
+          "tracer_min": 0.10004834166577557,
+          "max_v": 3.151124221221583,
+          "constraint_absolute": 1.9413995151068564e-18,
+          "boundary_w": 0.0,
+          "max_w": 0.05352694631303054
+        }
+      },
+      "pressure_balance": {
+        "time": 1.0,
+        "interpretation": "Initial projected pressure force versus shallow-water target; finite-depth/nonhydrostatic mismatch is measured, not removed. Relative error undefined physically for zero target.",
+        "x": {
+          "target_rms": 9.626563319412051e-05,
+          "relative_rms_error": 0.03679622248132555,
+          "regression_slope": 0.99629702326901,
+          "actual_rms": 9.597389172440556e-05
+        },
+        "vertical": {
+          "max_force_residual": 4.915581842940622e-05,
+          "force_residual_rms": 2.950672443685883e-06,
+          "buoyancy_rms": 0.0015058695635365425
+        },
+        "y": {
+          "target_rms": 9.66318261444609e-05,
+          "relative_rms_error": 0.036743111657921615,
+          "regression_slope": 0.9966000259204217,
+          "actual_rms": 9.636814989836416e-05
+        }
+      }
+    }
+  },
+  "media": [
+    {
+      "file": "wave-F.mp4",
+      "frames": 41,
+      "seconds": 6.83,
+      "bytes": 73881,
+      "sha256": "1246c7a56cceb0795f2920eabe970ad4dd4f8d41a33f51f33b497ffc2ef7081b",
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_fixed_limits": [
+        -0.00010022957492427715,
+        0.00010022957492427715
+      ],
+      "tracer_limits": [
+        0,
+        1
+      ],
+      "full_decode_pass": true,
+      "kind": "wave"
+    },
+    {
+      "file": "wave-G.mp4",
+      "frames": 41,
+      "seconds": 6.83,
+      "bytes": 77975,
+      "sha256": "4087702fb44ed62f1cf7405d6e947974875dbaaaa80625d682a84831b9b76002",
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_fixed_limits": [
+        -0.00010022957492427715,
+        0.00010022957492427715
+      ],
+      "tracer_limits": [
+        0,
+        1
+      ],
+      "full_decode_pass": true,
+      "kind": "wave"
+    },
+    {
+      "file": "initialization-F.mp4",
+      "frames": 11,
+      "seconds": 1.83,
+      "bytes": 73302,
+      "sha256": "c0ce95dfbfecd5195dc215833b770a14f2d25f5cfe091f98080310a5455cb4cc",
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_fixed_limits": [
+        -9.872896309678412,
+        9.872896309678412
+      ],
+      "tracer_limits": [
+        0,
+        1
+      ],
+      "full_decode_pass": true,
+      "kind": "initialization"
+    },
+    {
+      "file": "initialization-G.mp4",
+      "frames": 11,
+      "seconds": 1.83,
+      "bytes": 73187,
+      "sha256": "1e2f483bb7ae3ae67cba2b43f31a4d6b54e42d631935872803c36ea266d83fe0",
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_fixed_limits": [
+        -9.872896309678412,
+        9.872896309678412
+      ],
+      "tracer_limits": [
+        0,
+        1
+      ],
+      "full_decode_pass": true,
+      "kind": "initialization"
+    }
+  ],
+  "scope": "Dry unheated f-plane anelastic validation. Full turbulent fields advanced only 12 seconds (0.0012 turnover); long turbulence comparison not released. Waves advanced two periods.",
+  "limits": [
+    "Finite upper reservoir and finite interface thickness differ from a single active SW layer.",
+    "G has an underresolved horizontal transition in some cells and low-Ri patches; Ri screen is not proof of instability.",
+    "Centered second-order momentum and WENO5 scalar advection; matching horizontal eighth-order momentum damping only in full initialization checks.",
+    "Model Oceananigans0.118.1 differs from SW Oceananigans0.117.2; Breeze pinned to8273be89d9357ca2ac572347c45db8c647e3c45c.",
+    "No heating, radiative cooling, sponge, drag, moisture, beta or imposed jets."
+  ]
+}
