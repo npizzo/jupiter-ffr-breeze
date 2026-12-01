@@ -1,0 +1,30 @@
+{
+  "gpu_attempts": [
+    {
+      "job": "2514760",
+      "state": "failed during initial-field transfer",
+      "allocation_seconds": 79
+    },
+    {
+      "job": "2515124",
+      "state": "cancelled during scratch checkpoint I/O",
+      "allocation_seconds": 612
+    },
+    {
+      "job": "2515333",
+      "state": "cancelled during scratch file creation",
+      "allocation_seconds": 685
+    },
+    {
+      "job": "2515730",
+      "state": "completed both turbulence cases",
+      "allocation_seconds": 134
+    }
+  ],
+  "gpu_allocation_seconds": 1510,
+  "gpu_seconds_including_cleanup_conservative": 1526,
+  "gpu_cap_seconds": 3600,
+  "cpu_validation_job": "2513761",
+  "analysis_job": "2515826",
+  "storage_resolution": "Verified identical inputs on project storage after repeated scratch metadata stalls; raw fields remain on Unity."
+}
