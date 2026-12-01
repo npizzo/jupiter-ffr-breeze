@@ -1,0 +1,15 @@
+{
+  "file": "fg-evolution.mp4",
+  "frames": 101,
+  "seconds": 16.83,
+  "width": 720,
+  "height": 590,
+  "crf": 28,
+  "full_decode_pass": true,
+  "bytes": 525965,
+  "sha256": "23a26a1c1663b5bcf028ddf6f1c1619414df362269afb60b881dd0ea0319b5fa",
+  "frame_interval_initial_turnover_times": 100,
+  "source_frames": 401,
+  "source_frame_interval": 25,
+  "note": "Web overview samples unchanged rendered frames every100 initial turnover times; fixed shared scales and original timestamps. Full401-frame movie and all fields remain on Unity."
+}

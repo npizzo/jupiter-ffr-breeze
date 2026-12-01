@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETED",
+  "cpu_job": "2521300",
+  "gpu_job": "2521476",
+  "analysis_job": "2521511",
+  "gpu_seconds": 2144,
+  "gpu_cap_seconds": 5400,
+  "analysis_seconds": 238,
+  "parent_job": "2518947",
+  "target_time": 10000,
+  "old_figures_and_movies": "unchanged",
+  "media": "Full render: 401 frames; 33.41 seconds; full decode passed on Unity",
+  "public_series_interval": 50,
+  "workspace_expiry_utc": "2026-12-31T15:14:26Z",
+  "web_encode_job": "2525995",
+  "web_encode_seconds": 2,
+  "web_encode": "Quality-based CRF28 overview: 101 frames every 100 initial turnover times, 720x590 at 6fps; full decode and start/middle/end visual checks passed"
+}
