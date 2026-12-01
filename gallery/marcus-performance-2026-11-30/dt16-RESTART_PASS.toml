@@ -1,0 +1,10 @@
+status = "PASS"
+tolerance = 1.0e-9
+
+[field_errors]
+"ρqᵛ" = 0.0
+dye = 0.0
+"ρw" = 0.0
+"ρθ" = 0.0
+"ρu" = 0.0
+"ρv" = 0.0

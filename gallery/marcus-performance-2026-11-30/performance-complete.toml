@@ -1,0 +1,295 @@
+time_series_review = "Required separately; endpoint screen alone does not release a larger timestep"
+status = "COMPLETE"
+gpu = "NVIDIA H100 80GB HBM3"
+long_run_released = false
+
+[cases.dt8.integration]
+half_iteration = 582
+constraint_final = 1.1321846037687572e-12
+start_time = 1800.0
+elapsed_integration_seconds = 165.8327739238739
+status = "COMPLETE"
+final_time = 3600.0
+Nmax = 0.02491857718993104
+exact_author_input = false
+max_timestep = 8.0
+diagnostics = "Device reductions; same fields and 120-second sampling as the legacy validation"
+long_run_released = false
+max_w_final = 0.019262102036587913
+half_checkpoint = "/scratch3/workspace/nicholas_pizzo_uri_edu-jupiter-cai-benchmark-20261127/marcus-perf-gpu-2487627/dt8/checkpoints/checkpoint_iteration582.jld2"
+wall_seconds_per_model_second = 0.09212931884659661
+
+    [cases.dt8.integration.parameters]
+    checkpoint_interval = 900.0
+    max_mach = 0.8
+    dt = 8.0
+    p0 = 100000.0
+    cp = 12600.0
+    sponge_depth = 31000.0
+    nx = 768
+    buoyancy_step_factor = 0.2
+    lx = 1.05e8
+    zmin = -220000.0
+    reconstruction_authorized = true
+    Hbot = 120000.0
+    rotation_rate = 0.000175
+    wall_seconds = 42000.0
+    nz = 256
+    zmax = 155000.0
+    g = 25.0
+    Htop = 52500.0
+    T0 = 160.4985656295546
+    fixture_only = false
+    max_dt = 8.0
+    ny = 768
+    z0 = 8200.0
+    Rv = 4.6e6
+    stop_time = 3600.0
+    max_w_guard = 0.5
+    latitude = -23.0
+    Lr = 2.0e6
+    sponge_seconds = 20000.0
+    epsilon = 1.5
+    shear_vorticity = 8.20535369827475e-6
+    ly = 7.0e7
+    diagnostic_interval = 120.0
+    R = 3600.0
+
+[cases.dt8.restart]
+status = "PASS"
+tolerance = 1.0e-9
+
+    [cases.dt8.restart.field_errors]
+    "ρqᵛ" = 0.0
+    dye = 0.0
+    "ρw" = 0.0
+    "ρθ" = 0.0
+    "ρu" = 0.0
+    "ρv" = 0.0
+
+[cases.dt8.temporal_endpoint_screen]
+status = "PASS"
+
+    [cases.dt8.temporal_endpoint_screen.v]
+    rms_absolute = 7.1996262343853176e-6
+    relative_l2 = 3.068935875756212e-6
+    maximum_absolute = 0.02698581945341516
+    pass = true
+
+    [cases.dt8.temporal_endpoint_screen.theta]
+    rms_absolute = 1.3187851913085516e-6
+    relative_l2 = 4.9852663804934195e-6
+    maximum_absolute = 0.002135417053210631
+    pass = true
+
+    [cases.dt8.temporal_endpoint_screen.w]
+    rms_absolute = 2.8955592054530775e-6
+    relative_l2 = 0.008068023770174713
+    maximum_absolute = 0.002365953987655681
+    pass = true
+
+    [cases.dt8.temporal_endpoint_screen.dye]
+    rms_absolute = 1.5768159686062422e-9
+    relative_l2 = 5.574886307845215e-9
+    maximum_absolute = 5.38166391439443e-6
+    pass = true
+
+    [cases.dt8.temporal_endpoint_screen.u]
+    rms_absolute = 2.0121766507962475e-5
+    relative_l2 = 1.8235727417324654e-7
+    maximum_absolute = 0.08993364061475972
+    pass = true
+
+[cases.dt4.integration]
+half_iteration = 694
+constraint_final = 6.262600705038812e-13
+start_time = 1800.0
+elapsed_integration_seconds = 366.36067390441895
+status = "COMPLETE"
+final_time = 3600.0
+Nmax = 0.02491857718993104
+exact_author_input = false
+max_timestep = 4.0
+diagnostics = "Device reductions; same fields and 120-second sampling as the legacy validation"
+long_run_released = false
+max_w_final = 0.019262106032912
+half_checkpoint = "/scratch3/workspace/nicholas_pizzo_uri_edu-jupiter-cai-benchmark-20261127/marcus-perf-gpu-2487627/dt4/checkpoints/checkpoint_iteration694.jld2"
+wall_seconds_per_model_second = 0.2035337077246772
+
+    [cases.dt4.integration.parameters]
+    checkpoint_interval = 900.0
+    max_mach = 0.8
+    dt = 4.0
+    p0 = 100000.0
+    cp = 12600.0
+    sponge_depth = 31000.0
+    nx = 768
+    buoyancy_step_factor = 0.1
+    lx = 1.05e8
+    zmin = -220000.0
+    reconstruction_authorized = true
+    Hbot = 120000.0
+    rotation_rate = 0.000175
+    wall_seconds = 42000.0
+    nz = 256
+    zmax = 155000.0
+    g = 25.0
+    Htop = 52500.0
+    T0 = 160.4985656295546
+    fixture_only = false
+    max_dt = 4.0
+    ny = 768
+    z0 = 8200.0
+    Rv = 4.6e6
+    stop_time = 3600.0
+    max_w_guard = 0.5
+    latitude = -23.0
+    Lr = 2.0e6
+    sponge_seconds = 20000.0
+    epsilon = 1.5
+    shear_vorticity = 8.20535369827475e-6
+    ly = 7.0e7
+    diagnostic_interval = 120.0
+    R = 3600.0
+
+[cases.dt4.restart]
+status = "PASS"
+tolerance = 1.0e-9
+
+    [cases.dt4.restart.field_errors]
+    "ρqᵛ" = 0.0
+    dye = 0.0
+    "ρw" = 0.0
+    "ρθ" = 0.0
+    "ρu" = 0.0
+    "ρv" = 0.0
+
+[cases.dt4.temporal_endpoint_screen]
+status = "PASS"
+
+    [cases.dt4.temporal_endpoint_screen.v]
+    rms_absolute = 0.0
+    relative_l2 = 0.0
+    maximum_absolute = 0.0
+    pass = true
+
+    [cases.dt4.temporal_endpoint_screen.theta]
+    rms_absolute = 0.0
+    relative_l2 = 0.0
+    maximum_absolute = 0.0
+    pass = true
+
+    [cases.dt4.temporal_endpoint_screen.w]
+    rms_absolute = 0.0
+    relative_l2 = 0.0
+    maximum_absolute = 0.0
+    pass = true
+
+    [cases.dt4.temporal_endpoint_screen.dye]
+    rms_absolute = 0.0
+    relative_l2 = 0.0
+    maximum_absolute = 0.0
+    pass = true
+
+    [cases.dt4.temporal_endpoint_screen.u]
+    rms_absolute = 0.0
+    relative_l2 = 0.0
+    maximum_absolute = 0.0
+    pass = true
+
+[cases.dt16.integration]
+half_iteration = 529
+constraint_final = 1.1788366500984187e-12
+start_time = 1800.0
+elapsed_integration_seconds = 118.26055598258972
+status = "COMPLETE"
+final_time = 3600.0
+Nmax = 0.02491857718993104
+exact_author_input = false
+max_timestep = 16.0
+diagnostics = "Device reductions; same fields and 120-second sampling as the legacy validation"
+long_run_released = false
+max_w_final = 0.019262103882871515
+half_checkpoint = "/scratch3/workspace/nicholas_pizzo_uri_edu-jupiter-cai-benchmark-20261127/marcus-perf-gpu-2487627/dt16/checkpoints/checkpoint_iteration529.jld2"
+wall_seconds_per_model_second = 0.06570030887921652
+
+    [cases.dt16.integration.parameters]
+    checkpoint_interval = 900.0
+    max_mach = 0.8
+    dt = 16.0
+    p0 = 100000.0
+    cp = 12600.0
+    sponge_depth = 31000.0
+    nx = 768
+    buoyancy_step_factor = 0.4
+    lx = 1.05e8
+    zmin = -220000.0
+    reconstruction_authorized = true
+    Hbot = 120000.0
+    rotation_rate = 0.000175
+    wall_seconds = 42000.0
+    nz = 256
+    zmax = 155000.0
+    g = 25.0
+    Htop = 52500.0
+    T0 = 160.4985656295546
+    fixture_only = false
+    max_dt = 16.0
+    ny = 768
+    z0 = 8200.0
+    Rv = 4.6e6
+    stop_time = 3600.0
+    max_w_guard = 0.5
+    latitude = -23.0
+    Lr = 2.0e6
+    sponge_seconds = 20000.0
+    epsilon = 1.5
+    shear_vorticity = 8.20535369827475e-6
+    ly = 7.0e7
+    diagnostic_interval = 120.0
+    R = 3600.0
+
+[cases.dt16.restart]
+status = "PASS"
+tolerance = 1.0e-9
+
+    [cases.dt16.restart.field_errors]
+    "ρqᵛ" = 0.0
+    dye = 0.0
+    "ρw" = 0.0
+    "ρθ" = 0.0
+    "ρu" = 0.0
+    "ρv" = 0.0
+
+[cases.dt16.temporal_endpoint_screen]
+status = "PASS"
+
+    [cases.dt16.temporal_endpoint_screen.v]
+    rms_absolute = 1.0455345611581874e-5
+    relative_l2 = 4.456729307358735e-6
+    maximum_absolute = 0.029811496560025574
+    pass = true
+
+    [cases.dt16.temporal_endpoint_screen.theta]
+    rms_absolute = 2.1675501184260507e-6
+    relative_l2 = 8.193764082763123e-6
+    maximum_absolute = 0.0024158473609929842
+    pass = true
+
+    [cases.dt16.temporal_endpoint_screen.w]
+    rms_absolute = 3.693887701121753e-6
+    relative_l2 = 0.01029244151557357
+    maximum_absolute = 0.002400982934118404
+    pass = true
+
+    [cases.dt16.temporal_endpoint_screen.dye]
+    rms_absolute = 2.1416625908435662e-9
+    relative_l2 = 7.571920687911053e-9
+    maximum_absolute = 5.797709764832071e-6
+    pass = true
+
+    [cases.dt16.temporal_endpoint_screen.u]
+    rms_absolute = 2.9043372904822116e-5
+    relative_l2 = 2.632110015601668e-7
+    maximum_absolute = 0.09013565865263118
+    pass = true

@@ -1,0 +1,31 @@
+status = "PASS"
+
+[v]
+rms_absolute = 7.1996262343853176e-6
+relative_l2 = 3.068935875756212e-6
+maximum_absolute = 0.02698581945341516
+pass = true
+
+[theta]
+rms_absolute = 1.3187851913085516e-6
+relative_l2 = 4.9852663804934195e-6
+maximum_absolute = 0.002135417053210631
+pass = true
+
+[w]
+rms_absolute = 2.8955592054530775e-6
+relative_l2 = 0.008068023770174713
+maximum_absolute = 0.002365953987655681
+pass = true
+
+[dye]
+rms_absolute = 1.5768159686062422e-9
+relative_l2 = 5.574886307845215e-9
+maximum_absolute = 5.38166391439443e-6
+pass = true
+
+[u]
+rms_absolute = 2.0121766507962475e-5
+relative_l2 = 1.8235727417324654e-7
+maximum_absolute = 0.08993364061475972
+pass = true

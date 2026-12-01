@@ -1,0 +1,88 @@
+status = "PASS"
+
+[fixtures.vortex]
+includes_first_call_compile = true
+pressure_roundoff_bound = 3.42597767172696e-9
+status = "PASS"
+scalar_rtol = 5.0e-11
+device_seconds = 0.00503993034362793
+pressure_midplane_degenerate = false
+midplane_note = "Rest/pure-zonal controls have no defined vortex pressure maximum; only roundoff-equivalent selections are exempt from identical height. Nondegenerate vortex states require the same height."
+scalar_atol = 1.0e-11
+legacy_seconds = 0.008620023727416992
+
+    [fixtures.vortex.frame_relative_errors]
+    vortex_vorticity_xz = 3.1897727487241595e-16
+    theta_slices = 0.0
+    vertical_velocity_xz = 0.0
+    vorticity_xz = 0.0
+    z = 0.0
+    temperature_slices = 0.0
+    vortex_vorticity_midplane = 1.6331636473467697e-13
+    v_slices = 0.0
+    temperature_xz = 0.0
+    u_slices = 0.0
+    theta_xz = 0.0
+    video_heights = 0.0
+    pressure_midplane = 0.0
+    vorticity_slices = 0.0
+    vertical_velocity_slices = 0.0
+    tracer_slices = 0.0
+
+[fixtures.shear]
+includes_first_call_compile = true
+pressure_roundoff_bound = 3.420501378026031e-9
+status = "PASS"
+scalar_rtol = 5.0e-11
+device_seconds = 0.005959987640380859
+pressure_midplane_degenerate = true
+midplane_note = "Rest/pure-zonal controls have no defined vortex pressure maximum; only roundoff-equivalent selections are exempt from identical height. Nondegenerate vortex states require the same height."
+scalar_atol = 1.0e-11
+legacy_seconds = 0.008977890014648438
+
+    [fixtures.shear.frame_relative_errors]
+    vortex_vorticity_xz = 3.3881317890172014e-9
+    theta_slices = 0.0
+    vertical_velocity_xz = 0.0
+    vorticity_xz = 0.0
+    z = 0.0
+    temperature_slices = 0.0
+    vortex_vorticity_midplane = 6.776263578034403e-9
+    v_slices = 0.0
+    temperature_xz = 0.0
+    u_slices = 0.0
+    theta_xz = 0.0
+    video_heights = 0.0
+    pressure_midplane = 1.25
+    vorticity_slices = 0.0
+    vertical_velocity_slices = 0.0
+    tracer_slices = 0.0
+
+[fixtures.rest]
+includes_first_call_compile = true
+pressure_roundoff_bound = 1.4210854715202004e-14
+status = "PASS"
+scalar_rtol = 5.0e-11
+device_seconds = 6.8316569328308105
+pressure_midplane_degenerate = true
+midplane_note = "Rest/pure-zonal controls have no defined vortex pressure maximum; only roundoff-equivalent selections are exempt from identical height. Nondegenerate vortex states require the same height."
+scalar_atol = 1.0e-11
+legacy_seconds = 10.314409971237183
+
+    [fixtures.rest.frame_relative_errors]
+    vortex_vorticity_xz = 0.0
+    theta_slices = 0.0
+    vertical_velocity_xz = 0.0
+    vorticity_xz = 0.0
+    z = 0.0
+    temperature_slices = 0.0
+    vortex_vorticity_midplane = 0.0
+    v_slices = 0.0
+    temperature_xz = 0.0
+    u_slices = 0.0
+    theta_xz = 0.0
+    video_heights = 0.0
+    pressure_midplane = 0.0
+    vorticity_slices = 0.0
+    vertical_velocity_slices = 0.0
+    tracer_slices = 0.0

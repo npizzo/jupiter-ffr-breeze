@@ -1,0 +1,5818 @@
+{
+  "status": "REVIEW_COMPLETE",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "simulation_output": "/scratch3/workspace/nicholas_pizzo_uri_edu-jupiter-cai-benchmark-20261127/marcus-perf-gpu-2487627",
+  "renderer_sha256": "d7fb68ad385c3e97036c95db4930af54469f59a9a8222ab6e21a5f95a0133a92",
+  "review_version": "v5_common_physical_times",
+  "source_version": "marcus_cv1_performance_v4",
+  "cpu_job": 2486431,
+  "reference_sha256": "a1e3c75967dcee06a4a1c3edc4eb9902a1ad7c42276d827186027186a0d8efb5",
+  "cases": {
+    "4": {
+      "status": "PASS_SHORT_TEST",
+      "endpoint": {
+        "status": "PASS",
+        "v": {
+          "rms_absolute": 0.0,
+          "relative_l2": 0.0,
+          "maximum_absolute": 0.0,
+          "pass": true
+        },
+        "theta": {
+          "rms_absolute": 0.0,
+          "relative_l2": 0.0,
+          "maximum_absolute": 0.0,
+          "pass": true
+        },
+        "w": {
+          "rms_absolute": 0.0,
+          "relative_l2": 0.0,
+          "maximum_absolute": 0.0,
+          "pass": true
+        },
+        "dye": {
+          "rms_absolute": 0.0,
+          "relative_l2": 0.0,
+          "maximum_absolute": 0.0,
+          "pass": true
+        },
+        "u": {
+          "rms_absolute": 0.0,
+          "relative_l2": 0.0,
+          "maximum_absolute": 0.0,
+          "pass": true
+        }
+      },
+      "restart": {
+        "status": "PASS",
+        "tolerance": 1e-09,
+        "field_errors": {
+          "\u03c1q\u1d5b": 0.0,
+          "dye": 0.0,
+          "\u03c1w": 0.0,
+          "\u03c1\u03b8": 0.0,
+          "\u03c1u": 0.0,
+          "\u03c1v": 0.0
+        }
+      },
+      "extra_restart_callback_times": [
+        1804.0
+      ],
+      "common_comparison_times": [
+        1800.0,
+        1920.0,
+        2040.0,
+        2160.0,
+        2280.0,
+        2400.0,
+        2520.0,
+        2640.0,
+        2760.0,
+        2880.0,
+        3000.0,
+        3120.0,
+        3240.0,
+        3360.0,
+        3480.0,
+        3600.0
+      ],
+      "primitive_time_series_pass": true,
+      "maximum_vorticity_relative_l2": 0.0,
+      "maximum_tracer_anomaly_relative_l2": 0.0,
+      "time_series": [
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1800.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1920.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2040.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2160.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2280.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2400.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2520.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2640.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2760.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2880.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3000.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3120.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3240.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3360.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3480.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3600.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "warmed_wall_seconds_per_model_second": 0.19682222243986633,
+      "conditional_12_day_gpu_hours": 56.684800062681504,
+      "full_integration_wall_seconds": 366.36067390441895,
+      "warmed_model_seconds": 1520.0,
+      "warmed_wall_seconds": 299.1697781085968,
+      "timing_sample_dt_min": 4.0,
+      "timing_sample_dt_max": 4.0,
+      "maximum_recorded_w": 0.02060074327312327,
+      "maximum_recorded_mass_constraint": 7.195230822756477e-13
+    },
+    "8": {
+      "status": "PASS_SHORT_TEST",
+      "endpoint": {
+        "status": "PASS",
+        "v": {
+          "rms_absolute": 7.1996262343853176e-06,
+          "relative_l2": 3.068935875756212e-06,
+          "maximum_absolute": 0.02698581945341516,
+          "pass": true
+        },
+        "theta": {
+          "rms_absolute": 1.3187851913085516e-06,
+          "relative_l2": 4.9852663804934195e-06,
+          "maximum_absolute": 0.002135417053210631,
+          "pass": true
+        },
+        "w": {
+          "rms_absolute": 2.8955592054530775e-06,
+          "relative_l2": 0.008068023770174713,
+          "maximum_absolute": 0.002365953987655681,
+          "pass": true
+        },
+        "dye": {
+          "rms_absolute": 1.5768159686062422e-09,
+          "relative_l2": 5.574886307845215e-09,
+          "maximum_absolute": 5.38166391439443e-06,
+          "pass": true
+        },
+        "u": {
+          "rms_absolute": 2.0121766507962475e-05,
+          "relative_l2": 1.8235727417324654e-07,
+          "maximum_absolute": 0.08993364061475972,
+          "pass": true
+        }
+      },
+      "restart": {
+        "status": "PASS",
+        "tolerance": 1e-09,
+        "field_errors": {
+          "\u03c1q\u1d5b": 0.0,
+          "dye": 0.0,
+          "\u03c1w": 0.0,
+          "\u03c1\u03b8": 0.0,
+          "\u03c1u": 0.0,
+          "\u03c1v": 0.0
+        }
+      },
+      "extra_restart_callback_times": [
+        1808.0
+      ],
+      "common_comparison_times": [
+        1800.0,
+        1920.0,
+        2040.0,
+        2160.0,
+        2280.0,
+        2400.0,
+        2520.0,
+        2640.0,
+        2760.0,
+        2880.0,
+        3000.0,
+        3120.0,
+        3240.0,
+        3360.0,
+        3480.0,
+        3600.0
+      ],
+      "primitive_time_series_pass": true,
+      "maximum_vorticity_relative_l2": 2.8497738639998715e-06,
+      "maximum_tracer_anomaly_relative_l2": 4.12363787560821e-09,
+      "time_series": [
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1800.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 3.6856479401867454e-09,
+                "rms_absolute": 2.2525246651182409e-07,
+                "max_absolute": 1.9073486328125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.9481279485654504e-09,
+                "rms_absolute": 1.9062605743496777e-07,
+                "max_absolute": 1.33514404296875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.7058325421210624e-09,
+                "rms_absolute": 1.5595448433754112e-07,
+                "max_absolute": 1.1444091796875e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 2.8657082339027057e-08,
+                "rms_absolute": 3.101988914176359e-07,
+                "max_absolute": 2.6702880859375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.5889379960127515e-08,
+                "rms_absolute": 2.392621125867798e-07,
+                "max_absolute": 1.9073486328125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.49670950746988e-08,
+                "rms_absolute": 1.875162119183128e-07,
+                "max_absolute": 1.5974044799804688e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 1.2137957920626492e-06,
+                "rms_absolute": 9.462012980920561e-07,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.830906646470143e-08,
+                "rms_absolute": 5.779844341856061e-08,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 1.2222687121570312e-06,
+                "rms_absolute": 1.4356835507912168e-06,
+                "max_absolute": 0.000274658203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.245688299395505e-08,
+                "rms_absolute": 5.005492029967098e-08,
+                "max_absolute": 7.62939453125e-06,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0006428787661049862,
+                "rms_absolute": 3.5836554697328134e-07,
+                "max_absolute": 4.0654209442436695e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0014034976323751165,
+                "rms_absolute": 4.166535625435302e-07,
+                "max_absolute": 8.396524026466068e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0007269665737581466,
+                "rms_absolute": 1.0834757879080631e-07,
+                "max_absolute": 1.4560500858351588e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1920.0,
+          "vorticity_relative_l2_by_depth": [
+            4.2556134616233976e-08,
+            1.1760467266697106e-08,
+            1.9341900525660094e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            3.880973320491421e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 5.927212546268802e-09,
+                "rms_absolute": 3.6224557402323204e-07,
+                "max_absolute": 3.814697265625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.332743202597929e-09,
+                "rms_absolute": 3.44810801948525e-07,
+                "max_absolute": 2.6702880859375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.631972920768693e-09,
+                "rms_absolute": 2.669701861061357e-07,
+                "max_absolute": 2.288818359375e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 4.785587585363901e-08,
+                "rms_absolute": 5.181029674734704e-07,
+                "max_absolute": 5.340576171875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.939395921571201e-08,
+                "rms_absolute": 4.4269126531323007e-07,
+                "max_absolute": 3.4332275390625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.855503382696922e-08,
+                "rms_absolute": 3.2762516522249847e-07,
+                "max_absolute": 3.063678741455078e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 1.0693254954265653e-06,
+                "rms_absolute": 8.335810055504976e-07,
+                "max_absolute": 0.000152587890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.0270970340487918e-07,
+                "rms_absolute": 3.0584061490429856e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 1.0925657094723667e-06,
+                "rms_absolute": 1.2833337096690854e-06,
+                "max_absolute": 0.000244140625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.76790343745479e-06,
+                "rms_absolute": 8.173934256658236e-08,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.6201625880549432e-07,
+                "rms_absolute": 1.1192620439839846e-07,
+                "max_absolute": 7.62939453125e-06,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0011205004067995092,
+                "rms_absolute": 6.901538045228607e-07,
+                "max_absolute": 7.970421575009823e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0028011203887005473,
+                "rms_absolute": 9.161993097781571e-07,
+                "max_absolute": 0.00018411721248412505,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.000942408107585411,
+                "rms_absolute": 1.4851728234487666e-07,
+                "max_absolute": 1.7777871107682586e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2040.0,
+          "vorticity_relative_l2_by_depth": [
+            6.457091927813963e-08,
+            5.875704900404344e-08,
+            3.9856811184790786e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.0029732635582202e-08,
+                "rms_absolute": 6.129691834342693e-07,
+                "max_absolute": 5.7220458984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.555463916619359e-09,
+                "rms_absolute": 5.531815339921386e-07,
+                "max_absolute": 4.1961669921875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.472910327843731e-09,
+                "rms_absolute": 4.307113477795274e-07,
+                "max_absolute": 2.956390380859375e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 7.581232817042e-08,
+                "rms_absolute": 8.209135366411691e-07,
+                "max_absolute": 7.2479248046875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.97643196009744e-08,
+                "rms_absolute": 7.496201457006236e-07,
+                "max_absolute": 4.9591064453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3437986711028222e-07,
+                "rms_absolute": 5.605312790088195e-07,
+                "max_absolute": 4.2438507080078125e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 1.0273746525944306e-06,
+                "rms_absolute": 8.008787247947357e-07,
+                "max_absolute": 0.000152587890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.2006254459128415e-07,
+                "rms_absolute": 3.3202677909030505e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 9.729992021205685e-07,
+                "rms_absolute": 1.142890232738448e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.767871617106794e-06,
+                "rms_absolute": 8.173934256658236e-08,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.329096376215033e-07,
+                "rms_absolute": 1.6090405674645457e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0016928462954912155,
+                "rms_absolute": 1.148954059899094e-06,
+                "max_absolute": 0.00011803838424384594,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004037741298006158,
+                "rms_absolute": 1.450648990785409e-06,
+                "max_absolute": 0.0002635864002513699,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0016040162180425103,
+                "rms_absolute": 2.662511858270993e-07,
+                "max_absolute": 3.34738906531129e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2160.0,
+          "vorticity_relative_l2_by_depth": [
+            1.5297588618068403e-07,
+            1.0535876526773791e-07,
+            4.770928541120156e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            3.881122923043989e-10,
+            1.940558685964433e-10,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.6612135039169384e-08,
+                "rms_absolute": 1.0152459270505275e-06,
+                "max_absolute": 8.392333984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3367013816286726e-08,
+                "rms_absolute": 8.642752824563347e-07,
+                "max_absolute": 5.7220458984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.1745502080834043e-08,
+                "rms_absolute": 6.769676415360843e-07,
+                "max_absolute": 6.771087646484375e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.22125727500407e-07,
+                "rms_absolute": 1.3226523904419637e-06,
+                "max_absolute": 8.7738037109375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.38585171902335e-08,
+                "rms_absolute": 1.2634413035313474e-06,
+                "max_absolute": 0.0001087188720703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.2862294266569934e-07,
+                "rms_absolute": 9.537860333304624e-07,
+                "max_absolute": 9.012222290039062e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 8.421182638655602e-07,
+                "rms_absolute": 6.564641254078575e-07,
+                "max_absolute": 0.0001220703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.4832985378417415e-05,
+                "rms_absolute": 1.5292030745214928e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.6542915536237236e-07,
+                "rms_absolute": 5.513620095784422e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 8.379596370199326e-07,
+                "rms_absolute": 9.842720243238046e-07,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.859944897315751e-05,
+                "rms_absolute": 1.7339533025568182e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.3983797905017773e-07,
+                "rms_absolute": 2.3477838703028247e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.002454909061076782,
+                "rms_absolute": 1.8304933216739993e-06,
+                "max_absolute": 0.00015675241593271494,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005188051402490141,
+                "rms_absolute": 2.0401382380898873e-06,
+                "max_absolute": 0.00031922122798277996,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.002318492965131971,
+                "rms_absolute": 4.045333610151003e-07,
+                "max_absolute": 5.053539098298643e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2280.0,
+          "vorticity_relative_l2_by_depth": [
+            3.2205147704189585e-07,
+            1.9492259184517025e-07,
+            7.913805433190646e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            2.1696572316542984e-10,
+            2.5671795245152396e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 2.435611702739278e-08,
+                "rms_absolute": 1.4885046449888946e-06,
+                "max_absolute": 0.00011444091796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.9966567891472276e-08,
+                "rms_absolute": 1.290964706148621e-06,
+                "max_absolute": 8.392333984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.8823643986688708e-08,
+                "rms_absolute": 1.0849251984501568e-06,
+                "max_absolute": 0.00012302398681640625,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.9519003014720283e-07,
+                "rms_absolute": 2.1143716781675037e-06,
+                "max_absolute": 0.00014495849609375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.32502495197715e-07,
+                "rms_absolute": 1.996737750188179e-06,
+                "max_absolute": 0.0002040863037109375,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.583138471262198e-07,
+                "rms_absolute": 1.4950759533275032e-06,
+                "max_absolute": 0.0001506805419921875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 7.451417747305696e-07,
+                "rms_absolute": 5.808671674509274e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.859401545757926e-05,
+                "rms_absolute": 1.9169575028595201e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.7072146137618335e-07,
+                "rms_absolute": 7.102391634533337e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 7.315099382403399e-07,
+                "rms_absolute": 8.592356333483208e-07,
+                "max_absolute": 0.000152587890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.753559043480119e-05,
+                "rms_absolute": 1.6347868513316472e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.878231936479145e-07,
+                "rms_absolute": 3.3701994317056484e-07,
+                "max_absolute": 3.814697265625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0034888804981806566,
+                "rms_absolute": 2.8489697737345894e-06,
+                "max_absolute": 0.0002330765018996317,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006010506739041484,
+                "rms_absolute": 2.577615428748261e-06,
+                "max_absolute": 0.00034892677689413176,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0028515174759149993,
+                "rms_absolute": 5.221812043044553e-07,
+                "max_absolute": 6.673046300420538e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2400.0,
+          "vorticity_relative_l2_by_depth": [
+            3.51955748101318e-07,
+            3.393114127447916e-07,
+            1.3007719701363385e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.9406468099170127e-10,
+            8.001478923880256e-10,
+            7.823008352225713e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 3.482316509415161e-08,
+                "rms_absolute": 2.128171122125113e-06,
+                "max_absolute": 0.000148773193359375,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.7855741625924395e-08,
+                "rms_absolute": 1.8010202722063718e-06,
+                "max_absolute": 0.00011444091796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.8553541390703044e-08,
+                "rms_absolute": 1.6457195877852385e-06,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 2.904247373747909e-07,
+                "rms_absolute": 3.1466365852830146e-06,
+                "max_absolute": 0.0002193450927734375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.8901106472453241e-07,
+                "rms_absolute": 2.8489026890299027e-06,
+                "max_absolute": 0.0002994537353515625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.057953301361465e-07,
+                "rms_absolute": 2.1107943619385984e-06,
+                "max_absolute": 0.00020599365234375,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.548253851782869e-07,
+                "rms_absolute": 5.104620307187078e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.507195826434857e-05,
+                "rms_absolute": 2.584824969551537e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.979709245262975e-07,
+                "rms_absolute": 1.0531377594854528e-06,
+                "max_absolute": 0.0001220703125,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.528003962387019e-07,
+                "rms_absolute": 7.667830011438081e-07,
+                "max_absolute": 0.0001373291015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.772588791579923e-05,
+                "rms_absolute": 2.584824969551537e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.949287471853808e-07,
+                "rms_absolute": 4.801099293401357e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.004654401875056833,
+                "rms_absolute": 4.1486106837258525e-06,
+                "max_absolute": 0.0003771678311750293,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006474053944808141,
+                "rms_absolute": 3.0177200909460665e-06,
+                "max_absolute": 0.00035663400922203436,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.003171779187826694,
+                "rms_absolute": 6.087621375865613e-07,
+                "max_absolute": 7.68088357290253e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2520.0,
+          "vorticity_relative_l2_by_depth": [
+            4.2189003579551354e-07,
+            5.083460337118595e-07,
+            4.4271152432884264e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.3410454968720842e-09,
+            1.2762891854478653e-09,
+            5.314814699453052e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 4.657595820644826e-08,
+                "rms_absolute": 2.8464010316792556e-06,
+                "max_absolute": 0.00019073486328125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.622620874813283e-08,
+                "rms_absolute": 2.342175105645403e-06,
+                "max_absolute": 0.0001373291015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.909732212523766e-08,
+                "rms_absolute": 2.253422492169948e-06,
+                "max_absolute": 0.00022983551025390625,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 3.931000453336565e-07,
+                "rms_absolute": 4.259998628570219e-06,
+                "max_absolute": 0.00032806396484375,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.481560741914935e-07,
+                "rms_absolute": 3.741217950634335e-06,
+                "max_absolute": 0.000385284423828125,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.453042511909428e-07,
+                "rms_absolute": 2.693456241885927e-06,
+                "max_absolute": 0.0002627372741699219,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.67299334614964e-07,
+                "rms_absolute": 5.201859907670454e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.070642560790087e-05,
+                "rms_absolute": 3.165751124903165e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.169340152293546e-07,
+                "rms_absolute": 1.3835455233933215e-06,
+                "max_absolute": 0.0001678466796875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.588804526299224e-07,
+                "rms_absolute": 6.564641254078575e-07,
+                "max_absolute": 0.0001068115234375,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.0371930403575768e-05,
+                "rms_absolute": 2.831533886051962e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.135607433148321e-07,
+                "rms_absolute": 6.311685292747254e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0057494834433283355,
+                "rms_absolute": 5.57515453856755e-06,
+                "max_absolute": 0.000552262901692302,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0064574321766437265,
+                "rms_absolute": 3.2609826413579775e-06,
+                "max_absolute": 0.0003449187206570059,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0033039232890084854,
+                "rms_absolute": 6.6377468972541e-07,
+                "max_absolute": 6.918342842254788e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2640.0,
+          "vorticity_relative_l2_by_depth": [
+            5.296991503200843e-07,
+            7.416524567815941e-07,
+            7.092594387358986e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.9767953940430516e-09,
+            5.90252346999165e-10,
+            1.6003789404805957e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 5.98110315370887e-08,
+                "rms_absolute": 3.6552020944510738e-06,
+                "max_absolute": 0.0002593994140625,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.6520831191505546e-08,
+                "rms_absolute": 3.0077117840273854e-06,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.88244665273691e-08,
+                "rms_absolute": 2.814056836320932e-06,
+                "max_absolute": 0.00028324127197265625,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 5.084922868304162e-07,
+                "rms_absolute": 5.511733169264593e-06,
+                "max_absolute": 0.0004520416259765625,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.0712468595963715e-07,
+                "rms_absolute": 4.631320110085185e-06,
+                "max_absolute": 0.000438690185546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.460223696823588e-07,
+                "rms_absolute": 3.1143992604648534e-06,
+                "max_absolute": 0.0002894401550292969,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.023517342884524e-07,
+                "rms_absolute": 4.6955677406056495e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.589675104499266e-05,
+                "rms_absolute": 3.7009061393927653e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.13823868281064e-06,
+                "rms_absolute": 1.7174990056475583e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.412734757433513e-07,
+                "rms_absolute": 6.357828776041666e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.667731632796499e-05,
+                "rms_absolute": 3.419402026031735e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.0762160051266567e-06,
+                "rms_absolute": 7.435584981668997e-07,
+                "max_absolute": 9.918212890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.006729100414604168,
+                "rms_absolute": 7.075540890939059e-06,
+                "max_absolute": 0.0007331837550736964,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006218560619383586,
+                "rms_absolute": 3.392061454322223e-06,
+                "max_absolute": 0.00031642295653000474,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0035615721536501376,
+                "rms_absolute": 7.476029290629742e-07,
+                "max_absolute": 5.522719584405422e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2760.0,
+          "vorticity_relative_l2_by_depth": [
+            7.031985660432838e-07,
+            1.0444814506627154e-06,
+            7.550298732894589e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.215902489803966e-09,
+            9.896115038543485e-10,
+            1.36547051443614e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 7.335525596416706e-08,
+                "rms_absolute": 4.482878590530973e-06,
+                "max_absolute": 0.000335693359375,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.712277058632998e-08,
+                "rms_absolute": 3.6930906758730665e-06,
+                "max_absolute": 0.000274658203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.607786375082176e-08,
+                "rms_absolute": 3.2321131556236635e-06,
+                "max_absolute": 0.000293731689453125,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 6.330909771017083e-07,
+                "rms_absolute": 6.863907411728258e-06,
+                "max_absolute": 0.000583648681640625,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.6332194300439055e-07,
+                "rms_absolute": 5.480092648499642e-06,
+                "max_absolute": 0.00045013427734375,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.832442869882042e-07,
+                "rms_absolute": 3.2703886959122615e-06,
+                "max_absolute": 0.00026226043701171875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.068977960728331e-07,
+                "rms_absolute": 4.7310064904602803e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.9640830083086136e-05,
+                "rms_absolute": 4.0869671283291183e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2346752203081592e-06,
+                "rms_absolute": 1.8630474508211768e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.253835534543247e-07,
+                "rms_absolute": 6.171185032255758e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.761920108719768e-05,
+                "rms_absolute": 4.439582678979011e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2273374886963758e-06,
+                "rms_absolute": 8.479841261847068e-07,
+                "max_absolute": 9.918212890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.007526990398800883,
+                "rms_absolute": 8.555541903552127e-06,
+                "max_absolute": 0.0009185532690025866,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005872328117015162,
+                "rms_absolute": 3.450289302329302e-06,
+                "max_absolute": 0.0002720660122577101,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004093614865624988,
+                "rms_absolute": 8.96947183328098e-07,
+                "max_absolute": 6.428878987208009e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2880.0,
+          "vorticity_relative_l2_by_depth": [
+            9.255091981685837e-07,
+            1.3814091062158695e-06,
+            7.783077649037295e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.93598626019309e-09,
+            2.6075241965628493e-09,
+            1.4939491865817445e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 8.676707985658003e-08,
+                "rms_absolute": 5.302445207604712e-06,
+                "max_absolute": 0.00040435791015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.603990014801404e-08,
+                "rms_absolute": 4.269517060715526e-06,
+                "max_absolute": 0.00031280517578125,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.008026461880749e-08,
+                "rms_absolute": 3.462794054071424e-06,
+                "max_absolute": 0.00025272369384765625,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 7.554851884745253e-07,
+                "rms_absolute": 8.192882268105999e-06,
+                "max_absolute": 0.000701904296875,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.1074647005786665e-07,
+                "rms_absolute": 6.1969857110261535e-06,
+                "max_absolute": 0.0004425048828125,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.869116026482363e-07,
+                "rms_absolute": 3.286323753227829e-06,
+                "max_absolute": 0.0002560615539550781,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 5.743197774510724e-07,
+                "rms_absolute": 4.4770481759359383e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.8549101617266785e-05,
+                "rms_absolute": 5.005492029967098e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3400697820123516e-06,
+                "rms_absolute": 2.022119659023389e-06,
+                "max_absolute": 0.000152587890625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 4.920667665045685e-07,
+                "rms_absolute": 5.779844341856061e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.6391957011628524e-05,
+                "rms_absolute": 4.3252394552218594e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3160480734469623e-06,
+                "rms_absolute": 9.092927830177234e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008087992213528444,
+                "rms_absolute": 9.90905808331133e-06,
+                "max_absolute": 0.0010957939084619284,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005595227165843643,
+                "rms_absolute": 3.5318660087154044e-06,
+                "max_absolute": 0.00027474667876958847,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005139084276173907,
+                "rms_absolute": 1.1739621040409704e-06,
+                "max_absolute": 0.00010939783533103764,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3000.0,
+          "vorticity_relative_l2_by_depth": [
+            1.1517112170622568e-06,
+            1.6628273442620412e-06,
+            8.091694780887337e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.519433994763176e-09,
+            1.9578036969392087e-09,
+            2.5894886235278136e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.0040427934005434e-07,
+                "rms_absolute": 6.135765172993815e-06,
+                "max_absolute": 0.00048065185546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.387002085786163e-08,
+                "rms_absolute": 4.775643400439612e-06,
+                "max_absolute": 0.0003204345703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.215291915607729e-08,
+                "rms_absolute": 3.5822515648227295e-06,
+                "max_absolute": 0.0002498626708984375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 8.738270421069421e-07,
+                "rms_absolute": 9.47863184665172e-06,
+                "max_absolute": 0.0008087158203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.559216311722589e-07,
+                "rms_absolute": 6.8803634067858855e-06,
+                "max_absolute": 0.0005283355712890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.58651919188327e-07,
+                "rms_absolute": 3.5866274067460046e-06,
+                "max_absolute": 0.00021886825561523438,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 5.838132781362991e-07,
+                "rms_absolute": 4.5510539858337233e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.887049596141238e-05,
+                "rms_absolute": 5.038751479109185e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.390547725127662e-06,
+                "rms_absolute": 2.098330279341189e-06,
+                "max_absolute": 0.0001678466796875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.299720815841546e-07,
+                "rms_absolute": 6.225082868095749e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.404386744274023e-05,
+                "rms_absolute": 5.038751479109185e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.4239258582620335e-06,
+                "rms_absolute": 9.83847677667167e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008399310183735404,
+                "rms_absolute": 1.1061918566989414e-05,
+                "max_absolute": 0.0012469535577110946,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0053987341320806915,
+                "rms_absolute": 3.652207291321762e-06,
+                "max_absolute": 0.00031890743412077427,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006148276783102484,
+                "rms_absolute": 1.460660019402976e-06,
+                "max_absolute": 0.0001771197421476245,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3120.0,
+          "vorticity_relative_l2_by_depth": [
+            1.4114774558038334e-06,
+            1.895566811072058e-06,
+            8.431260880570335e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.765437656648828e-09,
+            2.296564938220058e-09,
+            2.4513042706786337e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.1349540678097265e-07,
+                "rms_absolute": 6.935693993474399e-06,
+                "max_absolute": 0.00054931640625,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.97316627874222e-08,
+                "rms_absolute": 5.154487629141626e-06,
+                "max_absolute": 0.00035858154296875,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.515244147110818e-08,
+                "rms_absolute": 3.7551298721941186e-06,
+                "max_absolute": 0.00025844573974609375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 9.806015724991548e-07,
+                "rms_absolute": 1.063961913446604e-05,
+                "max_absolute": 0.0009288787841796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.955458226795622e-07,
+                "rms_absolute": 7.4803793560221606e-06,
+                "max_absolute": 0.0006008148193359375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.0907832306064463e-06,
+                "rms_absolute": 4.557163895471251e-06,
+                "max_absolute": 0.0003275871276855469,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 5.64666610530523e-07,
+                "rms_absolute": 4.4017983094787066e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.2586194453215446e-05,
+                "rms_absolute": 5.42197459807359e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.6451961100390982e-06,
+                "rms_absolute": 2.4826433118085605e-06,
+                "max_absolute": 0.0001983642578125,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.27682745139082e-07,
+                "rms_absolute": 6.198192535610551e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.2965178937094585e-05,
+                "rms_absolute": 4.938301170417053e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.6209585717781846e-06,
+                "rms_absolute": 1.1200079701207538e-06,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008465429030650727,
+                "rms_absolute": 1.1954972990057267e-05,
+                "max_absolute": 0.0013672536006197333,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0051767926886287525,
+                "rms_absolute": 3.7447557929800326e-06,
+                "max_absolute": 0.0003735830541700125,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006875367861830568,
+                "rms_absolute": 1.6944910840905515e-06,
+                "max_absolute": 0.0002184212498832494,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3240.0,
+          "vorticity_relative_l2_by_depth": [
+            1.7051398799594608e-06,
+            2.0994036731281085e-06,
+            8.76912906733196e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.8394615547711055e-09,
+            3.143298954455531e-09,
+            2.6825444088274253e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.2505561174894033e-07,
+                "rms_absolute": 7.642048482944937e-06,
+                "max_absolute": 0.0006103515625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.503986004473842e-08,
+                "rms_absolute": 5.497533955312018e-06,
+                "max_absolute": 0.00037384033203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.25056417737103e-08,
+                "rms_absolute": 4.178936571219447e-06,
+                "max_absolute": 0.00024890899658203125,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.0800884578784397e-06,
+                "rms_absolute": 1.1722223755001737e-05,
+                "max_absolute": 0.001041412353515625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.302254905956645e-07,
+                "rms_absolute": 8.006138250328772e-06,
+                "max_absolute": 0.000644683837890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.4345064267209716e-06,
+                "rms_absolute": 5.994431883394293e-06,
+                "max_absolute": 0.0005526542663574219,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.203361419823328e-07,
+                "rms_absolute": 4.835764720420118e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.958758768085085e-05,
+                "rms_absolute": 6.144058812883925e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.9742691221066795e-06,
+                "rms_absolute": 2.9792841059042897e-06,
+                "max_absolute": 0.000244140625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.884261630433006e-07,
+                "rms_absolute": 6.911688569445407e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.501469339130693e-05,
+                "rms_absolute": 6.061951886784822e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.966184049909627e-06,
+                "rms_absolute": 1.3585708240790117e-06,
+                "max_absolute": 0.0001068115234375,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008348660511429906,
+                "rms_absolute": 1.261331820638156e-05,
+                "max_absolute": 0.001455432822695002,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004953878959468149,
+                "rms_absolute": 3.823817938248278e-06,
+                "max_absolute": 0.0004113398026674986,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.00707011844727417,
+                "rms_absolute": 1.804357941894152e-06,
+                "max_absolute": 0.0002207588986493647,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3360.0,
+          "vorticity_relative_l2_by_depth": [
+            2.0231168491591234e-06,
+            2.2953747702558758e-06,
+            9.038658390636556e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            3.980392460078974e-09,
+            2.589712444489578e-09,
+            2.985105274078137e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.3532560922926147e-07,
+                "rms_absolute": 8.269540852757066e-06,
+                "max_absolute": 0.00066375732421875,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.061247799164589e-08,
+                "rms_absolute": 5.857654999038107e-06,
+                "max_absolute": 0.0003814697265625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.447920397546198e-08,
+                "rms_absolute": 4.86904173507345e-06,
+                "max_absolute": 0.00043010711669921875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.1687569093537544e-06,
+                "rms_absolute": 1.2688079073558512e-05,
+                "max_absolute": 0.001132965087890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.621049012263384e-07,
+                "rms_absolute": 8.489977578379369e-06,
+                "max_absolute": 0.0006694793701171875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.7837640869442456e-06,
+                "rms_absolute": 7.455459847407251e-06,
+                "max_absolute": 0.0007081031799316406,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.672991169200752e-07,
+                "rms_absolute": 5.201859907670454e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.063088612833967e-05,
+                "rms_absolute": 6.251857541628733e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.4077419513349465e-06,
+                "rms_absolute": 3.6334953644496366e-06,
+                "max_absolute": 0.0003814697265625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.884261309982356e-07,
+                "rms_absolute": 6.911688569445407e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.985574235826344e-05,
+                "rms_absolute": 6.513553775200494e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.3754784731565348e-06,
+                "rms_absolute": 1.6414147372578623e-06,
+                "max_absolute": 0.00017547607421875,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008079750101066959,
+                "rms_absolute": 1.3031510450749106e-05,
+                "max_absolute": 0.0015047849010443315,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004804713994289351,
+                "rms_absolute": 3.949542984698921e-06,
+                "max_absolute": 0.00043167220428586006,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006927066292160042,
+                "rms_absolute": 1.8299195075362904e-06,
+                "max_absolute": 0.0001746087655192241,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3480.0,
+          "vorticity_relative_l2_by_depth": [
+            2.371261416556081e-06,
+            2.551206762291258e-06,
+            9.292152185480518e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            3.774010437496145e-09,
+            3.1073321693497746e-09,
+            3.1837181779792445e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.4403573578809025e-07,
+                "rms_absolute": 8.801694741184858e-06,
+                "max_absolute": 0.00069427490234375,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.644016437303182e-08,
+                "rms_absolute": 6.23424435243714e-06,
+                "max_absolute": 0.0003814697265625,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.953188605029157e-08,
+                "rms_absolute": 5.736613869241959e-06,
+                "max_absolute": 0.0005617141723632812,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.2445257837397134e-06,
+                "rms_absolute": 1.3514511721600772e-05,
+                "max_absolute": 0.0011997222900390625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.942417536006673e-07,
+                "rms_absolute": 8.978069974712395e-06,
+                "max_absolute": 0.0006694793701171875,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.0766420669330077e-06,
+                "rms_absolute": 8.681448550864278e-06,
+                "max_absolute": 0.00075531005859375,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.114099027877259e-07,
+                "rms_absolute": 4.7661817442202255e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.726112753300792e-05,
+                "rms_absolute": 6.935813210227273e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.7227627127030927e-06,
+                "rms_absolute": 4.108977482460767e-06,
+                "max_absolute": 0.000457763671875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.106386072368396e-07,
+                "rms_absolute": 7.172598200706052e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.930041368778981e-05,
+                "rms_absolute": 6.462062423878843e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.7380143333609844e-06,
+                "rms_absolute": 1.8919612194792903e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0076907878854941955,
+                "rms_absolute": 1.3215377463465542e-05,
+                "max_absolute": 0.0015103454134077765,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0047482751467181365,
+                "rms_absolute": 4.148756088120062e-06,
+                "max_absolute": 0.0004295376129448414,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.007152075367043818,
+                "rms_absolute": 1.954417378925064e-06,
+                "max_absolute": 0.00017926777945831418,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3600.0,
+          "vorticity_relative_l2_by_depth": [
+            2.7256708108325256e-06,
+            2.8497738639998715e-06,
+            9.572727321938146e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            4.12363787560821e-09,
+            3.601698939093012e-09,
+            3.3804434806938843e-09
+          ]
+        }
+      ],
+      "warmed_wall_seconds_per_model_second": 0.08766832460397445,
+      "conditional_12_day_gpu_hours": 25.24847748594464,
+      "full_integration_wall_seconds": 165.8327739238739,
+      "warmed_model_seconds": 1272.0,
+      "warmed_wall_seconds": 111.5141088962555,
+      "timing_sample_dt_min": 8.0,
+      "timing_sample_dt_max": 8.0,
+      "maximum_recorded_w": 0.020603513565920436,
+      "maximum_recorded_mass_constraint": 1.296667308863468e-12
+    },
+    "16": {
+      "status": "FAIL_ACCURACY_SCREEN",
+      "endpoint": {
+        "status": "PASS",
+        "v": {
+          "rms_absolute": 1.0455345611581874e-05,
+          "relative_l2": 4.456729307358735e-06,
+          "maximum_absolute": 0.029811496560025574,
+          "pass": true
+        },
+        "theta": {
+          "rms_absolute": 2.1675501184260507e-06,
+          "relative_l2": 8.193764082763123e-06,
+          "maximum_absolute": 0.0024158473609929842,
+          "pass": true
+        },
+        "w": {
+          "rms_absolute": 3.693887701121753e-06,
+          "relative_l2": 0.01029244151557357,
+          "maximum_absolute": 0.002400982934118404,
+          "pass": true
+        },
+        "dye": {
+          "rms_absolute": 2.1416625908435662e-09,
+          "relative_l2": 7.571920687911053e-09,
+          "maximum_absolute": 5.797709764832071e-06,
+          "pass": true
+        },
+        "u": {
+          "rms_absolute": 2.9043372904822116e-05,
+          "relative_l2": 2.632110015601668e-07,
+          "maximum_absolute": 0.09013565865263118,
+          "pass": true
+        }
+      },
+      "restart": {
+        "status": "PASS",
+        "tolerance": 1e-09,
+        "field_errors": {
+          "\u03c1q\u1d5b": 0.0,
+          "dye": 0.0,
+          "\u03c1w": 0.0,
+          "\u03c1\u03b8": 0.0,
+          "\u03c1u": 0.0,
+          "\u03c1v": 0.0
+        }
+      },
+      "extra_restart_callback_times": [
+        1816.0
+      ],
+      "common_comparison_times": [
+        1800.0,
+        1920.0,
+        2040.0,
+        2160.0,
+        2280.0,
+        2400.0,
+        2520.0,
+        2640.0,
+        2760.0,
+        2880.0,
+        3000.0,
+        3120.0,
+        3240.0,
+        3360.0,
+        3480.0,
+        3600.0
+      ],
+      "primitive_time_series_pass": false,
+      "maximum_vorticity_relative_l2": 1.5816433005966246e-05,
+      "maximum_tracer_anomaly_relative_l2": 1.3433963275133465e-08,
+      "time_series": [
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1800.0,
+          "vorticity_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 5.549795997834063e-09,
+                "rms_absolute": 3.3918194505746304e-07,
+                "max_absolute": 2.288818359375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.352840320357648e-09,
+                "rms_absolute": 2.8145480908232e-07,
+                "max_absolute": 1.9073486328125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.048368144599975e-09,
+                "rms_absolute": 2.3333342199539906e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 8.175438845142516e-08,
+                "rms_absolute": 8.849512440288387e-07,
+                "max_absolute": 0.000141143798828125,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.2463544112950204e-08,
+                "rms_absolute": 3.382558057103478e-07,
+                "max_absolute": 2.288818359375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.727734074917758e-08,
+                "rms_absolute": 2.805516359076888e-07,
+                "max_absolute": 1.71661376953125e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 1.053789617295768e-06,
+                "rms_absolute": 8.214702261463451e-07,
+                "max_absolute": 0.000152587890625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.606388317919787e-06,
+                "rms_absolute": 5.779844341856061e-08,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.327064990147918e-07,
+                "rms_absolute": 2.0021968119868392e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 1.0836648383280595e-06,
+                "rms_absolute": 1.2728786783822516e-06,
+                "max_absolute": 0.000244140625,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.0246950661733169e-07,
+                "rms_absolute": 7.078834715129905e-08,
+                "max_absolute": 7.62939453125e-06,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0010330151157703154,
+                "rms_absolute": 5.75842672853564e-07,
+                "max_absolute": 6.165431113913655e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0016193973880151437,
+                "rms_absolute": 4.80747295418209e-07,
+                "max_absolute": 7.818815538485069e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.002138562951528987,
+                "rms_absolute": 3.187328362183719e-07,
+                "max_absolute": 5.846636486239731e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 1920.0,
+          "vorticity_relative_l2_by_depth": [
+            4.1666197603262844e-07,
+            1.682195716057322e-08,
+            4.41543868134886e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            0.0,
+            0.0,
+            3.880973320491421e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.1491445212299855e-08,
+                "rms_absolute": 7.023073889777295e-07,
+                "max_absolute": 5.7220458984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.847924762572283e-09,
+                "rms_absolute": 5.720995587180135e-07,
+                "max_absolute": 3.814697265625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.035928453415331e-09,
+                "rms_absolute": 5.20798273675936e-07,
+                "max_absolute": 3.528594970703125e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.1757230244860912e-07,
+                "rms_absolute": 1.2728752259725022e-06,
+                "max_absolute": 0.00014495849609375,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.062291838845941e-08,
+                "rms_absolute": 7.624125634377435e-07,
+                "max_absolute": 5.7220458984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.6029927877961365e-07,
+                "rms_absolute": 6.68551398130618e-07,
+                "max_absolute": 4.9591064453125e-05,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 9.610210379221806e-07,
+                "rms_absolute": 7.491534491345793e-07,
+                "max_absolute": 0.0001373291015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0,
+                "rms_absolute": 0.0,
+                "max_absolute": 0.0,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.792351295578105e-07,
+                "rms_absolute": 5.721753979660766e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 9.541530189466901e-07,
+                "rms_absolute": 1.1207533998006945e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2399687954826242e-05,
+                "rms_absolute": 1.1559688683712122e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.6945391351305286e-07,
+                "rms_absolute": 2.552310153593539e-07,
+                "max_absolute": 3.814697265625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0021067903760452504,
+                "rms_absolute": 1.2976428964563003e-06,
+                "max_absolute": 0.00014517619274556637,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.00364156526443237,
+                "rms_absolute": 1.1910946759888533e-06,
+                "max_absolute": 0.00017919708807312418,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004460075320749742,
+                "rms_absolute": 7.028783606163661e-07,
+                "max_absolute": 0.00013625225983560085,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2040.0,
+          "vorticity_relative_l2_by_depth": [
+            4.533482069746242e-07,
+            6.4022721346646e-08,
+            7.007928815028208e-08
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.0977249109700438e-09,
+            7.762079312634285e-10,
+            0.0
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.7419958105268503e-08,
+                "rms_absolute": 1.0646243407689589e-06,
+                "max_absolute": 6.866455078125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3682452728804724e-08,
+                "rms_absolute": 8.846837837270568e-07,
+                "max_absolute": 4.9591064453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.573975418749386e-08,
+                "rms_absolute": 9.071821341886849e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.5753097081451364e-07,
+                "rms_absolute": 1.7057820212454076e-06,
+                "max_absolute": 0.0001468658447265625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.012709214449419e-08,
+                "rms_absolute": 1.206986912903496e-06,
+                "max_absolute": 5.7220458984375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.018966446647208e-07,
+                "rms_absolute": 1.2592847128172131e-06,
+                "max_absolute": 0.0001049041748046875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 9.407867025011065e-07,
+                "rms_absolute": 7.333800310336906e-07,
+                "max_absolute": 0.0001373291015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.585714958384045e-05,
+                "rms_absolute": 1.6347868513316472e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.755684434394394e-07,
+                "rms_absolute": 1.0192866521054122e-06,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 8.451525641439756e-07,
+                "rms_absolute": 9.927208661927696e-07,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2399642954058549e-05,
+                "rms_absolute": 1.1559688683712122e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.99979995178535e-07,
+                "rms_absolute": 4.835764720420118e-07,
+                "max_absolute": 8.392333984375e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.002924940599505714,
+                "rms_absolute": 1.985190495862841e-06,
+                "max_absolute": 0.00014815841859672219,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005045840919516222,
+                "rms_absolute": 1.812831357267596e-06,
+                "max_absolute": 0.0002598202700028196,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005127750284860194,
+                "rms_absolute": 8.511569762277118e-07,
+                "max_absolute": 0.00015366918523795903,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2160.0,
+          "vorticity_relative_l2_by_depth": [
+            5.128659381625766e-07,
+            1.5909634498711966e-07,
+            1.129518665266005e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            8.458711509007344e-10,
+            1.940558685964433e-10,
+            4.753390459022455e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 3.145209087800561e-08,
+                "rms_absolute": 1.9221856242937717e-06,
+                "max_absolute": 0.000194549560546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.0787769018505638e-08,
+                "rms_absolute": 1.3440814221509458e-06,
+                "max_absolute": 6.4849853515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.6901228170305566e-08,
+                "rms_absolute": 1.5504880816114634e-06,
+                "max_absolute": 0.0001430511474609375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 2.2568390337494132e-07,
+                "rms_absolute": 2.444213519891986e-06,
+                "max_absolute": 0.0001506805419921875,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2778833966311972e-07,
+                "rms_absolute": 1.925303139737391e-06,
+                "max_absolute": 0.0001316070556640625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.24095704732964e-07,
+                "rms_absolute": 2.186461067617883e-06,
+                "max_absolute": 0.000194549560546875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 7.597537998061974e-07,
+                "rms_absolute": 5.922578040590922e-07,
+                "max_absolute": 0.0001068115234375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.8594131207760123e-05,
+                "rms_absolute": 1.9169575028595201e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.743940835205716e-07,
+                "rms_absolute": 1.4701724592239962e-06,
+                "max_absolute": 0.000244140625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 7.686329786436499e-07,
+                "rms_absolute": 9.028405479554441e-07,
+                "max_absolute": 0.0001678466796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.056246451710816e-05,
+                "rms_absolute": 1.9169575028595201e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.602962927121887e-07,
+                "rms_absolute": 6.634244215560102e-07,
+                "max_absolute": 0.00011444091796875,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.004114970978428456,
+                "rms_absolute": 3.068311985288656e-06,
+                "max_absolute": 0.000253011763561517,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006346524634052055,
+                "rms_absolute": 2.4956937741006954e-06,
+                "max_absolute": 0.00031667498296883423,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004237948422776643,
+                "rms_absolute": 7.394421915689932e-07,
+                "max_absolute": 7.332794484682381e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2280.0,
+          "vorticity_relative_l2_by_depth": [
+            1.069202539838443e-06,
+            2.927539810571034e-07,
+            1.8630655063134327e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            8.945736929000248e-10,
+            1.119004777727639e-09,
+            1.2725399622937061e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 4.192514764095458e-08,
+                "rms_absolute": 2.5622219229452586e-06,
+                "max_absolute": 0.000179290771484375,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.457644868015366e-08,
+                "rms_absolute": 2.235585762794111e-06,
+                "max_absolute": 0.00022220611572265625,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.064979293409395e-08,
+                "rms_absolute": 2.3429036746108633e-06,
+                "max_absolute": 0.0002117156982421875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 3.2950003311507185e-07,
+                "rms_absolute": 3.569268048415978e-06,
+                "max_absolute": 0.0002460479736328125,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.924772045791238e-07,
+                "rms_absolute": 2.9005227400461602e-06,
+                "max_absolute": 0.000255584716796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.506538855596616e-07,
+                "rms_absolute": 3.1321272749383004e-06,
+                "max_absolute": 0.0002727508544921875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.955359161169905e-07,
+                "rms_absolute": 5.42197459807359e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.629590883908356e-05,
+                "rms_absolute": 2.710987299036795e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.0922468439462903e-06,
+                "rms_absolute": 1.6480159677890723e-06,
+                "max_absolute": 0.0002288818359375,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.76480054123957e-07,
+                "rms_absolute": 7.945972260485285e-07,
+                "max_absolute": 0.0001373291015625,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.973304019443919e-05,
+                "rms_absolute": 2.7719159694513956e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.1138228123586193e-06,
+                "rms_absolute": 7.695011344501812e-07,
+                "max_absolute": 0.0001068115234375,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.005577148103294085,
+                "rms_absolute": 4.554219148008002e-06,
+                "max_absolute": 0.0004437185707502067,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.00720662553493287,
+                "rms_absolute": 3.0905728875393488e-06,
+                "max_absolute": 0.0003473272590781562,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.004349129499179936,
+                "rms_absolute": 7.964298654101982e-07,
+                "max_absolute": 8.160314609995112e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2400.0,
+          "vorticity_relative_l2_by_depth": [
+            1.1398803962947568e-06,
+            9.368189921588055e-07,
+            3.2465592880726035e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            9.654596011543504e-10,
+            1.2872775068117903e-09,
+            1.2614221889251098e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 5.6850757363513e-08,
+                "rms_absolute": 3.4743579385978725e-06,
+                "max_absolute": 0.0002288818359375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2237247902150897e-07,
+                "rms_absolute": 7.912024689113719e-06,
+                "max_absolute": 0.0013980865478515625,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.289435643727494e-08,
+                "rms_absolute": 3.048633347471939e-06,
+                "max_absolute": 0.00025653839111328125,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 4.558397290663909e-07,
+                "rms_absolute": 4.9388422676088e-06,
+                "max_absolute": 0.000385284423828125,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.688266688951515e-07,
+                "rms_absolute": 4.05193749378919e-06,
+                "max_absolute": 0.0003814697265625,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.03160829276675e-07,
+                "rms_absolute": 3.7690873615773536e-06,
+                "max_absolute": 0.000301361083984375,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.334898134327032e-07,
+                "rms_absolute": 4.938301170417053e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.3637561804872626e-05,
+                "rms_absolute": 3.4679066051136365e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2762324385435428e-06,
+                "rms_absolute": 1.9256512322810415e-06,
+                "max_absolute": 0.0001983642578125,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.301529873859936e-07,
+                "rms_absolute": 7.401812278785531e-07,
+                "max_absolute": 0.0001220703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.507078238578573e-05,
+                "rms_absolute": 3.2695737026632945e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.27220354934952e-06,
+                "rms_absolute": 8.789355148399555e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.007095569168865489,
+                "rms_absolute": 6.324497723074608e-06,
+                "max_absolute": 0.0006575940278708003,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.007849524332117663,
+                "rms_absolute": 3.6588615855445216e-06,
+                "max_absolute": 0.000355911317456048,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0043222555022045615,
+                "rms_absolute": 8.295739844740715e-07,
+                "max_absolute": 6.19016500422731e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2520.0,
+          "vorticity_relative_l2_by_depth": [
+            1.2578948371810839e-06,
+            5.265620075078914e-06,
+            5.761123702541227e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            1.6974129879443467e-09,
+            1.6294859905841008e-09,
+            7.82319486969385e-10
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 7.445159692082613e-08,
+                "rms_absolute": 4.5499676323624886e-06,
+                "max_absolute": 0.0003204345703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.9935679695203775e-07,
+                "rms_absolute": 1.2889246297028931e-05,
+                "max_absolute": 0.0023145675659179688,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.208830828873962e-08,
+                "rms_absolute": 3.5785364007913423e-06,
+                "max_absolute": 0.00030231475830078125,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 5.960906290466486e-07,
+                "rms_absolute": 6.459793867708487e-06,
+                "max_absolute": 0.0005359649658203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.5099300062202566e-07,
+                "rms_absolute": 5.291594488478346e-06,
+                "max_absolute": 0.0004940032958984375,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.622032327128976e-07,
+                "rms_absolute": 4.016171129091961e-06,
+                "max_absolute": 0.0002923011779785156,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.378139918710041e-07,
+                "rms_absolute": 4.972010102152176e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.802310279563523e-05,
+                "rms_absolute": 3.9200811577567293e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3406913806299365e-06,
+                "rms_absolute": 2.022945519649621e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.674791183818842e-07,
+                "rms_absolute": 6.665641665990884e-07,
+                "max_absolute": 9.1552734375e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.8716766448328713e-05,
+                "rms_absolute": 3.6095116345945407e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.3771868930344066e-06,
+                "rms_absolute": 9.514824626318226e-07,
+                "max_absolute": 9.918212890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.008504852392681546,
+                "rms_absolute": 8.246978512813474e-06,
+                "max_absolute": 0.0008800818031886593,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.008171909005307667,
+                "rms_absolute": 4.126787968358634e-06,
+                "max_absolute": 0.00034703256096690893,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.005037010614518133,
+                "rms_absolute": 1.0119605890724976e-06,
+                "max_absolute": 7.415245636366308e-05,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2640.0,
+          "vorticity_relative_l2_by_depth": [
+            1.4856101415716694e-06,
+            8.765173333813436e-06,
+            8.050454880503821e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.607391635933709e-09,
+            2.4853568092453315e-09,
+            1.6946822833929787e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 9.389797639114441e-08,
+                "rms_absolute": 5.738340756701395e-06,
+                "max_absolute": 0.00042724609375,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.610180699124367e-07,
+                "rms_absolute": 1.687560399529295e-05,
+                "max_absolute": 0.00301361083984375,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.883895520938361e-08,
+                "rms_absolute": 3.9676159575356815e-06,
+                "max_absolute": 0.0003108978271484375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 7.569303863530262e-07,
+                "rms_absolute": 8.204644249948304e-06,
+                "max_absolute": 0.0006999969482421875,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.3783084640658365e-07,
+                "rms_absolute": 6.602317874392282e-06,
+                "max_absolute": 0.0005702972412109375,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.605529501404988e-07,
+                "rms_absolute": 4.009994229567997e-06,
+                "max_absolute": 0.00027179718017578125,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 5.548456823518611e-07,
+                "rms_absolute": 4.3252394552218594e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 4.756959598832858e-05,
+                "rms_absolute": 4.904360553994942e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.4756043934325133e-06,
+                "rms_absolute": 2.2265532851084188e-06,
+                "max_absolute": 0.000213623046875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.822212849042365e-07,
+                "rms_absolute": 6.83880405206347e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.036577215854493e-05,
+                "rms_absolute": 4.6955677406056495e-07,
+                "max_absolute": 1.52587890625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.407322610206821e-06,
+                "rms_absolute": 9.72320316271968e-07,
+                "max_absolute": 9.918212890625e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.0097105001201438,
+                "rms_absolute": 1.0210434744357686e-05,
+                "max_absolute": 0.0010960323852486908,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.008279892781869047,
+                "rms_absolute": 4.516463997111089e-06,
+                "max_absolute": 0.00034941110061481595,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.0058954557857658066,
+                "rms_absolute": 1.2375040637833814e-06,
+                "max_absolute": 0.00012010782666038722,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2760.0,
+          "vorticity_relative_l2_by_depth": [
+            1.8254737597089843e-06,
+            1.1564211490622256e-05,
+            8.731671528039442e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.5342012932583202e-09,
+            3.2461091592494995e-09,
+            2.1742105893451935e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.1468907151144565e-07,
+                "rms_absolute": 7.008866324421031e-06,
+                "max_absolute": 0.00054168701171875,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.100442823071486e-07,
+                "rms_absolute": 2.004492492824397e-05,
+                "max_absolute": 0.0035152435302734375,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.361884077510943e-08,
+                "rms_absolute": 4.243107847836093e-06,
+                "max_absolute": 0.00028133392333984375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 9.268015152226584e-07,
+                "rms_absolute": 1.0048286928145226e-05,
+                "max_absolute": 0.000865936279296875,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.212696262692127e-07,
+                "rms_absolute": 7.86246441154133e-06,
+                "max_absolute": 0.0005970001220703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.78629136103692e-07,
+                "rms_absolute": 4.086206203317123e-06,
+                "max_absolute": 0.0002741813659667969,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.955358105233977e-07,
+                "rms_absolute": 5.42197459807359e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.107363683998171e-05,
+                "rms_absolute": 5.265688797427264e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.5718677435073038e-06,
+                "rms_absolute": 2.3718498147540456e-06,
+                "max_absolute": 0.0001678466796875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.523435926765607e-07,
+                "rms_absolute": 6.487859182832789e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.9785735081235415e-05,
+                "rms_absolute": 5.573880028576102e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.5167894543248885e-06,
+                "rms_absolute": 1.0479704171653947e-06,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.010636131152110604,
+                "rms_absolute": 1.208954189420186e-05,
+                "max_absolute": 0.0012883268354926258,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.008160847995051226,
+                "rms_absolute": 4.794910293529852e-06,
+                "max_absolute": 0.00031572766602039337,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.006948285307852134,
+                "rms_absolute": 1.522430697663219e-06,
+                "max_absolute": 0.00013938751726527698,
+                "pass": true
+              }
+            ]
+          },
+          "time": 2880.0,
+          "vorticity_relative_l2_by_depth": [
+            2.270508275614702e-06,
+            1.3800560736854095e-05,
+            9.280640256292827e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            2.98000224496775e-09,
+            4.853070389998493e-09,
+            2.0309476322921682e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.368511173501233e-07,
+                "rms_absolute": 8.36314363175473e-06,
+                "max_absolute": 0.0006866455078125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.432072950257569e-07,
+                "rms_absolute": 2.218854659365443e-05,
+                "max_absolute": 0.0037860870361328125,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.79665799488068e-08,
+                "rms_absolute": 4.493692083015516e-06,
+                "max_absolute": 0.0002727508544921875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.092464324433844e-06,
+                "rms_absolute": 1.1847262830215295e-05,
+                "max_absolute": 0.001018524169921875,
+                "pass": true
+              },
+              {
+                "relative_l2": 5.963116142406981e-07,
+                "rms_absolute": 8.996631309449699e-06,
+                "max_absolute": 0.00057220458984375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.133222420158018e-06,
+                "rms_absolute": 4.732597339424892e-06,
+                "max_absolute": 0.0002903938293457031,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.247515196829976e-07,
+                "rms_absolute": 4.87018340901251e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.585520551051678e-05,
+                "rms_absolute": 6.789779735028082e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.8477146273224111e-06,
+                "rms_absolute": 2.7881384404944997e-06,
+                "max_absolute": 0.00018310546875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 5.631961563564887e-07,
+                "rms_absolute": 6.615334217337173e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.59003773721952e-05,
+                "rms_absolute": 6.144058812883925e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.7946553200817614e-06,
+                "rms_absolute": 1.2399753196557324e-06,
+                "max_absolute": 8.392333984375e-05,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.011259472076907901,
+                "rms_absolute": 1.379461797835101e-05,
+                "max_absolute": 0.0014458508521784097,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.0078660012972784,
+                "rms_absolute": 4.965243015683701e-06,
+                "max_absolute": 0.00037669832818210125,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.007835516863790798,
+                "rms_absolute": 1.7899297558343972e-06,
+                "max_absolute": 0.00016274090739898384,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3000.0,
+          "vorticity_relative_l2_by_depth": [
+            2.834822453223751e-06,
+            1.5279132639989257e-05,
+            9.80000208983256e-07
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            4.114981244640603e-09,
+            5.709992034752531e-09,
+            2.901634932328534e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.6068291524641202e-07,
+                "rms_absolute": 9.819428432177802e-06,
+                "max_absolute": 0.00086212158203125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.551977010340941e-07,
+                "rms_absolute": 2.2963274371598676e-05,
+                "max_absolute": 0.00374603271484375,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.272473730590201e-08,
+                "rms_absolute": 4.767930833939609e-06,
+                "max_absolute": 0.00029754638671875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.2508413282528596e-06,
+                "rms_absolute": 1.3568205008279754e-05,
+                "max_absolute": 0.0011425018310546875,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.656849611091366e-07,
+                "rms_absolute": 1.004592485574015e-05,
+                "max_absolute": 0.00057220458984375,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.4219220276770915e-06,
+                "rms_absolute": 5.939431800890148e-06,
+                "max_absolute": 0.0003628730773925781,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 6.915725547311615e-07,
+                "rms_absolute": 5.391079904434212e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 6.366999349455636e-05,
+                "rms_absolute": 6.564641254078575e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.1260527854686735e-06,
+                "rms_absolute": 3.208204115983886e-06,
+                "max_absolute": 0.000244140625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.282287387016594e-07,
+                "rms_absolute": 7.379211272501919e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.041002185074799e-05,
+                "rms_absolute": 6.564641254078575e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.1453891646335306e-06,
+                "rms_absolute": 1.4823357094541793e-06,
+                "max_absolute": 0.00011444091796875,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.011565215273817916,
+                "rms_absolute": 1.5231425768321897e-05,
+                "max_absolute": 0.0015590356197208166,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.0074438208026596665,
+                "rms_absolute": 5.035694654644628e-06,
+                "max_absolute": 0.00041990121826529503,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.008122326075567463,
+                "rms_absolute": 1.929639374034328e-06,
+                "max_absolute": 0.00020829171990044415,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3120.0,
+          "vorticity_relative_l2_by_depth": [
+            3.5645323350763647e-06,
+            1.5816433005966246e-05,
+            1.038637265082798e-06
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            4.498876382541539e-09,
+            7.730374562697762e-09,
+            2.895222284138299e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 1.845386440843786e-07,
+                "rms_absolute": 1.1277139768395532e-05,
+                "max_absolute": 0.00102996826171875,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.38851393200942e-07,
+                "rms_absolute": 2.190604401451402e-05,
+                "max_absolute": 0.0032596588134765625,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.911021901113366e-08,
+                "rms_absolute": 5.1359617194829996e-06,
+                "max_absolute": 0.000286102294921875,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.3993269701386103e-06,
+                "rms_absolute": 1.5182829014761735e-05,
+                "max_absolute": 0.0012378692626953125,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.280460024135578e-07,
+                "rms_absolute": 1.0990023601128118e-05,
+                "max_absolute": 0.0006122589111328125,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.7624787362229793e-06,
+                "rms_absolute": 7.363428624389135e-06,
+                "max_absolute": 0.0005388259887695312,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 7.033951444333827e-07,
+                "rms_absolute": 5.483241792450609e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.287419313096624e-05,
+                "rms_absolute": 7.513797644412878e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.525017251829754e-06,
+                "rms_absolute": 3.810316079769599e-06,
+                "max_absolute": 0.0002593994140625,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.339835905153045e-07,
+                "rms_absolute": 7.44680851255771e-07,
+                "max_absolute": 7.62939453125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.617588130466588e-05,
+                "rms_absolute": 7.102391634533337e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.4934212750090335e-06,
+                "rms_absolute": 1.7228396514879725e-06,
+                "max_absolute": 0.0001220703125,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.011581375737091053,
+                "rms_absolute": 1.6355347569901637e-05,
+                "max_absolute": 0.0016276718233712018,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.006977693950897892,
+                "rms_absolute": 5.0474804412513495e-06,
+                "max_absolute": 0.0004462997894734144,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.008358677382744007,
+                "rms_absolute": 2.060064942631008e-06,
+                "max_absolute": 0.00022386061027646065,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3240.0,
+          "vorticity_relative_l2_by_depth": [
+            4.3813915908685885e-06,
+            1.5105484635569155e-05,
+            1.097126869353815e-06
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            4.351080828968179e-09,
+            9.723475358214273e-09,
+            3.1923748089468518e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 2.0504284246222527e-07,
+                "rms_absolute": 1.2530004221825287e-05,
+                "max_absolute": 0.0011444091796875,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.130395901616135e-07,
+                "rms_absolute": 2.02369309564369e-05,
+                "max_absolute": 0.002536773681640625,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.847736981217493e-08,
+                "rms_absolute": 5.6758435906268475e-06,
+                "max_absolute": 0.00043201446533203125,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.5349747636669063e-06,
+                "rms_absolute": 1.6659114822250484e-05,
+                "max_absolute": 0.0012912750244140625,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.839939146256941e-07,
+                "rms_absolute": 1.1837913829563975e-05,
+                "max_absolute": 0.0006427764892578125,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.0809789312581807e-06,
+                "rms_absolute": 8.695873522658128e-06,
+                "max_absolute": 0.0007214546203613281,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 7.451414998317148e-07,
+                "rms_absolute": 5.808671674509274e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 7.746994825137605e-05,
+                "rms_absolute": 7.987903803672358e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.853877349887483e-06,
+                "rms_absolute": 4.306662821959792e-06,
+                "max_absolute": 0.0003662109375,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 6.923991894614583e-07,
+                "rms_absolute": 8.132961897110384e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.634079459341948e-05,
+                "rms_absolute": 8.050391617505691e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.8679352651929562e-06,
+                "rms_absolute": 1.981652316230285e-06,
+                "max_absolute": 0.0001678466796875,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.011358497497045874,
+                "rms_absolute": 1.7160638294069287e-05,
+                "max_absolute": 0.001642007375266985,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.006593007491043523,
+                "rms_absolute": 5.089034374381263e-06,
+                "max_absolute": 0.00046494160778820515,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.008847856543637437,
+                "rms_absolute": 2.2580527246198283e-06,
+                "max_absolute": 0.00020016118651255965,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3360.0,
+          "vorticity_relative_l2_by_depth": [
+            5.14076646140893e-06,
+            1.4008772268425673e-05,
+            1.1427657682361314e-06
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            5.713004291862944e-09,
+            1.0733089972347898e-08,
+            3.4614464627935604e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 2.2126558910352242e-07,
+                "rms_absolute": 1.3521201484495422e-05,
+                "max_absolute": 0.0012969970703125,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.0591555002364655e-07,
+                "rms_absolute": 1.9775949081148798e-05,
+                "max_absolute": 0.0024328231811523438,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.1200613127580429e-07,
+                "rms_absolute": 6.455583174344469e-06,
+                "max_absolute": 0.0006008148193359375,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.6581810568780576e-06,
+                "rms_absolute": 1.8001290259390958e-05,
+                "max_absolute": 0.001312255859375,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.317292395296861e-07,
+                "rms_absolute": 1.2562357274387496e-05,
+                "max_absolute": 0.0006656646728515625,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.3611513554148973e-06,
+                "rms_absolute": 9.868720450641746e-06,
+                "max_absolute": 0.0008134841918945312,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 7.811591606060343e-07,
+                "rms_absolute": 6.089443873118048e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.02560747923111e-05,
+                "rms_absolute": 8.275477706028536e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.161800049288691e-06,
+                "rms_absolute": 4.7714356665329025e-06,
+                "max_absolute": 0.00048828125,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 7.430043485189035e-07,
+                "rms_absolute": 8.727373568529938e-07,
+                "max_absolute": 6.103515625e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.96134907390075e-05,
+                "rms_absolute": 8.35582403402673e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.1199777865162897e-06,
+                "rms_absolute": 2.15585094816708e-06,
+                "max_absolute": 0.00022125244140625,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.010944637813480405,
+                "rms_absolute": 1.7652174914073093e-05,
+                "max_absolute": 0.0016082253423519433,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.006391658771190516,
+                "rms_absolute": 5.254034077855367e-06,
+                "max_absolute": 0.00046642404049634933,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.00946525859619604,
+                "rms_absolute": 2.500432451275655e-06,
+                "max_absolute": 0.00018175513832829893,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3480.0,
+          "vorticity_relative_l2_by_depth": [
+            5.7235138228861615e-06,
+            1.3717351976083592e-05,
+            1.1873931953232386e-06
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            6.015972608963693e-09,
+            1.201623689439657e-08,
+            4.716028900730862e-09
+          ]
+        },
+        {
+          "primitive_fields_by_depth": {
+            "u_slices": [
+              {
+                "relative_l2": 2.3488352828808192e-07,
+                "rms_absolute": 1.4353195784452669e-05,
+                "max_absolute": 0.00142669677734375,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.0767681243764767e-07,
+                "rms_absolute": 1.9889352561614318e-05,
+                "max_absolute": 0.0026121139526367188,
+                "pass": true
+              },
+              {
+                "relative_l2": 1.2877517394282155e-07,
+                "rms_absolute": 7.4220782722952516e-06,
+                "max_absolute": 0.000705718994140625,
+                "pass": true
+              }
+            ],
+            "v_slices": [
+              {
+                "relative_l2": 1.7653654864926805e-06,
+                "rms_absolute": 1.9170396364487518e-05,
+                "max_absolute": 0.00130462646484375,
+                "pass": true
+              },
+              {
+                "relative_l2": 8.777002577335577e-07,
+                "rms_absolute": 1.3260687730216971e-05,
+                "max_absolute": 0.0006732940673828125,
+                "pass": true
+              },
+              {
+                "relative_l2": 2.5842542755037743e-06,
+                "rms_absolute": 1.0803532728329735e-05,
+                "max_absolute": 0.000804901123046875,
+                "pass": true
+              }
+            ],
+            "theta_slices": [
+              {
+                "relative_l2": 8.088192759492498e-07,
+                "rms_absolute": 6.30506579927139e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.107199720287893e-05,
+                "rms_absolute": 9.391135481211299e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.4330894262360437e-06,
+                "rms_absolute": 5.1809462065364776e-06,
+                "max_absolute": 0.0005340576171875,
+                "pass": true
+              }
+            ],
+            "temperature_slices": [
+              {
+                "relative_l2": 7.494935346505153e-07,
+                "rms_absolute": 8.803596618957413e-07,
+                "max_absolute": 4.57763671875e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 9.481755436322625e-05,
+                "rms_absolute": 8.84146172539587e-07,
+                "max_absolute": 3.0517578125e-05,
+                "pass": true
+              },
+              {
+                "relative_l2": 3.4860975758764764e-06,
+                "rms_absolute": 2.408884913609211e-06,
+                "max_absolute": 0.00025177001953125,
+                "pass": true
+              }
+            ],
+            "vertical_velocity_slices": [
+              {
+                "relative_l2": 0.010373791781292146,
+                "rms_absolute": 1.782568654321467e-05,
+                "max_absolute": 0.0015334159033955075,
+                "pass": false
+              },
+              {
+                "relative_l2": 0.006349192166218944,
+                "rms_absolute": 5.5475407048497e-06,
+                "max_absolute": 0.0004424578510224819,
+                "pass": true
+              },
+              {
+                "relative_l2": 0.00962491003529756,
+                "rms_absolute": 2.6301584474704764e-06,
+                "max_absolute": 0.00018072995590046048,
+                "pass": true
+              }
+            ]
+          },
+          "time": 3600.0,
+          "vorticity_relative_l2_by_depth": [
+            6.289227258093888e-06,
+            1.3839349776390009e-05,
+            1.2507528026617365e-06
+          ],
+          "tracer_anomaly_relative_l2_by_depth": [
+            6.3505969372101845e-09,
+            1.3433963275133465e-08,
+            4.323287505769713e-09
+          ]
+        }
+      ],
+      "warmed_wall_seconds_per_model_second": 0.07418052416987124,
+      "conditional_12_day_gpu_hours": 21.363990960922916,
+      "full_integration_wall_seconds": 118.26055598258972,
+      "warmed_model_seconds": 904.0,
+      "warmed_wall_seconds": 67.0591938495636,
+      "timing_sample_dt_min": 16.0,
+      "timing_sample_dt_max": 16.0,
+      "maximum_recorded_w": 0.02060836196756777,
+      "maximum_recorded_mass_constraint": 2.1011554417929685e-12
+    }
+  },
+  "media": [
+    {
+      "dt": 4,
+      "file": "dt4-vorticity-tracer.mp4",
+      "frames": 192,
+      "duration": 16.0,
+      "sha256": "c8ea46d5f871e6b9e65756645af2f652bb38ecc24928a1ec1921e349b682c566"
+    },
+    {
+      "dt": 8,
+      "file": "dt8-vorticity-tracer.mp4",
+      "frames": 192,
+      "duration": 16.0,
+      "sha256": "5369f296172cff2e309c01bfc4bcc5eb3986eb1f56c16336fb082fd2b271b07c"
+    },
+    {
+      "dt": 16,
+      "file": "dt16-vorticity-tracer.mp4",
+      "frames": 192,
+      "duration": 16.0,
+      "sha256": "1b172088b2e4e487667604489643fd5857cfb8bc9c85897948b562bcbc0ff529"
+    }
+  ],
+  "long_run_released": false,
+  "baseline_legacy_validation_rate": 0.6664436638523321,
+  "heights_m": [
+    -40556.640625,
+    7783.203125,
+    50263.671875
+  ],
+  "timing_method": "Weighted timing blocks starting at least40 nominal timesteps after branch start. Includes device diagnostics and checkpoint/output events in those blocks. Excludes model construction, full-field comparisons and restart-repeat branches.",
+  "time_series_definition": "Three saved planes, fixed movie window; vorticity norm uses baseline minus its spatial mean; tracer norm uses baseline minus0.5. Both limits1e-3. Saved u/v use baseline norms; theta and temperature use baseline spatial anomalies, limit1e-3. Saved w uses RMS error<=max(1e-5m/s,1% baseline RMS) and max error<=0.005m/s. Full-domain primitive endpoint checks and restart tests are separate.",
+  "limits": [
+    "Only30 additional physical minutes, from the same corrected t1800 checkpoint.",
+    "Not exact author atmosphere; no long-term persistence or new timestep guarantee for later evolution.",
+    "12-day estimates exclude queue/startup; maintain CFL and stability checks."
+  ]
+}

@@ -1,0 +1,31 @@
+status = "PASS"
+
+[v]
+rms_absolute = 0.0
+relative_l2 = 0.0
+maximum_absolute = 0.0
+pass = true
+
+[theta]
+rms_absolute = 0.0
+relative_l2 = 0.0
+maximum_absolute = 0.0
+pass = true
+
+[w]
+rms_absolute = 0.0
+relative_l2 = 0.0
+maximum_absolute = 0.0
+pass = true
+
+[dye]
+rms_absolute = 0.0
+relative_l2 = 0.0
+maximum_absolute = 0.0
+pass = true
+
+[u]
+rms_absolute = 0.0
+relative_l2 = 0.0
+maximum_absolute = 0.0
+pass = true

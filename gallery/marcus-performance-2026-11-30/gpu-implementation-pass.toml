@@ -1,0 +1,31 @@
+status = "PASS"
+gpu = "NVIDIA H100 80GB HBM3"
+
+[diagnostics]
+includes_first_call_compile = true
+pressure_roundoff_bound = 3.4639593780489595e-9
+status = "PASS"
+scalar_rtol = 5.0e-11
+device_seconds = 1.4275591373443604
+pressure_midplane_degenerate = false
+midplane_note = "Rest/pure-zonal controls have no defined vortex pressure maximum; only roundoff-equivalent selections are exempt from identical height. Nondegenerate vortex states require the same height."
+scalar_atol = 1.0e-11
+legacy_seconds = 36.95797801017761
+
+    [diagnostics.frame_relative_errors]
+    vortex_vorticity_xz = 3.23162864718817e-11
+    theta_slices = 0.0
+    vertical_velocity_xz = 0.0
+    vorticity_xz = 0.0
+    z = 0.0
+    temperature_slices = 0.0
+    vortex_vorticity_midplane = 3.77093453918287e-10
+    v_slices = 0.0
+    temperature_xz = 0.0
+    u_slices = 0.0
+    theta_xz = 0.0
+    video_heights = 0.0
+    pressure_midplane = 4.1467186279040166e-10
+    vorticity_slices = 0.0
+    vertical_velocity_slices = 0.0
+    tracer_slices = 0.0
