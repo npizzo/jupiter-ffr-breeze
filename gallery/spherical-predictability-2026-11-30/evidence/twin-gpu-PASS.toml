@@ -1,0 +1,4 @@
+zero_amplitude_matches_frozen_initializer = true
+status = "PASS"
+initial_nonhorizontal_prognostic_relative_error = 0.0
+initial_staggered_component_point_rms_m_s = 7.0463408907663654e-6

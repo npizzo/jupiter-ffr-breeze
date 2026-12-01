@@ -1,0 +1,16 @@
+status = "COMPLETE"
+scope = "Matched baseline and velocity-perturbed twin on the same GPU. N64 H5 O6 Nz8; geographic Omega1e-5; original1percent vertical modulation; WENO5; dt20; no physical viscosity or forcing; unchanged acoustic settings. Pointwise agreement is not a pass criterion. Existing diagnostics do not close acoustic or fixer energy budgets."
+
+[members.twin]
+final_time_aU = 3.0
+completed_3TU = true
+kinetic_ratio = 0.8729911080144325
+mass_relative_error = 4.440892098500626e-16
+wall_seconds = 1294.817769614
+
+[members.baseline]
+final_time_aU = 3.0
+completed_3TU = true
+kinetic_ratio = 0.8729915775852778
+mass_relative_error = 4.440892098500626e-16
+wall_seconds = 1262.309107029

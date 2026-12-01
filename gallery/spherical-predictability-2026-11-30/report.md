@@ -2,7 +2,7 @@
 
 November 30, 2026 · Short diagnostic campaign · Prepared for scientific feedback
 
-The rotating balanced-flow control passes through 3a/U. Native diagnostics show broad overlap disagreement and nearly mass-balanced vertical circulation. Matched turbulent twin results are pending; the coupling question remains open.
+The rotating balanced-flow control passes through 3 a/U. The matched twin grows apart, but its final spread at the same overlap locations is about 2,200 times smaller than the panel disagreement. This test does not justify dismissing the visible grid imprint as ordinary predictability error; turbulent coupling remains unvalidated.
 
 ## Rotating balanced-flow control
 
@@ -25,7 +25,36 @@ At 3 a/U, relative velocity point-L2 error is **0.002288604**, maximum velocity 
 
 ## Matched twin comparison
 
-The matched baseline and one smooth 10⁻⁵ m/s toroidal velocity perturbation (degrees 8–12, seed 20261130) passed CPU initialization and restart checks. The GPU pair was launched after the rotating-control review, on one A100 with a 90-minute cap and target 3a/U for each member. Pressure and density are initially unchanged; the perturbation is not exactly balanced. Results will be added after review. No turbulent fidelity claim follows from the smooth control alone.
+Both matched trajectories completed 3 a/U. At common overlap locations, the baseline panel-to-panel horizontal-vector RMS difference is 1.30953 m/s, while the baseline-to-twin RMS difference is 0.000587819 m/s. The native owned three-depth twin RMS grows from 9.9808×10⁻⁶ to 0.00112286 m/s. Thus there is perturbation growth, but it does not reproduce the much larger panel mismatch in this experiment. The late movies remain visually very similar and retain patch-shaped transitions in the remapped vorticity. A remapped seam does not by itself locate the underlying error source. The imposed perturbation has a different spectrum from interpolation error and is not exactly balanced, so this single realization does not prove which mechanism is responsible or rule out every predictability contribution. The original acceptance checks remain in force.
+
+The pair uses the original inviscid mixed-degree-4–6 flow with its original 1% vertical modulation and identical solver settings. The second member adds a globally defined toroidal perturbation in degrees 8–12, seed 20261130, targeting continuum horizontal-vector RMS 10⁻⁵ m/s. It is sampled consistently on both panels, is independent of height, and leaves pressure and density unchanged to roundoff. It is not an exactly balanced perturbation. The recorded coefficients multiply the vorticity basis scaled by radius; their physical-vorticity coefficients are those values divided by a.
+
+The measured initial native owned three-depth vector error is **9.980797e-06 m/s**; at 3 a/U it is **0.001122862 m/s**. At identical common-overlap points, final baseline panel disagreement is **1.309529 m/s**, and final twin spread is **0.000587819 m/s**.
+
+| Time (a/U) | Panel disagreement (m/s) | Twin spread at same overlap points (m/s) | Native owned twin RMS (m/s) |
+|---:|---:|---:|---:|
+| 0 | 3.94742e-05 | 9.78712e-06 | 9.9808e-06 |
+| 1 | 0.0909491 | 1.46808e-05 | 1.58427e-05 |
+| 2 | 0.55232 | 8.72056e-05 | 8.62807e-05 |
+| 3 | 1.30953 | 0.000587819 | 0.00112286 |
+
+The panel mismatch already reaches 0.09095 m/s at 1 a/U, while the matched-overlap twin error remains 1.468×10⁻⁵ m/s. The two curves therefore differ well before the final snapshot. Both runs end at K/K(0) ≈ 0.873 and ΔLz/(M a U) ≈ 3.55×10⁻⁴. Their nearly identical integral histories do not demonstrate physical fidelity.
+
+These are vector norms and are not interchangeable with the earlier u-component-only screen. Native errors use exact ownership/area weights and the three saved heights, not a full-volume norm. The spectrum is longitude wavenumber m, not spherical harmonic degree n, and excludes latitudes beyond ±85°. The derivative comparison includes full mass-flux divergence so vertical circulation is not mislabeled as acoustic compression. The plotted axial angular momentum includes the planetary contribution Ωa² cos²(latitude); the stored transverse components are relative-frame quantities and are not used as total-angular-momentum tests.
+
+Both runs share the same possible coupling defects. One perturbation realization, with a different initial spectrum and amplitude from the panel interpolation discrepancy, cannot decide between correct coupling and a shared instability. No ratio near one is adopted as an acceptance threshold. Initial adjustment is retained in the records, and no Lyapunov exponent is claimed.
+
+![Twin comparison](https://npizzo.github.io/jupiter-ffr-breeze/gallery/spherical-predictability-2026-11-30/figures/twin-comparison.png)
+
+![Native derivative errors](https://npizzo.github.io/jupiter-ffr-breeze/gallery/spherical-predictability-2026-11-30/figures/twin-derivative-errors.png)
+
+[Baseline movie](https://npizzo.github.io/jupiter-ffr-breeze/gallery/spherical-predictability-2026-11-30/media/baseline.mp4) · [Perturbed-twin movie](https://npizzo.github.io/jupiter-ffr-breeze/gallery/spherical-predictability-2026-11-30/media/twin.mp4). Both have three actual heights, vorticity above tracer, and the same fixed scales across members, times, and heights.
+
+The displayed tracer is the saved tracer density. Its shared remapped range is −0.02717 to 1.02342; negative values are retained rather than clipped. This audit does not localize whether those undershoots originate before or during remapping.
+
+## Decision after these tests
+
+Keep the long turbulent continuation on hold. The next priority is to measure how panel differences enter and grow: compare the discrete tendencies on the same initial physical state, then account for acoustic exchange and conservation-fixer work. A follow-up perturbation matched to the interpolation-error spectrum would test predictability more directly. Defer a viscosity or damping sweep until those measurements can distinguish improved resolution or reduced error injection from simply suppressing the symptom. These are proposed next steps; no additional simulation has been launched.
 
 ## Native-panel and conservation audit
 
@@ -85,7 +114,7 @@ Machine-readable results are in `report.json`, `native-norms.json`, and `full-di
 
 ## Provenance, costs, and remaining limits
 
-The rotating control passed CPU job 2492779 and nine GPU checks in 2493049. Its A16 allocation was stopped after 46m22s because measured startup plus integration would exceed the unextendable 1h reservation. CPU continuation job 2493884 restored an actual GPU checkpoint exactly and gave identical direct/restarted evolution. A100 job 2494331 continued from 1.6a/U to 3a/U in 25m33s; review 2494343 passed. Completed control usage is 71m55s of GPU wall time. Twin CPU 2493164 passed; GPU 2495464 reserves 90min, placing completed plus reserved GPU time at 2h41m55s, below the 3h campaign cap. The first CPU-only setup attempts 2492589 and 2492984 are preserved: a nonrotating initializer guard and a 1.65×10⁻¹⁶ repeat-initialization difference were corrected in separate source versions before GPU launch. Original raw output and all failed sources are retained. The control movie uses a fixed K/K(0) axis from 0.99 to 1.01 so its small drift is not visually exaggerated.
+The rotating control passed CPU job 2492779 and nine GPU checks in 2493049. Its A16 allocation was stopped after 46m22s because measured startup plus integration would exceed the unextendable 1h reservation. CPU continuation job 2493884 restored an actual GPU checkpoint exactly and gave identical direct/restarted evolution. A100 job 2494331 continued from 1.6 a/U to 3 a/U in 25m33s; review 2494343 passed. Completed control usage is 71m55s of GPU wall time. Twin CPU job 2493164 and actual-GPU initialization/restart checks passed. GPU job 2495464 completed both 3 a/U members on the same A100, using 70m03s of allocation time; the two integration timers were 21m02s and 21m35s. Total campaign GPU usage is 2h21m58s, below the 3h cap. The baseline final kinetic-energy ratio exactly reproduces the earlier wide-overlap run’s recorded value. Both final mass errors are 4.44×10⁻¹⁶ with the conservation fixer. CPU review 2495500 started six seconds after eligibility and completed in 5m27s; contact-sheet job 2495680 completed in four seconds. Both 151-frame movies passed full decoding, use identical fixed scales across cases and heights, and were visually reviewed at five times. The first CPU-only setup attempts 2492589 and 2492984 are preserved: a nonrotating initializer guard and a 1.65×10⁻¹⁶ repeat-initialization difference were corrected in separate source versions before GPU launch. Original raw output and all failed sources are retained. The control movie uses a fixed K/K(0) axis from 0.99 to 1.01 so its small drift is not visually exaggerated.
 
 The campaign cap is three GPU-hours. Numerical stability/restart checks, a smooth rotating control, and turbulent physical fidelity are separate claims. No long continuation, viscosity sweep, or acoustic-damping sweep is released by this report. Frozen failed setup attempts are retained in the source archive. Bulk fields remain on Unity in registered scratch storage, expiring December 27, 2026; the gallery contains finished media, reports, and source only.
 
