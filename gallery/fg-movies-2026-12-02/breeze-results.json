@@ -1,0 +1,64 @@
+{
+  "media": [
+    {
+      "file": "breeze-F.mp4",
+      "frames": 460,
+      "seconds": 38.33,
+      "bytes": 7141420,
+      "sha256": "002816001f96428ef1a86e45f2b8264876c512141fdfcf911321710fc4b8536d",
+      "full_decode_pass": true,
+      "label": "F",
+      "end_seconds": 229500.0,
+      "end_turnovers": 22.95,
+      "frame_interval_seconds": 500,
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_limit": 8.6,
+      "dye_limits": [
+        0,
+        1
+      ],
+      "clipped_pixels": 0,
+      "thermal_width_m": 100
+    },
+    {
+      "file": "breeze-G.mp4",
+      "frames": 201,
+      "seconds": 16.75,
+      "bytes": 3376338,
+      "sha256": "fdc9863b50915c7a421919beb4d0903f2c5c42aaaa82b55db68743f732705d5c",
+      "full_decode_pass": true,
+      "label": "G",
+      "end_seconds": 100000.0,
+      "end_turnovers": 10.0,
+      "frame_interval_seconds": 500,
+      "heights_m": [
+        193.75,
+        793.75,
+        1993.75
+      ],
+      "zeta_limit": 8.6,
+      "dye_limits": [
+        0,
+        1
+      ],
+      "clipped_pixels": 0,
+      "thermal_width_m": 800
+    }
+  ],
+  "kind": "UNHEATED_BREEZE_CONTROLS",
+  "dye_actual_range": [
+    0.0932092194160395,
+    0.9075990139668834
+  ],
+  "normalization": "One fixed shared vorticity range across F/G, every saved movie time and all heights; dye asinh centered0.5 width0.01",
+  "limitations": [
+    "These Breeze controls have no imposed background shear.",
+    "F stopped at scalar-bound tolerance; last usable movie frame22.95 turnovers, stop22.9568.",
+    "G uses a physically different800m transition, recalibrated to referenceFr0.30.",
+    "No long-time convergence or ensemble bias established."
+  ]
+}
