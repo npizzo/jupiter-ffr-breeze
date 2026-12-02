@@ -1,0 +1,42 @@
+{
+  "ours": [
+    {
+      "time_seconds": 3600.0,
+      "selected_height_m": 7783.203125,
+      "section_y_m": -45572.916666671634,
+      "q_min": -0.2830224335193634,
+      "q_max": 0.22530122101306915,
+      "xz_min": -0.15624940395355225,
+      "xz_max": 0.20269128680229187
+    },
+    {
+      "time_seconds": 118800.0,
+      "selected_height_m": 7783.203125,
+      "section_y_m": -45572.916666671634,
+      "q_min": -0.2775448262691498,
+      "q_max": 0.23409943282604218,
+      "xz_min": -0.309522420167923,
+      "xz_max": 0.23438763618469238
+    }
+  ],
+  "authors_first_nonzero_frame_days": 2.4356,
+  "authors_initial_frame_days": 0,
+  "author_movies_compared": [
+    "CV1 horizontal (supplement 1)",
+    "CV1 vertical (supplement 2)"
+  ],
+  "excluded": "CA1 (supplement 3) is a different initial family",
+  "normalization": "nonzonal vorticity / absolute vertical Coriolis parameter",
+  "scale": [
+    -0.7,
+    0.9
+  ],
+  "limitations": [
+    "Instantaneous zonal mean is removed; exact equivalence to the authors vortex/background decomposition has not been established.",
+    "Our first frame is one hour, not zero.",
+    "Our vertical section is nearest saved cell to y=0, not exactly y=0.",
+    "Our selected horizontal plane is the saved pressure-anomaly maximum; it may not coincide with the authors plane.",
+    "Our reference atmosphere and numerical method differ; this is a reconstructed case, not identical author input.",
+    "No vertical-velocity history can be inferred from vorticity movies."
+  ]
+}
