@@ -1,0 +1,348 @@
+{
+  "status": "PASS",
+  "media": [
+    {
+      "file": "heated-F-vorticity.mp4",
+      "frames": 144,
+      "seconds": 12.0,
+      "bytes": 3955603,
+      "sha256": "662b0878f4917ae03b313ee8882ed591c728dd48a45517e8345fe6e16b751554",
+      "full_decode_pass": true,
+      "case": "F",
+      "kind": "vorticity",
+      "snapshots": 12,
+      "start_turnovers": 0,
+      "end_turnovers": 5.5,
+      "snapshot_spacing": 0.5,
+      "playback_turnovers_per_second": 0.5,
+      "interpolation": false,
+      "clipped_pixels": 0,
+      "poster": "heated-F-vorticity-poster.jpg"
+    },
+    {
+      "file": "heated-F-vertical-motion.mp4",
+      "frames": 144,
+      "seconds": 12.0,
+      "bytes": 2164666,
+      "sha256": "133aaf2cdf72175ed78b012aeb25a84718f2b9391aee64daed1966abbd3eb097",
+      "full_decode_pass": true,
+      "case": "F",
+      "kind": "vertical-motion",
+      "snapshots": 12,
+      "start_turnovers": 0,
+      "end_turnovers": 5.5,
+      "snapshot_spacing": 0.5,
+      "playback_turnovers_per_second": 0.5,
+      "interpolation": false,
+      "clipped_pixels": 0,
+      "poster": "heated-F-vertical-motion-poster.jpg"
+    },
+    {
+      "file": "heated-G-vorticity.mp4",
+      "frames": 72,
+      "seconds": 6.0,
+      "bytes": 2133606,
+      "sha256": "be228c824570504fb4d39fa4d26ae70e5fea71bceba4a5ff57fd49c01ac12645",
+      "full_decode_pass": true,
+      "case": "G",
+      "kind": "vorticity",
+      "snapshots": 6,
+      "start_turnovers": 0,
+      "end_turnovers": 2.5,
+      "snapshot_spacing": 0.5,
+      "playback_turnovers_per_second": 0.5,
+      "interpolation": false,
+      "clipped_pixels": 0,
+      "poster": "heated-G-vorticity-poster.jpg"
+    },
+    {
+      "file": "heated-G-vertical-motion.mp4",
+      "frames": 72,
+      "seconds": 6.0,
+      "bytes": 1928632,
+      "sha256": "b1d61c1d7f48cd8178a1a8019554d2fddf6de3e0be079179933a428ad8a69c13",
+      "full_decode_pass": true,
+      "case": "G",
+      "kind": "vertical-motion",
+      "snapshots": 6,
+      "start_turnovers": 0,
+      "end_turnovers": 2.5,
+      "snapshot_spacing": 0.5,
+      "playback_turnovers_per_second": 0.5,
+      "interpolation": false,
+      "clipped_pixels": 0,
+      "poster": "heated-G-vertical-motion-poster.jpg"
+    }
+  ],
+  "cases": {
+    "F": [
+      {
+        "turnovers": 0.0,
+        "lower_mass_vorticity_skewness": -0.0017425795023621787,
+        "material_vorticity_skewness": 0.012003281157527048,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.49969653342151693,
+        "w_rms_lower_mass": 0.002611414142277722,
+        "lower_convective_heat_flux_mean": -4.800269504790224e-05,
+        "marker_mass_relative_drift": 0.0,
+        "marker_min": -1.5543122344752192e-15,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 0.5,
+        "lower_mass_vorticity_skewness": 0.005735446322472682,
+        "material_vorticity_skewness": 0.013472669103595096,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5006133409239084,
+        "w_rms_lower_mass": 0.026739195562586665,
+        "lower_convective_heat_flux_mean": 0.003718022829312804,
+        "marker_mass_relative_drift": 2.220446049250313e-15,
+        "marker_min": 1.4584736518006583e-214,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 1.0,
+        "lower_mass_vorticity_skewness": 0.007455829100233058,
+        "material_vorticity_skewness": 0.013193653438837577,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5008438080831571,
+        "w_rms_lower_mass": 0.030442314700896284,
+        "lower_convective_heat_flux_mean": 0.0011297342724493132,
+        "marker_mass_relative_drift": 1.7763568394002505e-15,
+        "marker_min": 1.0647937069341095e-168,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 1.5,
+        "lower_mass_vorticity_skewness": 0.009835198357069004,
+        "material_vorticity_skewness": 0.01384694994030282,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5011606654964769,
+        "w_rms_lower_mass": 0.03166715110097753,
+        "lower_convective_heat_flux_mean": 0.0009507539378697059,
+        "marker_mass_relative_drift": 3.774758283725532e-15,
+        "marker_min": 1.9678816523981413e-138,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 2.0,
+        "lower_mass_vorticity_skewness": 0.011622973676029054,
+        "material_vorticity_skewness": 0.014557829873039536,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5013766553713881,
+        "w_rms_lower_mass": 0.033235627954337675,
+        "lower_convective_heat_flux_mean": -0.0007646245315452956,
+        "marker_mass_relative_drift": 6.217248937900877e-15,
+        "marker_min": 9.209213843343697e-125,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 2.5,
+        "lower_mass_vorticity_skewness": 0.012508730695037397,
+        "material_vorticity_skewness": 0.015615986302021061,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5015822511254969,
+        "w_rms_lower_mass": 0.03268453160611885,
+        "lower_convective_heat_flux_mean": -0.001350329665247777,
+        "marker_mass_relative_drift": 8.881784197001252e-15,
+        "marker_min": 9.858061262414283e-113,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 3.0,
+        "lower_mass_vorticity_skewness": 0.01493680462756496,
+        "material_vorticity_skewness": 0.01766951186258997,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5019200308530315,
+        "w_rms_lower_mass": 0.03314957435481761,
+        "lower_convective_heat_flux_mean": 0.0002496034123996884,
+        "marker_mass_relative_drift": 1.2212453270876722e-14,
+        "marker_min": 2.5241634707587297e-99,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 3.5,
+        "lower_mass_vorticity_skewness": 0.017788466117175966,
+        "material_vorticity_skewness": 0.02023671648172133,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5023252135065739,
+        "w_rms_lower_mass": 0.033817324664706105,
+        "lower_convective_heat_flux_mean": -0.0006267326832884775,
+        "marker_mass_relative_drift": 1.554312234475219e-14,
+        "marker_min": 2.00093223625333e-93,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 4.0,
+        "lower_mass_vorticity_skewness": 0.01893486710202498,
+        "material_vorticity_skewness": 0.021439781921622082,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5025368850025956,
+        "w_rms_lower_mass": 0.033440799427029363,
+        "lower_convective_heat_flux_mean": -0.0008936409146861836,
+        "marker_mass_relative_drift": 1.9539925233402755e-14,
+        "marker_min": 5.713306186518631e-88,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 4.5,
+        "lower_mass_vorticity_skewness": 0.02064301773400752,
+        "material_vorticity_skewness": 0.02344197754229749,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5028557412454653,
+        "w_rms_lower_mass": 0.034377722542142046,
+        "lower_convective_heat_flux_mean": 0.00015235492054733083,
+        "marker_mass_relative_drift": 2.4424906541753444e-14,
+        "marker_min": 5.6062197266461795e-83,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 5.0,
+        "lower_mass_vorticity_skewness": 0.024881611893465976,
+        "material_vorticity_skewness": 0.027496699058425608,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.503390632889145,
+        "w_rms_lower_mass": 0.0347031071332575,
+        "lower_convective_heat_flux_mean": -0.00029278970163827304,
+        "marker_mass_relative_drift": 3.019806626980426e-14,
+        "marker_min": 6.556542594634772e-78,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 5.5,
+        "lower_mass_vorticity_skewness": 0.028760759224476833,
+        "material_vorticity_skewness": 0.03097221628035705,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5038937178991307,
+        "w_rms_lower_mass": 0.03593990321385222,
+        "lower_convective_heat_flux_mean": -0.00054447145143431,
+        "marker_mass_relative_drift": 3.5083047578154947e-14,
+        "marker_min": 1.236350116377285e-74,
+        "marker_max": 1.0,
+        "finite": true
+      }
+    ],
+    "G": [
+      {
+        "turnovers": 0.0,
+        "lower_mass_vorticity_skewness": -0.33881293747900393,
+        "material_vorticity_skewness": 0.012928419975575249,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.45045925096124817,
+        "w_rms_lower_mass": 0.09280952135186996,
+        "lower_convective_heat_flux_mean": -0.0016059239601449579,
+        "marker_mass_relative_drift": 0.0,
+        "marker_min": -1.7763568394002505e-15,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 0.5,
+        "lower_mass_vorticity_skewness": -0.3155293085189516,
+        "material_vorticity_skewness": 0.026008056189631455,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.45719617755988584,
+        "w_rms_lower_mass": 0.15787647931332235,
+        "lower_convective_heat_flux_mean": 0.023910235803503682,
+        "marker_mass_relative_drift": 1.6209256159527285e-14,
+        "marker_min": 2.601241793101957e-96,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 1.0,
+        "lower_mass_vorticity_skewness": -0.11219648863776217,
+        "material_vorticity_skewness": 0.06375890018256637,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.4841010310112098,
+        "w_rms_lower_mass": 0.16946513466407767,
+        "lower_convective_heat_flux_mean": -0.026150024659543736,
+        "marker_mass_relative_drift": 3.9968028886505635e-14,
+        "marker_min": 1.4322218403606668e-69,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 1.5,
+        "lower_mass_vorticity_skewness": -0.0001638364486149839,
+        "material_vorticity_skewness": 0.10077545487311984,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.4954951830244433,
+        "w_rms_lower_mass": 0.21056967273747978,
+        "lower_convective_heat_flux_mean": -0.01535147405484085,
+        "marker_mass_relative_drift": 7.038813976123492e-14,
+        "marker_min": 2.28874929384995e-59,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 2.0,
+        "lower_mass_vorticity_skewness": 0.05761974861608225,
+        "material_vorticity_skewness": 0.12832571266873047,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5019345618287152,
+        "w_rms_lower_mass": 0.2379566006202797,
+        "lower_convective_heat_flux_mean": -0.017620569456484297,
+        "marker_mass_relative_drift": 1.0480505352461478e-13,
+        "marker_min": 7.716432823112458e-50,
+        "marker_max": 1.0,
+        "finite": true
+      },
+      {
+        "turnovers": 2.5,
+        "lower_mass_vorticity_skewness": 0.08447898122384401,
+        "material_vorticity_skewness": 0.14580444775579773,
+        "lower_mass_cyclonic_enstrophy_fraction": 0.5060110247116891,
+        "w_rms_lower_mass": 0.24948700696867931,
+        "lower_convective_heat_flux_mean": -0.012131017878909852,
+        "marker_mass_relative_drift": 1.4788170688007085e-13,
+        "marker_min": 1.4178318385287568e-41,
+        "marker_max": 1.0,
+        "finite": true
+      }
+    ]
+  },
+  "limits": {
+    "vorticity": 40.91,
+    "vertical-motion": 4.34
+  },
+  "asinh_linear_widths": {
+    "vorticity": 0.1,
+    "vertical-motion": 0.01
+  },
+  "shared_scales_across_cases_and_times": true,
+  "frame": "lab frame; no shifts or velocity mean subtraction",
+  "primary_average": "density-weighted fixed 0\u201320 km; thermal sink is at 45\u201360 km",
+  "time": "Original tau0 = 10000 s; not a measured convective turnover",
+  "source_jobs": {
+    "F": [
+      2641597,
+      2642278
+    ],
+    "G": [
+      2642279
+    ]
+  },
+  "checkpoint_turnovers": {
+    "F": 5.64715760634598,
+    "G": 2.689677213733086
+  },
+  "scope": "Only available saved snapshots, not interpolated checkpoints. Small early skewness is not established heating-driven cyclone dominance.",
+  "render_job": 2668494,
+  "unheated_status": {
+    "checked_utc": "2026-12-03T11:43:39.003534+00:00",
+    "F": {
+      "turnovers": 239.35,
+      "status": "RUNNING",
+      "target": 300
+    },
+    "G": {
+      "turnovers": 100,
+      "status": "COMPLETED",
+      "restart_error": 0.0
+    }
+  },
+  "interpretation": {
+    "lower_layer_skewness_at_last_movie_frame": {
+      "F": 0.028760759224476833,
+      "G": 0.08447898122384401
+    },
+    "G_high_wavenumber_w_energy_fraction": 0.05800343853253834,
+    "convection_verified": false,
+    "note": "Early vertical motion includes adjustment and waves. Sign-changing heat flux and increasing small-scale energy require further interpretation and resolution checks."
+  }
+}
