@@ -1,0 +1,4082 @@
+{
+  "status": "PASS",
+  "cases": {
+    "G": [
+      {
+        "turnovers": 0.0,
+        "shallow_water": {
+          "skewness": 0.01481839899392587,
+          "vorticity_rms": 1.4246073333806464,
+          "hmin": 0.31256459505619144,
+          "hmax": 1.2246756070916882,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.472304768919052,
+          "rotational_ke": 0.483195900406599,
+          "rotational_length_over_ell": 0.7858971088106165,
+          "low_mode_energy_fraction": 0.0002512776842192063
+        },
+        "breeze": {
+          "skewness": 0.02454839312153094,
+          "vorticity_rms": 1.4252620309226998,
+          "hmin": 0.3125645950556945,
+          "hmax": 1.224675607091222,
+          "hmean": 0.9999999999995264,
+          "horizontal_ke_proxy": 0.47231087587427156,
+          "rotational_ke": 0.48340306208941175,
+          "rotational_length_over_ell": 0.7857213096799819,
+          "low_mode_energy_fraction": 0.000250974809293487
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.004709285035064701,
+          "vorticity_relative_L2": 0.006486301097219242,
+          "vorticity_correlation": 0.9999790791628,
+          "height_anomaly_relative_L2": 5.0877632446649985e-12,
+          "height_correlation": 0.9999999999999999,
+          "height_absolute_rms": 4.738363646041485e-13
+        }
+      },
+      {
+        "turnovers": 0.5,
+        "shallow_water": {
+          "skewness": 0.04840436403869717,
+          "vorticity_rms": 1.4086039042377658,
+          "hmin": 0.3348244743188639,
+          "hmax": 1.2022196457753294,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4720705021872247,
+          "rotational_ke": 0.48270743516308456,
+          "rotational_length_over_ell": 0.7923585358972283,
+          "low_mode_energy_fraction": 0.00025451644460278687
+        },
+        "breeze": {
+          "skewness": 0.045025866337283366,
+          "vorticity_rms": 1.3997878000174628,
+          "hmin": 0.2887129269054463,
+          "hmax": 1.1976500797314131,
+          "hmean": 1.0000000000022737,
+          "horizontal_ke_proxy": 0.4676647972528517,
+          "rotational_ke": 0.478042830968095,
+          "rotational_length_over_ell": 0.7936526362325511,
+          "low_mode_energy_fraction": 0.0002565182474547907
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.030382004359789428,
+          "vorticity_relative_L2": 0.04137504352821232,
+          "vorticity_correlation": 0.9991583713363411,
+          "height_anomaly_relative_L2": 0.04995738094548141,
+          "height_correlation": 0.9988821951276742,
+          "height_absolute_rms": 0.0043870978817554165
+        }
+      },
+      {
+        "turnovers": 1.0,
+        "shallow_water": {
+          "skewness": 0.03108509496855508,
+          "vorticity_rms": 1.3791406211966433,
+          "hmin": 0.29144861920385484,
+          "hmax": 1.2181340736071709,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.466077070745027,
+          "rotational_ke": 0.4759614050939957,
+          "rotational_length_over_ell": 0.8054596868776592,
+          "low_mode_energy_fraction": 0.00029958190905397076
+        },
+        "breeze": {
+          "skewness": 0.050422582718518086,
+          "vorticity_rms": 1.3581919118221968,
+          "hmin": 0.33059416636821726,
+          "hmax": 1.2102977135310375,
+          "hmean": 1.0000000000054263,
+          "horizontal_ke_proxy": 0.45691496965866835,
+          "rotational_ke": 0.46635238444539956,
+          "rotational_length_over_ell": 0.809875849344833,
+          "low_mode_energy_fraction": 0.00031788651944607846
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.05565884741871126,
+          "vorticity_relative_L2": 0.078473865973719,
+          "vorticity_correlation": 0.9969905772413186,
+          "height_anomaly_relative_L2": 0.0703764755105126,
+          "height_correlation": 0.9975245687935512,
+          "height_absolute_rms": 0.006260420839072823
+        }
+      },
+      {
+        "turnovers": 1.5,
+        "shallow_water": {
+          "skewness": 0.0263805519755499,
+          "vorticity_rms": 1.3500856434591357,
+          "hmin": 0.3028148816446995,
+          "hmax": 1.2111462660808887,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.46063172983579226,
+          "rotational_ke": 0.4699813159003483,
+          "rotational_length_over_ell": 0.8211512132894787,
+          "low_mode_energy_fraction": 0.0003992796626472007
+        },
+        "breeze": {
+          "skewness": 0.0717312456075596,
+          "vorticity_rms": 1.314298486726362,
+          "hmin": 0.33642061557782227,
+          "hmax": 1.2182018519024178,
+          "hmean": 1.0000000000087192,
+          "horizontal_ke_proxy": 0.4454969773281016,
+          "rotational_ke": 0.4541746685464838,
+          "rotational_length_over_ell": 0.8302090243460406,
+          "low_mode_energy_fraction": 0.00045901684364692307
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.08095568275961017,
+          "vorticity_relative_L2": 0.11482867290841858,
+          "vorticity_correlation": 0.9935885568380707,
+          "height_anomaly_relative_L2": 0.08592456166230625,
+          "height_correlation": 0.9963185921463366,
+          "height_absolute_rms": 0.0076806391476971275
+        }
+      },
+      {
+        "turnovers": 2.0,
+        "shallow_water": {
+          "skewness": 0.01415263948753865,
+          "vorticity_rms": 1.3190050119571723,
+          "hmin": 0.31156743498744277,
+          "hmax": 1.2074679332921023,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.45527354192855934,
+          "rotational_ke": 0.4640542494881034,
+          "rotational_length_over_ell": 0.8395078217636414,
+          "low_mode_energy_fraction": 0.0005595048957631313
+        },
+        "breeze": {
+          "skewness": 0.08758750564132477,
+          "vorticity_rms": 1.2692399916895774,
+          "hmin": 0.35563183179171326,
+          "hmax": 1.2077338413034504,
+          "hmean": 1.0000000000116434,
+          "horizontal_ke_proxy": 0.4339098199274565,
+          "rotational_ke": 0.4420517980838917,
+          "rotational_length_over_ell": 0.8533666972042147,
+          "low_mode_energy_fraction": 0.000702099605492292
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.10414606815905374,
+          "vorticity_relative_L2": 0.14768101488424193,
+          "vorticity_correlation": 0.9894072495232074,
+          "height_anomaly_relative_L2": 0.10233324018493915,
+          "height_correlation": 0.9948044180125325,
+          "height_absolute_rms": 0.009183234375350298
+        }
+      },
+      {
+        "turnovers": 2.5,
+        "shallow_water": {
+          "skewness": -0.002771787227510373,
+          "vorticity_rms": 1.2875190843402204,
+          "hmin": 0.2917150008798012,
+          "hmax": 1.2231705826228068,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4499968145946217,
+          "rotational_ke": 0.45828668779088333,
+          "rotational_length_over_ell": 0.8597099989955105,
+          "low_mode_energy_fraction": 0.0007696409421801271
+        },
+        "breeze": {
+          "skewness": 0.09147370995179067,
+          "vorticity_rms": 1.2255286962752998,
+          "hmin": 0.3822009794139014,
+          "hmax": 1.1993293555692075,
+          "hmean": 1.0000000000144853,
+          "horizontal_ke_proxy": 0.42307245174093466,
+          "rotational_ke": 0.4306317556908932,
+          "rotational_length_over_ell": 0.8779190561102714,
+          "low_mode_energy_fraction": 0.0010374706820350107
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.12603260974195574,
+          "vorticity_relative_L2": 0.1785333007119616,
+          "vorticity_correlation": 0.9844744958626382,
+          "height_anomaly_relative_L2": 0.11845501622034034,
+          "height_correlation": 0.9930834708583989,
+          "height_absolute_rms": 0.010680048585113698
+        }
+      },
+      {
+        "turnovers": 3.0,
+        "shallow_water": {
+          "skewness": -0.01837042878067578,
+          "vorticity_rms": 1.257608181230877,
+          "hmin": 0.3114564480887976,
+          "hmax": 1.2190300496135758,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.44535762579576876,
+          "rotational_ke": 0.4530085963770199,
+          "rotational_length_over_ell": 0.8802179965192901,
+          "low_mode_energy_fraction": 0.0010317462313874774
+        },
+        "breeze": {
+          "skewness": 0.08680179760853156,
+          "vorticity_rms": 1.1855009048408096,
+          "hmin": 0.4310338817511612,
+          "hmax": 1.2154667900606955,
+          "hmean": 1.0000000000176346,
+          "horizontal_ke_proxy": 0.4138825581934944,
+          "rotational_ke": 0.42065090437708696,
+          "rotational_length_over_ell": 0.9024713944719364,
+          "low_mode_energy_fraction": 0.0014246068683726103
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.1469924407504342,
+          "vorticity_relative_L2": 0.20832176637623462,
+          "vorticity_correlation": 0.9787249322023907,
+          "height_anomaly_relative_L2": 0.1340811678953548,
+          "height_correlation": 0.9912466719402189,
+          "height_absolute_rms": 0.012099124951040824
+        }
+      },
+      {
+        "turnovers": 3.5,
+        "shallow_water": {
+          "skewness": -0.03252592206864763,
+          "vorticity_rms": 1.2295694835910618,
+          "hmin": 0.31929582766651105,
+          "hmax": 1.218360589832473,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4412717558776452,
+          "rotational_ke": 0.4481622869880403,
+          "rotational_length_over_ell": 0.9003276348203723,
+          "low_mode_energy_fraction": 0.0013081397920927335
+        },
+        "breeze": {
+          "skewness": 0.0765424329999261,
+          "vorticity_rms": 1.149254422098387,
+          "hmin": 0.4651199959332899,
+          "hmax": 1.20875802058795,
+          "hmean": 1.0000000000211533,
+          "horizontal_ke_proxy": 0.4059158125143931,
+          "rotational_ke": 0.4116988163276034,
+          "rotational_length_over_ell": 0.926175555417042,
+          "low_mode_energy_fraction": 0.0018445193672579103
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.16657155906786747,
+          "vorticity_relative_L2": 0.2363028682985405,
+          "vorticity_correlation": 0.9724117512037813,
+          "height_anomaly_relative_L2": 0.1540761745175612,
+          "height_correlation": 0.9885255581791409,
+          "height_absolute_rms": 0.013886186388861972
+        }
+      },
+      {
+        "turnovers": 4.0,
+        "shallow_water": {
+          "skewness": -0.04562710070518294,
+          "vorticity_rms": 1.2033899884815824,
+          "hmin": 0.3209651209910066,
+          "hmax": 1.2099691937970947,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.43731288882991176,
+          "rotational_ke": 0.443439748048654,
+          "rotational_length_over_ell": 0.919795403729726,
+          "low_mode_energy_fraction": 0.0015795962942598831
+        },
+        "breeze": {
+          "skewness": 0.06493772169862552,
+          "vorticity_rms": 1.1162052384683958,
+          "hmin": 0.48987952656298633,
+          "hmax": 1.2237195785115644,
+          "hmean": 1.000000000025071,
+          "horizontal_ke_proxy": 0.3982398801499445,
+          "rotational_ke": 0.4032074169183464,
+          "rotational_length_over_ell": 0.9488141990515813,
+          "low_mode_energy_fraction": 0.0022354427206841194
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.18530118761634487,
+          "vorticity_relative_L2": 0.26310903889842585,
+          "vorticity_correlation": 0.965512685153336,
+          "height_anomaly_relative_L2": 0.1696199621248603,
+          "height_correlation": 0.9860927360820234,
+          "height_absolute_rms": 0.0153116688269499
+        }
+      },
+      {
+        "turnovers": 4.5,
+        "shallow_water": {
+          "skewness": -0.05923267256516475,
+          "vorticity_rms": 1.1790082268842723,
+          "hmin": 0.32427646781286873,
+          "hmax": 1.2184783215667707,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.433284640438462,
+          "rotational_ke": 0.4388082863866314,
+          "rotational_length_over_ell": 0.938676967255004,
+          "low_mode_energy_fraction": 0.0018681982752513989
+        },
+        "breeze": {
+          "skewness": 0.05454324388475672,
+          "vorticity_rms": 1.0861740011990921,
+          "hmin": 0.4989206087637173,
+          "hmax": 1.2181048565193682,
+          "hmean": 1.0000000000292504,
+          "horizontal_ke_proxy": 0.3907446756724874,
+          "rotational_ke": 0.3949997510056912,
+          "rotational_length_over_ell": 0.9704661833265336,
+          "low_mode_energy_fraction": 0.0026267003443802236
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.20419753344277927,
+          "vorticity_relative_L2": 0.2897609940479822,
+          "vorticity_correlation": 0.957796115786187,
+          "height_anomaly_relative_L2": 0.18220300429270206,
+          "height_correlation": 0.9839327505478164,
+          "height_absolute_rms": 0.016543892908940473
+        }
+      },
+      {
+        "turnovers": 5.0,
+        "shallow_water": {
+          "skewness": -0.07461224771720537,
+          "vorticity_rms": 1.1557768709668412,
+          "hmin": 0.33702991617552813,
+          "hmax": 1.219097573411185,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.42923164864766805,
+          "rotational_ke": 0.43416754738011154,
+          "rotational_length_over_ell": 0.9573869443391938,
+          "low_mode_energy_fraction": 0.0022218201793721944
+        },
+        "breeze": {
+          "skewness": 0.04868405023234655,
+          "vorticity_rms": 1.0583275411861859,
+          "hmin": 0.5075231323059078,
+          "hmax": 1.216530490497794,
+          "hmean": 1.000000000033746,
+          "horizontal_ke_proxy": 0.38355041452172256,
+          "rotational_ke": 0.38721910548972927,
+          "rotational_length_over_ell": 0.9918853614903522,
+          "low_mode_energy_fraction": 0.0030957021730405342
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.22370324162840755,
+          "vorticity_relative_L2": 0.31729543048957354,
+          "vorticity_correlation": 0.9489085379701825,
+          "height_anomaly_relative_L2": 0.1959369356868852,
+          "height_correlation": 0.9814478066466107,
+          "height_absolute_rms": 0.0179546605938021
+        }
+      },
+      {
+        "turnovers": 5.5,
+        "shallow_water": {
+          "skewness": -0.08589117145244987,
+          "vorticity_rms": 1.1337154619254455,
+          "hmin": 0.33893520074224126,
+          "hmax": 1.2166811320574802,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.42523254426178,
+          "rotational_ke": 0.4297084733977825,
+          "rotational_length_over_ell": 0.9760825461746769,
+          "low_mode_energy_fraction": 0.0026643078079821724
+        },
+        "breeze": {
+          "skewness": 0.050168503993810246,
+          "vorticity_rms": 1.031518034500364,
+          "hmin": 0.5254289209023488,
+          "hmax": 1.1989548434718968,
+          "hmean": 1.000000000037935,
+          "horizontal_ke_proxy": 0.3766439803949982,
+          "rotational_ke": 0.37984917086930026,
+          "rotational_length_over_ell": 1.0135855083628023,
+          "low_mode_energy_fraction": 0.0036639786172102725
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.24446107989469662,
+          "vorticity_relative_L2": 0.34639031388741315,
+          "vorticity_correlation": 0.938528558417383,
+          "height_anomaly_relative_L2": 0.20899002653971244,
+          "height_correlation": 0.9790739330436117,
+          "height_absolute_rms": 0.019353613423340268
+        }
+      },
+      {
+        "turnovers": 6.0,
+        "shallow_water": {
+          "skewness": -0.09387209246605195,
+          "vorticity_rms": 1.1127375540373379,
+          "hmin": 0.3409574527606025,
+          "hmax": 1.209220296661229,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4215316808628614,
+          "rotational_ke": 0.42557982094600655,
+          "rotational_length_over_ell": 0.9947327271591672,
+          "low_mode_energy_fraction": 0.00318482460822292
+        },
+        "breeze": {
+          "skewness": 0.058359794040737906,
+          "vorticity_rms": 1.005483888111786,
+          "hmin": 0.535350691619917,
+          "hmax": 1.1985288916624253,
+          "hmean": 1.0000000000419473,
+          "horizontal_ke_proxy": 0.36995832072722035,
+          "rotational_ke": 0.3727515629103544,
+          "rotational_length_over_ell": 1.0353851766084499,
+          "low_mode_energy_fraction": 0.004343418368681346
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.2658374643586207,
+          "vorticity_relative_L2": 0.37647990131489845,
+          "vorticity_correlation": 0.9267127339239498,
+          "height_anomaly_relative_L2": 0.2271073023066518,
+          "height_correlation": 0.9753670033309216,
+          "height_absolute_rms": 0.02122700848320173
+        }
+      },
+      {
+        "turnovers": 6.5,
+        "shallow_water": {
+          "skewness": -0.09695282916270676,
+          "vorticity_rms": 1.0932702929017386,
+          "hmin": 0.3512079593562693,
+          "hmax": 1.2075485850910432,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4184242821204713,
+          "rotational_ke": 0.422132724042227,
+          "rotational_length_over_ell": 1.0128755435521257,
+          "low_mode_energy_fraction": 0.003715274049430688
+        },
+        "breeze": {
+          "skewness": 0.06613217015771873,
+          "vorticity_rms": 0.9805566962556249,
+          "hmin": 0.5372454074581302,
+          "hmax": 1.2098171564856535,
+          "hmean": 1.0000000000459113,
+          "horizontal_ke_proxy": 0.363439790979699,
+          "rotational_ke": 0.365813949855769,
+          "rotational_length_over_ell": 1.0563432109705764,
+          "low_mode_energy_fraction": 0.0050891859476850975
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.28767341655124756,
+          "vorticity_relative_L2": 0.4068740582837221,
+          "vorticity_correlation": 0.9136375471027643,
+          "height_anomaly_relative_L2": 0.24487793313625358,
+          "height_correlation": 0.9712098293129702,
+          "height_absolute_rms": 0.022998100171159643
+        }
+      },
+      {
+        "turnovers": 7.0,
+        "shallow_water": {
+          "skewness": -0.10321282099804152,
+          "vorticity_rms": 1.0745038356401326,
+          "hmin": 0.34651444298861295,
+          "hmax": 1.2078313816329829,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4153306985617055,
+          "rotational_ke": 0.41871409834708484,
+          "rotational_length_over_ell": 1.0302261877539205,
+          "low_mode_energy_fraction": 0.004176474751163917
+        },
+        "breeze": {
+          "skewness": 0.06988510976717013,
+          "vorticity_rms": 0.956457458741216,
+          "hmin": 0.509214199810194,
+          "hmax": 1.1997993697377827,
+          "hmean": 1.0000000000500728,
+          "horizontal_ke_proxy": 0.35687231947460635,
+          "rotational_ke": 0.3588863236536167,
+          "rotational_length_over_ell": 1.0762163140057743,
+          "low_mode_energy_fraction": 0.005830692323050778
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.3092332274268754,
+          "vorticity_relative_L2": 0.436399184691982,
+          "vorticity_correlation": 0.8998050846648055,
+          "height_anomaly_relative_L2": 0.2635088465565868,
+          "height_correlation": 0.966401169924028,
+          "height_absolute_rms": 0.024908922572622266
+        }
+      },
+      {
+        "turnovers": 7.5,
+        "shallow_water": {
+          "skewness": -0.11244994145096641,
+          "vorticity_rms": 1.0564144603491044,
+          "hmin": 0.33828956368988244,
+          "hmax": 1.2104164002848534,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.41225487288030654,
+          "rotational_ke": 0.4154405506008697,
+          "rotational_length_over_ell": 1.047012207117301,
+          "low_mode_energy_fraction": 0.004621316406944211
+        },
+        "breeze": {
+          "skewness": 0.06785958159064155,
+          "vorticity_rms": 0.9329318713219731,
+          "hmin": 0.5089340935205262,
+          "hmax": 1.1961572440620933,
+          "hmean": 1.0000000000542733,
+          "horizontal_ke_proxy": 0.3502075560629787,
+          "rotational_ke": 0.3519827639419253,
+          "rotational_length_over_ell": 1.0955233164883156,
+          "low_mode_energy_fraction": 0.006613154729999039
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.3305040304985168,
+          "vorticity_relative_L2": 0.46473779759622924,
+          "vorticity_correlation": 0.8854514409668306,
+          "height_anomaly_relative_L2": 0.2793146828424169,
+          "height_correlation": 0.9618298881314256,
+          "height_absolute_rms": 0.02661343875712705
+        }
+      },
+      {
+        "turnovers": 8.0,
+        "shallow_water": {
+          "skewness": -0.12218669810718431,
+          "vorticity_rms": 1.0393409361166177,
+          "hmin": 0.32846730926717854,
+          "hmax": 1.2051509663578854,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.4095382886810683,
+          "rotational_ke": 0.41259622122437667,
+          "rotational_length_over_ell": 1.0632584244165264,
+          "low_mode_energy_fraction": 0.0050580226096943945
+        },
+        "breeze": {
+          "skewness": 0.06932043238196167,
+          "vorticity_rms": 0.9108358544627767,
+          "hmin": 0.5173830542578329,
+          "hmax": 1.1975761372821518,
+          "hmean": 1.0000000000583658,
+          "horizontal_ke_proxy": 0.3439960232640985,
+          "rotational_ke": 0.3456196089458379,
+          "rotational_length_over_ell": 1.114413372473575,
+          "low_mode_energy_fraction": 0.00746328824323009
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.3512384705599007,
+          "vorticity_relative_L2": 0.4905780072272574,
+          "vorticity_correlation": 0.8714113259418719,
+          "height_anomaly_relative_L2": 0.29571512280118,
+          "height_correlation": 0.9567274812246709,
+          "height_absolute_rms": 0.028337806675736623
+        }
+      },
+      {
+        "turnovers": 8.5,
+        "shallow_water": {
+          "skewness": -0.13297285608553722,
+          "vorticity_rms": 1.0232817202291755,
+          "hmin": 0.3253671967100266,
+          "hmax": 1.205594847097719,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.40707724812430174,
+          "rotational_ke": 0.40988104088896404,
+          "rotational_length_over_ell": 1.0789338021684225,
+          "low_mode_energy_fraction": 0.005428422570665769
+        },
+        "breeze": {
+          "skewness": 0.07904209369300062,
+          "vorticity_rms": 0.8903747873630888,
+          "hmin": 0.5420476713353707,
+          "hmax": 1.1970091823311395,
+          "hmean": 1.0000000000626559,
+          "horizontal_ke_proxy": 0.33836785446105366,
+          "rotational_ke": 0.33983231668903463,
+          "rotational_length_over_ell": 1.132369953642573,
+          "low_mode_energy_fraction": 0.008171169337451368
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.37204666263688596,
+          "vorticity_relative_L2": 0.5146384082919829,
+          "vorticity_correlation": 0.8575001416941954,
+          "height_anomaly_relative_L2": 0.309904288956478,
+          "height_correlation": 0.9522324645398755,
+          "height_absolute_rms": 0.029838785313262724
+        }
+      },
+      {
+        "turnovers": 9.0,
+        "shallow_water": {
+          "skewness": -0.14303561254215805,
+          "vorticity_rms": 1.0082607437468307,
+          "hmin": 0.33999002290198926,
+          "hmax": 1.2038465762259767,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.40485716156990836,
+          "rotational_ke": 0.4074149026481706,
+          "rotational_length_over_ell": 1.094135719753753,
+          "low_mode_energy_fraction": 0.005724397476625505
+        },
+        "breeze": {
+          "skewness": 0.09131446810922768,
+          "vorticity_rms": 0.8712452987188504,
+          "hmin": 0.5490642176044028,
+          "hmax": 1.205559706611715,
+          "hmean": 1.000000000067105,
+          "horizontal_ke_proxy": 0.3329721524329496,
+          "rotational_ke": 0.33412528574472244,
+          "rotational_length_over_ell": 1.1494072218454838,
+          "low_mode_energy_fraction": 0.008679165424099036
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.3933032053849838,
+          "vorticity_relative_L2": 0.5381529846640775,
+          "vorticity_correlation": 0.8431087111049548,
+          "height_anomaly_relative_L2": 0.32535609327967946,
+          "height_correlation": 0.9469024210791724,
+          "height_absolute_rms": 0.03143870030086734
+        }
+      },
+      {
+        "turnovers": 9.5,
+        "shallow_water": {
+          "skewness": -0.15207063847050142,
+          "vorticity_rms": 0.9938380601796292,
+          "hmin": 0.3354518812870689,
+          "hmax": 1.212671075998722,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.40267136725493485,
+          "rotational_ke": 0.4049756465716272,
+          "rotational_length_over_ell": 1.1091947505295667,
+          "low_mode_energy_fraction": 0.00595362166470566
+        },
+        "breeze": {
+          "skewness": 0.10450699736360597,
+          "vorticity_rms": 0.8537536285674219,
+          "hmin": 0.5427582446926006,
+          "hmax": 1.2124673739257963,
+          "hmean": 1.0000000000717522,
+          "horizontal_ke_proxy": 0.3276656544864535,
+          "rotational_ke": 0.3286207613948015,
+          "rotational_length_over_ell": 1.1658748859757042,
+          "low_mode_energy_fraction": 0.009209321091280292
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.41545896706224206,
+          "vorticity_relative_L2": 0.562516689600871,
+          "vorticity_correlation": 0.8273917048131265,
+          "height_anomaly_relative_L2": 0.3422736369973852,
+          "height_correlation": 0.9406037258077297,
+          "height_absolute_rms": 0.03321103553287703
+        }
+      },
+      {
+        "turnovers": 10.0,
+        "shallow_water": {
+          "skewness": -0.16014142723987648,
+          "vorticity_rms": 0.9800933614272803,
+          "hmin": 0.3471300315372636,
+          "hmax": 1.2216755351475286,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.40026587013432363,
+          "rotational_ke": 0.40245921375607363,
+          "rotational_length_over_ell": 1.1243997862066686,
+          "low_mode_energy_fraction": 0.0062883973245017695
+        },
+        "breeze": {
+          "skewness": 0.11401132106314121,
+          "vorticity_rms": 0.8376670777020893,
+          "hmin": 0.5596392818405893,
+          "hmax": 1.209965309778594,
+          "hmean": 1.0000000000766678,
+          "horizontal_ke_proxy": 0.32256713018106364,
+          "rotational_ke": 0.32341601894561967,
+          "rotational_length_over_ell": 1.1826105794223247,
+          "low_mode_energy_fraction": 0.010010387593364273
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.43833279139720993,
+          "vorticity_relative_L2": 0.5884113072146203,
+          "vorticity_correlation": 0.8098060776259977,
+          "height_anomaly_relative_L2": 0.36134180236513275,
+          "height_correlation": 0.9331937311045231,
+          "height_absolute_rms": 0.03531017490031859
+        }
+      },
+      {
+        "turnovers": 10.5,
+        "shallow_water": {
+          "skewness": -0.17129002900681053,
+          "vorticity_rms": 0.9664856828921725,
+          "hmin": 0.33674799333563626,
+          "hmax": 1.2178494448860115,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3974714672262627,
+          "rotational_ke": 0.399468607870783,
+          "rotational_length_over_ell": 1.140012086106171,
+          "low_mode_energy_fraction": 0.006841598424734419
+        },
+        "breeze": {
+          "skewness": 0.12122041283377241,
+          "vorticity_rms": 0.8223989345309266,
+          "hmin": 0.5596948713310976,
+          "hmax": 1.2037638602630731,
+          "hmean": 1.0000000000817035,
+          "horizontal_ke_proxy": 0.3178421266320451,
+          "rotational_ke": 0.3187215209658571,
+          "rotational_length_over_ell": 1.200377602957295,
+          "low_mode_energy_fraction": 0.011252386455262562
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.46110065844102915,
+          "vorticity_relative_L2": 0.6150340797163595,
+          "vorticity_correlation": 0.7907897017911922,
+          "height_anomaly_relative_L2": 0.38115633469568266,
+          "height_correlation": 0.9252458413679668,
+          "height_absolute_rms": 0.03769100664062825
+        }
+      },
+      {
+        "turnovers": 11.0,
+        "shallow_water": {
+          "skewness": -0.1830228208941844,
+          "vorticity_rms": 0.9534549815593328,
+          "hmin": 0.3458339035004644,
+          "hmax": 1.2262785514015513,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.39458771376142715,
+          "rotational_ke": 0.3964792824694451,
+          "rotational_length_over_ell": 1.1556793010968367,
+          "low_mode_energy_fraction": 0.007581585701718441
+        },
+        "breeze": {
+          "skewness": 0.12474370983284222,
+          "vorticity_rms": 0.8073781818886141,
+          "hmin": 0.5659236198079365,
+          "hmax": 1.2038206222111496,
+          "hmean": 1.0000000000865263,
+          "horizontal_ke_proxy": 0.3134503913497653,
+          "rotational_ke": 0.31430187754874717,
+          "rotational_length_over_ell": 1.2184114754669235,
+          "low_mode_energy_fraction": 0.012748653420929689
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.48331247950499834,
+          "vorticity_relative_L2": 0.6412758165094455,
+          "vorticity_correlation": 0.7710406093012102,
+          "height_anomaly_relative_L2": 0.40075276034567237,
+          "height_correlation": 0.9169722646093181,
+          "height_absolute_rms": 0.040158009127357626
+        }
+      },
+      {
+        "turnovers": 11.5,
+        "shallow_water": {
+          "skewness": -0.19838111679369091,
+          "vorticity_rms": 0.9408412311587923,
+          "hmin": 0.34414471895734683,
+          "hmax": 1.2323755501535234,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3918064212301107,
+          "rotational_ke": 0.39359786044288836,
+          "rotational_length_over_ell": 1.1711108481121117,
+          "low_mode_energy_fraction": 0.0083726530425783
+        },
+        "breeze": {
+          "skewness": 0.12820354273287154,
+          "vorticity_rms": 0.7930009720461884,
+          "hmin": 0.5713747881612353,
+          "hmax": 1.217818203380674,
+          "hmean": 1.000000000091328,
+          "horizontal_ke_proxy": 0.30927475678056837,
+          "rotational_ke": 0.310038169360386,
+          "rotational_length_over_ell": 1.235450271556582,
+          "low_mode_energy_fraction": 0.014261780910703192
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.5047815680442304,
+          "vorticity_relative_L2": 0.6671841905462008,
+          "vorticity_correlation": 0.7505866503892843,
+          "height_anomaly_relative_L2": 0.42101187731784806,
+          "height_correlation": 0.9077995938912281,
+          "height_absolute_rms": 0.04272238522319278
+        }
+      },
+      {
+        "turnovers": 12.0,
+        "shallow_water": {
+          "skewness": -0.21575176963562942,
+          "vorticity_rms": 0.92839474558236,
+          "hmin": 0.32796022503106376,
+          "hmax": 1.2371728637747763,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.38904347536915934,
+          "rotational_ke": 0.3906564980572962,
+          "rotational_length_over_ell": 1.186209854595641,
+          "low_mode_energy_fraction": 0.009135843648360498
+        },
+        "breeze": {
+          "skewness": 0.12892348724140848,
+          "vorticity_rms": 0.7788817314890747,
+          "hmin": 0.5518326552848393,
+          "hmax": 1.2227252779463926,
+          "hmean": 1.0000000000959361,
+          "horizontal_ke_proxy": 0.30508977558134537,
+          "rotational_ke": 0.30566578282145346,
+          "rotational_length_over_ell": 1.2517970037777006,
+          "low_mode_energy_fraction": 0.01573694214217356
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.5256305445292092,
+          "vorticity_relative_L2": 0.6927981043354919,
+          "vorticity_correlation": 0.7294052444010897,
+          "height_anomaly_relative_L2": 0.44174865404392055,
+          "height_correlation": 0.8977123593081716,
+          "height_absolute_rms": 0.04539571243427268
+        }
+      },
+      {
+        "turnovers": 12.5,
+        "shallow_water": {
+          "skewness": -0.2329067262789355,
+          "vorticity_rms": 0.9163017321859028,
+          "hmin": 0.3380303452420189,
+          "hmax": 1.2420373484836114,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.38659990935560745,
+          "rotational_ke": 0.3879376917238416,
+          "rotational_length_over_ell": 1.2011533565468873,
+          "low_mode_energy_fraction": 0.009842743359333071
+        },
+        "breeze": {
+          "skewness": 0.13478459402522883,
+          "vorticity_rms": 0.7657373824488818,
+          "hmin": 0.5520098577435225,
+          "hmax": 1.2090204732713847,
+          "hmean": 1.0000000001006666,
+          "horizontal_ke_proxy": 0.30114825069168144,
+          "rotational_ke": 0.30159955224252405,
+          "rotational_length_over_ell": 1.2677375661151595,
+          "low_mode_energy_fraction": 0.01716557118571462
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.5459977880902628,
+          "vorticity_relative_L2": 0.7171999325787353,
+          "vorticity_correlation": 0.708396738129676,
+          "height_anomaly_relative_L2": 0.4582865093257581,
+          "height_correlation": 0.8892223366245261,
+          "height_absolute_rms": 0.04757253456847327
+        }
+      },
+      {
+        "turnovers": 13.0,
+        "shallow_water": {
+          "skewness": -0.24829088554884265,
+          "vorticity_rms": 0.9045339554600976,
+          "hmin": 0.3338733197056858,
+          "hmax": 1.240661432446115,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.3845894173590011,
+          "rotational_ke": 0.3857393810437772,
+          "rotational_length_over_ell": 1.2162197208017713,
+          "low_mode_energy_fraction": 0.010518101904843428
+        },
+        "breeze": {
+          "skewness": 0.14314725174770915,
+          "vorticity_rms": 0.7532410958593271,
+          "hmin": 0.5540416962982256,
+          "hmax": 1.203840643154329,
+          "hmean": 1.0000000001056055,
+          "horizontal_ke_proxy": 0.2975206156514892,
+          "rotational_ke": 0.2978886193914768,
+          "rotational_length_over_ell": 1.2839895555369636,
+          "low_mode_energy_fraction": 0.018477448534666988
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.5651175758771041,
+          "vorticity_relative_L2": 0.7391808059690532,
+          "vorticity_correlation": 0.6887308651127377,
+          "height_anomaly_relative_L2": 0.47617221519892355,
+          "height_correlation": 0.8795802952500966,
+          "height_absolute_rms": 0.04975939334256862
+        }
+      },
+      {
+        "turnovers": 13.5,
+        "shallow_water": {
+          "skewness": -0.26105273081712344,
+          "vorticity_rms": 0.8930655496103826,
+          "hmin": 0.3370105314851805,
+          "hmax": 1.233979640999692,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3828189957870971,
+          "rotational_ke": 0.38389607151403626,
+          "rotational_length_over_ell": 1.231113461549,
+          "low_mode_energy_fraction": 0.011170066558987965
+        },
+        "breeze": {
+          "skewness": 0.1556042367466877,
+          "vorticity_rms": 0.741538008410895,
+          "hmin": 0.5524228401390948,
+          "hmax": 1.20309849263882,
+          "hmean": 1.0000000001104836,
+          "horizontal_ke_proxy": 0.29420065385358063,
+          "rotational_ke": 0.2946120876005991,
+          "rotational_length_over_ell": 1.3000660459323496,
+          "low_mode_energy_fraction": 0.01955696746079663
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.5834714923775239,
+          "vorticity_relative_L2": 0.760136495088843,
+          "vorticity_correlation": 0.6693965157836325,
+          "height_anomaly_relative_L2": 0.49475813178742917,
+          "height_correlation": 0.8691250213561915,
+          "height_absolute_rms": 0.05196257474848991
+        }
+      },
+      {
+        "turnovers": 14.0,
+        "shallow_water": {
+          "skewness": -0.2715913756432548,
+          "vorticity_rms": 0.881969311117094,
+          "hmin": 0.34786371299456464,
+          "hmax": 1.232760835496345,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.38105885712768084,
+          "rotational_ke": 0.3819507005436038,
+          "rotational_length_over_ell": 1.2447497675628092,
+          "low_mode_energy_fraction": 0.011745756177658993
+        },
+        "breeze": {
+          "skewness": 0.17113021250612936,
+          "vorticity_rms": 0.7304224768083619,
+          "hmin": 0.5672415474826349,
+          "hmax": 1.2004352280207982,
+          "hmean": 1.000000000115261,
+          "horizontal_ke_proxy": 0.2910010166386987,
+          "rotational_ke": 0.2914252900550649,
+          "rotational_length_over_ell": 1.314773696467855,
+          "low_mode_energy_fraction": 0.02037820565596554
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6014582443658797,
+          "vorticity_relative_L2": 0.7802080909869031,
+          "vorticity_correlation": 0.6503143503771048,
+          "height_anomaly_relative_L2": 0.5139807718279599,
+          "height_correlation": 0.8578164709645878,
+          "height_absolute_rms": 0.05427344176786055
+        }
+      },
+      {
+        "turnovers": 14.5,
+        "shallow_water": {
+          "skewness": -0.2785010284005279,
+          "vorticity_rms": 0.8714147036864119,
+          "hmin": 0.37462287346501916,
+          "hmax": 1.2462433645952637,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3791233971572235,
+          "rotational_ke": 0.3797712878487084,
+          "rotational_length_over_ell": 1.25678891152654,
+          "low_mode_energy_fraction": 0.012280029161909756
+        },
+        "breeze": {
+          "skewness": 0.18936715999518033,
+          "vorticity_rms": 0.7198706005738761,
+          "hmin": 0.5611403680054127,
+          "hmax": 1.2008293493824225,
+          "hmean": 1.0000000001198739,
+          "horizontal_ke_proxy": 0.2876760910464016,
+          "rotational_ke": 0.28793640926871644,
+          "rotational_length_over_ell": 1.3276274202054705,
+          "low_mode_energy_fraction": 0.021142594227552033
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6192445998349878,
+          "vorticity_relative_L2": 0.7988527384439031,
+          "vorticity_correlation": 0.63205014351354,
+          "height_anomaly_relative_L2": 0.5329010306876364,
+          "height_correlation": 0.8461875953409047,
+          "height_absolute_rms": 0.056679842894429205
+        }
+      },
+      {
+        "turnovers": 15.0,
+        "shallow_water": {
+          "skewness": -0.28479512948713365,
+          "vorticity_rms": 0.8610770080874921,
+          "hmin": 0.38386867358247984,
+          "hmax": 1.2497998221679996,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3770133165560012,
+          "rotational_ke": 0.37742560259409774,
+          "rotational_length_over_ell": 1.2683560167682217,
+          "low_mode_energy_fraction": 0.012907307821365213
+        },
+        "breeze": {
+          "skewness": 0.20566757402335661,
+          "vorticity_rms": 0.7094866997363515,
+          "hmin": 0.5651206728109487,
+          "hmax": 1.206872096360716,
+          "hmean": 1.0000000001247917,
+          "horizontal_ke_proxy": 0.2841030736075056,
+          "rotational_ke": 0.2842967548097698,
+          "rotational_length_over_ell": 1.340153547902002,
+          "low_mode_energy_fraction": 0.02214479411363529
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6371608872525403,
+          "vorticity_relative_L2": 0.816747062218152,
+          "vorticity_correlation": 0.6140050730605456,
+          "height_anomaly_relative_L2": 0.5499615004864011,
+          "height_correlation": 0.8353243891897091,
+          "height_absolute_rms": 0.059009435399146694
+        }
+      },
+      {
+        "turnovers": 15.5,
+        "shallow_water": {
+          "skewness": -0.2908245155379657,
+          "vorticity_rms": 0.8512863175998693,
+          "hmin": 0.3944576236380632,
+          "hmax": 1.2543485283992322,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.37517549127479183,
+          "rotational_ke": 0.37540062496148097,
+          "rotational_length_over_ell": 1.2801774973256572,
+          "low_mode_energy_fraction": 0.013663436196873257
+        },
+        "breeze": {
+          "skewness": 0.21595891531839684,
+          "vorticity_rms": 0.6994179189664764,
+          "hmin": 0.5704445319223963,
+          "hmax": 1.2112777161193244,
+          "hmean": 1.0000000001297074,
+          "horizontal_ke_proxy": 0.280711413319709,
+          "rotational_ke": 0.2809412275063503,
+          "rotational_length_over_ell": 1.3535799973956109,
+          "low_mode_energy_fraction": 0.02347558115957477
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6550959199730129,
+          "vorticity_relative_L2": 0.8341475932698752,
+          "vorticity_correlation": 0.595925587561915,
+          "height_anomaly_relative_L2": 0.5677388787979291,
+          "height_correlation": 0.8237080024170098,
+          "height_absolute_rms": 0.061323534133466674
+        }
+      },
+      {
+        "turnovers": 16.0,
+        "shallow_water": {
+          "skewness": -0.29960926066337856,
+          "vorticity_rms": 0.841915370702231,
+          "hmin": 0.41513653623146085,
+          "hmax": 1.2600250368671984,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.37378561158794577,
+          "rotational_ke": 0.3737320678923489,
+          "rotational_length_over_ell": 1.2926598611453517,
+          "low_mode_energy_fraction": 0.014512260531465723
+        },
+        "breeze": {
+          "skewness": 0.22203674001615198,
+          "vorticity_rms": 0.6900476189833862,
+          "hmin": 0.570829955501349,
+          "hmax": 1.2232349605009203,
+          "hmean": 1.0000000001345846,
+          "horizontal_ke_proxy": 0.2781119608857368,
+          "rotational_ke": 0.2783269709056283,
+          "rotational_length_over_ell": 1.3681912090691144,
+          "low_mode_energy_fraction": 0.02496968298223513
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6734223642859495,
+          "vorticity_relative_L2": 0.8518217049765674,
+          "vorticity_correlation": 0.5772034399017876,
+          "height_anomaly_relative_L2": 0.5866524624649643,
+          "height_correlation": 0.8108971074666327,
+          "height_absolute_rms": 0.0635770213921472
+        }
+      },
+      {
+        "turnovers": 16.5,
+        "shallow_water": {
+          "skewness": -0.31062916010066177,
+          "vorticity_rms": 0.8329979225033861,
+          "hmin": 0.43277948178640346,
+          "hmax": 1.2760279853762078,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.37258292798407366,
+          "rotational_ke": 0.37228608461564217,
+          "rotational_length_over_ell": 1.3055496794371952,
+          "low_mode_energy_fraction": 0.01543578639462373
+        },
+        "breeze": {
+          "skewness": 0.22775468220335512,
+          "vorticity_rms": 0.6810719073920458,
+          "hmin": 0.58410910593676,
+          "hmax": 1.2166477179880566,
+          "hmean": 1.0000000001393334,
+          "horizontal_ke_proxy": 0.27600833405271863,
+          "rotational_ke": 0.2762954275259186,
+          "rotational_length_over_ell": 1.3841253627169934,
+          "low_mode_energy_fraction": 0.026482975284469325
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.6921065101560613,
+          "vorticity_relative_L2": 0.8692248086549896,
+          "vorticity_correlation": 0.558296211461157,
+          "height_anomaly_relative_L2": 0.6049366002840267,
+          "height_correlation": 0.7979791159914877,
+          "height_absolute_rms": 0.06568881802710239
+        }
+      },
+      {
+        "turnovers": 17.0,
+        "shallow_water": {
+          "skewness": -0.32264684296461427,
+          "vorticity_rms": 0.8244054177196054,
+          "hmin": 0.42884582235482954,
+          "hmax": 1.2756221724747832,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.371080415527814,
+          "rotational_ke": 0.37055099319222573,
+          "rotational_length_over_ell": 1.3180765702265942,
+          "low_mode_energy_fraction": 0.01642538734375261
+        },
+        "breeze": {
+          "skewness": 0.23052328808869085,
+          "vorticity_rms": 0.6721356229043555,
+          "hmin": 0.5819840997960611,
+          "hmax": 1.2183818771994799,
+          "hmean": 1.0000000001442828,
+          "horizontal_ke_proxy": 0.2738712205440972,
+          "rotational_ke": 0.27406912768105096,
+          "rotational_length_over_ell": 1.400237310584304,
+          "low_mode_energy_fraction": 0.028009354332029817
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7106083805942934,
+          "vorticity_relative_L2": 0.8857478805177572,
+          "vorticity_correlation": 0.5397788354186833,
+          "height_anomaly_relative_L2": 0.6231613318225534,
+          "height_correlation": 0.7845702020285639,
+          "height_absolute_rms": 0.0679751929341789
+        }
+      },
+      {
+        "turnovers": 17.5,
+        "shallow_water": {
+          "skewness": -0.3396205168678087,
+          "vorticity_rms": 0.8157500822244069,
+          "hmin": 0.43970499384417533,
+          "hmax": 1.2743425489030245,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.36914507312328676,
+          "rotational_ke": 0.3683218148995251,
+          "rotational_length_over_ell": 1.3301262089502384,
+          "low_mode_energy_fraction": 0.017454043846533294
+        },
+        "breeze": {
+          "skewness": 0.23455776728149058,
+          "vorticity_rms": 0.6636342620524719,
+          "hmin": 0.5897861939603829,
+          "hmax": 1.216497058866988,
+          "hmean": 1.0000000001491995,
+          "horizontal_ke_proxy": 0.27159517486959567,
+          "rotational_ke": 0.2717043769691481,
+          "rotational_length_over_ell": 1.4150134966089185,
+          "low_mode_energy_fraction": 0.02947936243918824
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7289522376197753,
+          "vorticity_relative_L2": 0.9020657817457767,
+          "vorticity_correlation": 0.5212507876343098,
+          "height_anomaly_relative_L2": 0.6394289008923454,
+          "height_correlation": 0.7720811915358258,
+          "height_absolute_rms": 0.07031440320887676
+        }
+      },
+      {
+        "turnovers": 18.0,
+        "shallow_water": {
+          "skewness": -0.35733066711016204,
+          "vorticity_rms": 0.807385991168825,
+          "hmin": 0.4396932208320535,
+          "hmax": 1.2755164384897595,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3673073552230653,
+          "rotational_ke": 0.3662331180190405,
+          "rotational_length_over_ell": 1.3421518877222736,
+          "low_mode_energy_fraction": 0.018541146018254597
+        },
+        "breeze": {
+          "skewness": 0.23837108305176008,
+          "vorticity_rms": 0.6553581597570481,
+          "hmin": 0.5935228892385993,
+          "hmax": 1.233512882579216,
+          "hmean": 1.0000000001539304,
+          "horizontal_ke_proxy": 0.26916704046045353,
+          "rotational_ke": 0.26923917801681496,
+          "rotational_length_over_ell": 1.4283864585593007,
+          "low_mode_energy_fraction": 0.0308361848906701
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7467359088397338,
+          "vorticity_relative_L2": 0.9181592276962163,
+          "vorticity_correlation": 0.5025519171337886,
+          "height_anomaly_relative_L2": 0.6529550522267046,
+          "height_correlation": 0.7615617463288396,
+          "height_absolute_rms": 0.07234197957103039
+        }
+      },
+      {
+        "turnovers": 18.5,
+        "shallow_water": {
+          "skewness": -0.3714298582987913,
+          "vorticity_rms": 0.7996853631665003,
+          "hmin": 0.45051506846950684,
+          "hmax": 1.277269053149114,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.36606169209194195,
+          "rotational_ke": 0.36469553141463884,
+          "rotational_length_over_ell": 1.3539517675203505,
+          "low_mode_energy_fraction": 0.019523648602465606
+        },
+        "breeze": {
+          "skewness": 0.24015283534899637,
+          "vorticity_rms": 0.6472429341007013,
+          "hmin": 0.5968003082993742,
+          "hmax": 1.2374644604243417,
+          "hmean": 1.0000000001585894,
+          "horizontal_ke_proxy": 0.26669465047893925,
+          "rotational_ke": 0.26666105703140275,
+          "rotational_length_over_ell": 1.4404717948553978,
+          "low_mode_energy_fraction": 0.03198672651112664
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7628450113038427,
+          "vorticity_relative_L2": 0.9331760203379647,
+          "vorticity_correlation": 0.4844901622674349,
+          "height_anomaly_relative_L2": 0.6690219204588892,
+          "height_correlation": 0.7492778348612612,
+          "height_absolute_rms": 0.07436834747402744
+        }
+      },
+      {
+        "turnovers": 19.0,
+        "shallow_water": {
+          "skewness": -0.383005005817573,
+          "vorticity_rms": 0.7924648785498294,
+          "hmin": 0.4601794890468607,
+          "hmax": 1.2870890934634116,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3650979875543253,
+          "rotational_ke": 0.36349144616141094,
+          "rotational_length_over_ell": 1.365580272562237,
+          "low_mode_energy_fraction": 0.020427637836873628
+        },
+        "breeze": {
+          "skewness": 0.24342493914409694,
+          "vorticity_rms": 0.6396504010555608,
+          "hmin": 0.6021876831184038,
+          "hmax": 1.227263304674442,
+          "hmean": 1.0000000001635478,
+          "horizontal_ke_proxy": 0.2643179514327301,
+          "rotational_ke": 0.2641735035680016,
+          "rotational_length_over_ell": 1.4515448028939932,
+          "low_mode_energy_fraction": 0.03294427099074167
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7777401238541795,
+          "vorticity_relative_L2": 0.9478008000151946,
+          "vorticity_correlation": 0.46656470464526417,
+          "height_anomaly_relative_L2": 0.6859672411200254,
+          "height_correlation": 0.7362632276331758,
+          "height_absolute_rms": 0.0763665087551186
+        }
+      },
+      {
+        "turnovers": 19.5,
+        "shallow_water": {
+          "skewness": -0.39707596999899486,
+          "vorticity_rms": 0.7850736650907204,
+          "hmin": 0.4648784450753286,
+          "hmax": 1.292518620916872,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.36383646107203266,
+          "rotational_ke": 0.3620098578619272,
+          "rotational_length_over_ell": 1.3768416047770675,
+          "low_mode_energy_fraction": 0.02126568166206146
+        },
+        "breeze": {
+          "skewness": 0.24363170380989954,
+          "vorticity_rms": 0.6320176264261805,
+          "hmin": 0.6035874768585838,
+          "hmax": 1.2208465388154501,
+          "hmean": 1.0000000001686826,
+          "horizontal_ke_proxy": 0.2619063681475183,
+          "rotational_ke": 0.26181753186774337,
+          "rotational_length_over_ell": 1.4633133793118795,
+          "low_mode_energy_fraction": 0.03389948347990912
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.7919801629170877,
+          "vorticity_relative_L2": 0.961946903938603,
+          "vorticity_correlation": 0.44889030385189604,
+          "height_anomaly_relative_L2": 0.7019041441130481,
+          "height_correlation": 0.7237721287135424,
+          "height_absolute_rms": 0.07843984613759199
+        }
+      },
+      {
+        "turnovers": 20.0,
+        "shallow_water": {
+          "skewness": -0.4093218077628147,
+          "vorticity_rms": 0.7779070566031672,
+          "hmin": 0.4724167232141462,
+          "hmax": 1.294868719880499,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.36236069167582347,
+          "rotational_ke": 0.36035693560209314,
+          "rotational_length_over_ell": 1.3874083305369997,
+          "low_mode_energy_fraction": 0.022122228807291772
+        },
+        "breeze": {
+          "skewness": 0.24253784119135433,
+          "vorticity_rms": 0.6246099129366751,
+          "hmin": 0.6138292896273788,
+          "hmax": 1.2238307155466321,
+          "hmean": 1.0000000001736868,
+          "horizontal_ke_proxy": 0.2596907704384851,
+          "rotational_ke": 0.25965605720070944,
+          "rotational_length_over_ell": 1.475990515066611,
+          "low_mode_energy_fraction": 0.034965659454351074
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8060976015861379,
+          "vorticity_relative_L2": 0.9756541553200249,
+          "vorticity_correlation": 0.43142012995467505,
+          "height_anomaly_relative_L2": 0.7154259642990762,
+          "height_correlation": 0.7127777257399229,
+          "height_absolute_rms": 0.08038687672134545
+        }
+      },
+      {
+        "turnovers": 20.5,
+        "shallow_water": {
+          "skewness": -0.4243273616315171,
+          "vorticity_rms": 0.7705892062951418,
+          "hmin": 0.4745537693776486,
+          "hmax": 1.2898480230899632,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.360748053650883,
+          "rotational_ke": 0.35854079350622536,
+          "rotational_length_over_ell": 1.39769719002047,
+          "low_mode_energy_fraction": 0.022972356281678392
+        },
+        "breeze": {
+          "skewness": 0.2449487705925879,
+          "vorticity_rms": 0.6177488671800558,
+          "hmin": 0.6196094435758441,
+          "hmax": 1.2208322725642275,
+          "hmean": 1.000000000178424,
+          "horizontal_ke_proxy": 0.2578028518534836,
+          "rotational_ke": 0.25774095216235304,
+          "rotational_length_over_ell": 1.4890224475821356,
+          "low_mode_energy_fraction": 0.03618816357307949
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8203098613572907,
+          "vorticity_relative_L2": 0.9894848349641707,
+          "vorticity_correlation": 0.4138767246819273,
+          "height_anomaly_relative_L2": 0.7276729538303465,
+          "height_correlation": 0.7021733982301963,
+          "height_absolute_rms": 0.08229439927692414
+        }
+      },
+      {
+        "turnovers": 21.0,
+        "shallow_water": {
+          "skewness": -0.4379876769790097,
+          "vorticity_rms": 0.7635342500688558,
+          "hmin": 0.48442003384829063,
+          "hmax": 1.2985920599008196,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.359305789559398,
+          "rotational_ke": 0.3569581367100887,
+          "rotational_length_over_ell": 1.408460914624982,
+          "low_mode_energy_fraction": 0.023861073723065437
+        },
+        "breeze": {
+          "skewness": 0.2456780828470189,
+          "vorticity_rms": 0.6108547327576923,
+          "hmin": 0.6183351169266873,
+          "hmax": 1.2179805444591334,
+          "hmean": 1.0000000001831197,
+          "horizontal_ke_proxy": 0.2559280644678458,
+          "rotational_ke": 0.255813779329692,
+          "rotational_length_over_ell": 1.5024418239479076,
+          "low_mode_energy_fraction": 0.03766675073090974
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8342585805509697,
+          "vorticity_relative_L2": 1.0028846966349185,
+          "vorticity_correlation": 0.3964069886679813,
+          "height_anomaly_relative_L2": 0.7392556844685834,
+          "height_correlation": 0.6921628473665821,
+          "height_absolute_rms": 0.08404995378445679
+        }
+      },
+      {
+        "turnovers": 21.5,
+        "shallow_water": {
+          "skewness": -0.45077907290095104,
+          "vorticity_rms": 0.7567811618386295,
+          "hmin": 0.4909480873292919,
+          "hmax": 1.2967632947436702,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3582585215475128,
+          "rotational_ke": 0.3557750939486177,
+          "rotational_length_over_ell": 1.4200447364751176,
+          "low_mode_energy_fraction": 0.02484657342739558
+        },
+        "breeze": {
+          "skewness": 0.24770236473041404,
+          "vorticity_rms": 0.6039159427762963,
+          "hmin": 0.6236019508081371,
+          "hmax": 1.2205013077515077,
+          "hmean": 1.000000000188046,
+          "horizontal_ke_proxy": 0.2538367014904811,
+          "rotational_ke": 0.25371557684223756,
+          "rotational_length_over_ell": 1.515900468388079,
+          "low_mode_energy_fraction": 0.03946932277120567
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.847058875468327,
+          "vorticity_relative_L2": 1.0139439013305642,
+          "vorticity_correlation": 0.3814077710323628,
+          "height_anomaly_relative_L2": 0.752389570884445,
+          "height_correlation": 0.6814562196376784,
+          "height_absolute_rms": 0.08577654527627881
+        }
+      },
+      {
+        "turnovers": 22.0,
+        "shallow_water": {
+          "skewness": -0.4629358820039039,
+          "vorticity_rms": 0.7502490689581127,
+          "hmin": 0.49224340839152725,
+          "hmax": 1.2939398884586946,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.35739224105283085,
+          "rotational_ke": 0.35478799196969923,
+          "rotational_length_over_ell": 1.4324524120712536,
+          "low_mode_energy_fraction": 0.025908930930096778
+        },
+        "breeze": {
+          "skewness": 0.2510071861740753,
+          "vorticity_rms": 0.5967500721370512,
+          "hmin": 0.6314730225707295,
+          "hmax": 1.2189564203877021,
+          "hmean": 1.0000000001931426,
+          "horizontal_ke_proxy": 0.2515858700961476,
+          "rotational_ke": 0.2514233499973715,
+          "rotational_length_over_ell": 1.5295201938515512,
+          "low_mode_energy_fraction": 0.041470001163597094
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8588248855363844,
+          "vorticity_relative_L2": 1.0227071356164372,
+          "vorticity_correlation": 0.36882920959618437,
+          "height_anomaly_relative_L2": 0.7663305825883258,
+          "height_correlation": 0.6704123756604823,
+          "height_absolute_rms": 0.08750999023274084
+        }
+      },
+      {
+        "turnovers": 22.5,
+        "shallow_water": {
+          "skewness": -0.47962115759113005,
+          "vorticity_rms": 0.7437402181184047,
+          "hmin": 0.4753585968938359,
+          "hmax": 1.2921255539875132,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3564775174005726,
+          "rotational_ke": 0.35374253228281216,
+          "rotational_length_over_ell": 1.4454469154243006,
+          "low_mode_energy_fraction": 0.027077848159612342
+        },
+        "breeze": {
+          "skewness": 0.2550869319493179,
+          "vorticity_rms": 0.5896630242132382,
+          "hmin": 0.6348496989203316,
+          "hmax": 1.2234511964959474,
+          "hmean": 1.0000000001985068,
+          "horizontal_ke_proxy": 0.24942669980621304,
+          "rotational_ke": 0.24927808416806313,
+          "rotational_length_over_ell": 1.5435220506313656,
+          "low_mode_energy_fraction": 0.04346766697191104
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.870139018279848,
+          "vorticity_relative_L2": 1.03025160796879,
+          "vorticity_correlation": 0.3576839235568156,
+          "height_anomaly_relative_L2": 0.7786136616855193,
+          "height_correlation": 0.6605585257421489,
+          "height_absolute_rms": 0.08911593143864016
+        }
+      },
+      {
+        "turnovers": 23.0,
+        "shallow_water": {
+          "skewness": -0.495402656341483,
+          "vorticity_rms": 0.7375704453110599,
+          "hmin": 0.47362968453863385,
+          "hmax": 1.2889182600711986,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.35559020322871304,
+          "rotational_ke": 0.3527106691326664,
+          "rotational_length_over_ell": 1.4578279748814522,
+          "low_mode_energy_fraction": 0.02830200784904158
+        },
+        "breeze": {
+          "skewness": 0.2627409769394439,
+          "vorticity_rms": 0.5830666918492353,
+          "hmin": 0.6395853913865497,
+          "hmax": 1.2269652607995756,
+          "hmean": 1.0000000002033833,
+          "horizontal_ke_proxy": 0.24770450444757572,
+          "rotational_ke": 0.24764640558535994,
+          "rotational_length_over_ell": 1.5576412761250533,
+          "low_mode_energy_fraction": 0.04518717890639775
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8813375740709759,
+          "vorticity_relative_L2": 1.0373654041532958,
+          "vorticity_correlation": 0.3471119634296467,
+          "height_anomaly_relative_L2": 0.7886011613962925,
+          "height_correlation": 0.6520182167084576,
+          "height_absolute_rms": 0.09046664215700012
+        }
+      },
+      {
+        "turnovers": 23.5,
+        "shallow_water": {
+          "skewness": -0.5124965866096794,
+          "vorticity_rms": 0.7316574330778564,
+          "hmin": 0.47204606363588625,
+          "hmax": 1.2782242245019002,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3546539877270928,
+          "rotational_ke": 0.3515421410869093,
+          "rotational_length_over_ell": 1.46895769407857,
+          "low_mode_energy_fraction": 0.029527448306658214
+        },
+        "breeze": {
+          "skewness": 0.2729720301913025,
+          "vorticity_rms": 0.5768202974326312,
+          "hmin": 0.6373355864756162,
+          "hmax": 1.2286360827135911,
+          "hmean": 1.0000000002081626,
+          "horizontal_ke_proxy": 0.246341621861385,
+          "rotational_ke": 0.24629007507554168,
+          "rotational_length_over_ell": 1.5715119863484008,
+          "low_mode_energy_fraction": 0.04660882590849437
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.8919252606205221,
+          "vorticity_relative_L2": 1.0440685921284536,
+          "vorticity_correlation": 0.3370577158627759,
+          "height_anomaly_relative_L2": 0.7982568553176494,
+          "height_correlation": 0.6430056868851991,
+          "height_absolute_rms": 0.09183998097138729
+        }
+      },
+      {
+        "turnovers": 24.0,
+        "shallow_water": {
+          "skewness": -0.5301168911055757,
+          "vorticity_rms": 0.7257749175176217,
+          "hmin": 0.45127101470501385,
+          "hmax": 1.2643311359518885,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3534839472907279,
+          "rotational_ke": 0.35022314816537714,
+          "rotational_length_over_ell": 1.4791010954559212,
+          "low_mode_energy_fraction": 0.03068122244626515
+        },
+        "breeze": {
+          "skewness": 0.285733937845166,
+          "vorticity_rms": 0.5709569087940909,
+          "hmin": 0.6329135246288526,
+          "hmax": 1.2149134000522084,
+          "hmean": 1.0000000002129699,
+          "horizontal_ke_proxy": 0.24500899996313497,
+          "rotational_ke": 0.24497466213642968,
+          "rotational_length_over_ell": 1.5843307420106922,
+          "low_mode_energy_fraction": 0.04789256707694006
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9024474375160679,
+          "vorticity_relative_L2": 1.0516953695586844,
+          "vorticity_correlation": 0.3259315906494087,
+          "height_anomaly_relative_L2": 0.8068727553815641,
+          "height_correlation": 0.6345152431999028,
+          "height_absolute_rms": 0.09326058190787635
+        }
+      },
+      {
+        "turnovers": 24.5,
+        "shallow_water": {
+          "skewness": -0.5488573727738129,
+          "vorticity_rms": 0.7200147290345409,
+          "hmin": 0.43508876433653465,
+          "hmax": 1.270849180016192,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.35237566060607634,
+          "rotational_ke": 0.34897354799835645,
+          "rotational_length_over_ell": 1.48823237180548,
+          "low_mode_energy_fraction": 0.03161250969776706
+        },
+        "breeze": {
+          "skewness": 0.29878539767770934,
+          "vorticity_rms": 0.5653476593141847,
+          "hmin": 0.6292193870529211,
+          "hmax": 1.2156174588586974,
+          "hmean": 1.0000000002180194,
+          "horizontal_ke_proxy": 0.2434971547419289,
+          "rotational_ke": 0.24348813623229804,
+          "rotational_length_over_ell": 1.5959440866053252,
+          "low_mode_energy_fraction": 0.04923403044870745
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9127698697385667,
+          "vorticity_relative_L2": 1.0591708881644246,
+          "vorticity_correlation": 0.3150062048638629,
+          "height_anomaly_relative_L2": 0.815942687832732,
+          "height_correlation": 0.6260423678003341,
+          "height_absolute_rms": 0.09471448893365497
+        }
+      },
+      {
+        "turnovers": 25.0,
+        "shallow_water": {
+          "skewness": -0.5646532945085053,
+          "vorticity_rms": 0.7145306586453042,
+          "hmin": 0.41957586259143664,
+          "hmax": 1.2687516148698026,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.35144274908502304,
+          "rotational_ke": 0.34792379658251704,
+          "rotational_length_over_ell": 1.4966521868928875,
+          "low_mode_energy_fraction": 0.03229606221251703
+        },
+        "breeze": {
+          "skewness": 0.30921031981505126,
+          "vorticity_rms": 0.5597403513986888,
+          "hmin": 0.6284820868153912,
+          "hmax": 1.21132926690283,
+          "hmean": 1.0000000002231355,
+          "horizontal_ke_proxy": 0.24184592834346394,
+          "rotational_ke": 0.24183957961674674,
+          "rotational_length_over_ell": 1.6069044682064073,
+          "low_mode_energy_fraction": 0.05072060848753784
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9225005061523939,
+          "vorticity_relative_L2": 1.0657552092985805,
+          "vorticity_correlation": 0.3049850908061539,
+          "height_anomaly_relative_L2": 0.8256670999310214,
+          "height_correlation": 0.6176091594665976,
+          "height_absolute_rms": 0.09614374853427853
+        }
+      },
+      {
+        "turnovers": 25.5,
+        "shallow_water": {
+          "skewness": -0.5804834141175543,
+          "vorticity_rms": 0.7090462909772052,
+          "hmin": 0.4233020608377716,
+          "hmax": 1.2696493176459769,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.3504108729931458,
+          "rotational_ke": 0.34676843535818075,
+          "rotational_length_over_ell": 1.504830390447886,
+          "low_mode_energy_fraction": 0.032837487798087046
+        },
+        "breeze": {
+          "skewness": 0.32144870577742324,
+          "vorticity_rms": 0.5545811457173898,
+          "hmin": 0.6253131086400904,
+          "hmax": 1.2143525532553998,
+          "hmean": 1.0000000002280975,
+          "horizontal_ke_proxy": 0.24030698232888562,
+          "rotational_ke": 0.24028593274073262,
+          "rotational_length_over_ell": 1.6171893129497468,
+          "low_mode_energy_fraction": 0.05226219334142996
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9315218628369206,
+          "vorticity_relative_L2": 1.0715171961570742,
+          "vorticity_correlation": 0.296369192753727,
+          "height_anomaly_relative_L2": 0.8353746272187279,
+          "height_correlation": 0.6088723674200988,
+          "height_absolute_rms": 0.09764219475370002
+        }
+      },
+      {
+        "turnovers": 26.0,
+        "shallow_water": {
+          "skewness": -0.5959148665960604,
+          "vorticity_rms": 0.7036360631242186,
+          "hmin": 0.43053109458536387,
+          "hmax": 1.2710734018077205,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3492050449207373,
+          "rotational_ke": 0.3453711210037905,
+          "rotational_length_over_ell": 1.5133501254675719,
+          "low_mode_energy_fraction": 0.03349966174311363
+        },
+        "breeze": {
+          "skewness": 0.3335158479729718,
+          "vorticity_rms": 0.549733507665803,
+          "hmin": 0.6244344334978231,
+          "hmax": 1.2204268844157427,
+          "hmean": 1.000000000233254,
+          "horizontal_ke_proxy": 0.2389831175925272,
+          "rotational_ke": 0.23892712301329644,
+          "rotational_length_over_ell": 1.6273909932887611,
+          "low_mode_energy_fraction": 0.05377683148067712
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9405929068971511,
+          "vorticity_relative_L2": 1.077221491011523,
+          "vorticity_correlation": 0.2879810725236123,
+          "height_anomaly_relative_L2": 0.8422954300019739,
+          "height_correlation": 0.6020508006778585,
+          "height_absolute_rms": 0.09894487278508265
+        }
+      },
+      {
+        "turnovers": 26.5,
+        "shallow_water": {
+          "skewness": -0.6106790549871766,
+          "vorticity_rms": 0.6982650518322726,
+          "hmin": 0.4311040771408827,
+          "hmax": 1.2722822925227681,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.34784963338257385,
+          "rotational_ke": 0.3438206700160883,
+          "rotational_length_over_ell": 1.5229004332564038,
+          "low_mode_energy_fraction": 0.034594899131214586
+        },
+        "breeze": {
+          "skewness": 0.34025211382254594,
+          "vorticity_rms": 0.5451309611202061,
+          "hmin": 0.6300276097323537,
+          "hmax": 1.220068397180883,
+          "hmean": 1.0000000002381486,
+          "horizontal_ke_proxy": 0.2378662760658155,
+          "rotational_ke": 0.2377644739389442,
+          "rotational_length_over_ell": 1.6384917274236521,
+          "low_mode_energy_fraction": 0.055378315340651435
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9503355680821725,
+          "vorticity_relative_L2": 1.0841825530770526,
+          "vorticity_correlation": 0.2779775257075349,
+          "height_anomaly_relative_L2": 0.8467067894520519,
+          "height_correlation": 0.5970299126769418,
+          "height_absolute_rms": 0.10006030989829619
+        }
+      },
+      {
+        "turnovers": 27.0,
+        "shallow_water": {
+          "skewness": -0.6240033986424731,
+          "vorticity_rms": 0.6931099725237151,
+          "hmin": 0.43777312895527815,
+          "hmax": 1.2810200118588704,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.34651717660206616,
+          "rotational_ke": 0.34237401257164923,
+          "rotational_length_over_ell": 1.5336873030862774,
+          "low_mode_energy_fraction": 0.0361958804605134
+        },
+        "breeze": {
+          "skewness": 0.341517632636216,
+          "vorticity_rms": 0.5404979891165902,
+          "hmin": 0.6280958809684865,
+          "hmax": 1.2194264424159995,
+          "hmean": 1.0000000002432738,
+          "horizontal_ke_proxy": 0.2368093711924128,
+          "rotational_ke": 0.23672453313050418,
+          "rotational_length_over_ell": 1.6510464163236274,
+          "low_mode_energy_fraction": 0.05713362195025899
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.959868456486511,
+          "vorticity_relative_L2": 1.0910066456101604,
+          "vorticity_correlation": 0.2678946784478056,
+          "height_anomaly_relative_L2": 0.8519505506190178,
+          "height_correlation": 0.5912333460170964,
+          "height_absolute_rms": 0.10126182707722445
+        }
+      },
+      {
+        "turnovers": 27.5,
+        "shallow_water": {
+          "skewness": -0.6372929805446175,
+          "vorticity_rms": 0.6879919640543077,
+          "hmin": 0.4459335279150326,
+          "hmax": 1.2754174547510237,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3453663932727352,
+          "rotational_ke": 0.3411092414535575,
+          "rotational_length_over_ell": 1.545349562966785,
+          "low_mode_energy_fraction": 0.03815622963146655
+        },
+        "breeze": {
+          "skewness": 0.34104513734520275,
+          "vorticity_rms": 0.5359158751052839,
+          "hmin": 0.6205682159773032,
+          "hmax": 1.2200594005405838,
+          "hmean": 1.0000000002486522,
+          "horizontal_ke_proxy": 0.23575658327239715,
+          "rotational_ke": 0.23575633348851494,
+          "rotational_length_over_ell": 1.6645681195668283,
+          "low_mode_energy_fraction": 0.059012297371383214
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.968277470115452,
+          "vorticity_relative_L2": 1.0967426132828362,
+          "vorticity_correlation": 0.2592756873525862,
+          "height_anomaly_relative_L2": 0.8606832059746975,
+          "height_correlation": 0.5824354487180765,
+          "height_absolute_rms": 0.10276599776977528
+        }
+      },
+      {
+        "turnovers": 28.0,
+        "shallow_water": {
+          "skewness": -0.6486978334683289,
+          "vorticity_rms": 0.6831823373384018,
+          "hmin": 0.44832411604398936,
+          "hmax": 1.2642847846341656,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.34449534024776723,
+          "rotational_ke": 0.3400658306319717,
+          "rotational_length_over_ell": 1.557036077053913,
+          "low_mode_energy_fraction": 0.04019660209675533
+        },
+        "breeze": {
+          "skewness": 0.34073839302069375,
+          "vorticity_rms": 0.5315868857500733,
+          "hmin": 0.622684101319562,
+          "hmax": 1.2209776120223919,
+          "hmean": 1.0000000002536586,
+          "horizontal_ke_proxy": 0.23483997113436753,
+          "rotational_ke": 0.23485780267797113,
+          "rotational_length_over_ell": 1.677524769767298,
+          "low_mode_energy_fraction": 0.060832828989203065
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9754311189935978,
+          "vorticity_relative_L2": 1.1009688487285894,
+          "vorticity_correlation": 0.2527383181122034,
+          "height_anomaly_relative_L2": 0.8731240346733468,
+          "height_correlation": 0.5701398893233767,
+          "height_absolute_rms": 0.10454416889692807
+        }
+      },
+      {
+        "turnovers": 28.5,
+        "shallow_water": {
+          "skewness": -0.6563116992071928,
+          "vorticity_rms": 0.678799024307015,
+          "hmin": 0.46380597162692205,
+          "hmax": 1.2682157534592442,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.34383639135189176,
+          "rotational_ke": 0.3393240285865392,
+          "rotational_length_over_ell": 1.568188035038288,
+          "low_mode_energy_fraction": 0.04206150355993078
+        },
+        "breeze": {
+          "skewness": 0.34616582042477057,
+          "vorticity_rms": 0.5278438568027243,
+          "hmin": 0.6218666302726282,
+          "hmax": 1.2262274627943834,
+          "hmean": 1.000000000258721,
+          "horizontal_ke_proxy": 0.23417941636703513,
+          "rotational_ke": 0.23414363790246823,
+          "rotational_length_over_ell": 1.6884118695484864,
+          "low_mode_energy_fraction": 0.062292501272943016
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.982164639294363,
+          "vorticity_relative_L2": 1.1043018142892476,
+          "vorticity_correlation": 0.24768162525784054,
+          "height_anomaly_relative_L2": 0.8849722872097138,
+          "height_correlation": 0.5580558520838864,
+          "height_absolute_rms": 0.10613219107467846
+        }
+      },
+      {
+        "turnovers": 29.0,
+        "shallow_water": {
+          "skewness": -0.6647265333342526,
+          "vorticity_rms": 0.674516355602654,
+          "hmin": 0.463750405324281,
+          "hmax": 1.2741166024524258,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.34305311933283783,
+          "rotational_ke": 0.33839627070093514,
+          "rotational_length_over_ell": 1.5782806076256264,
+          "low_mode_energy_fraction": 0.04362863279217729
+        },
+        "breeze": {
+          "skewness": 0.34713886966984203,
+          "vorticity_rms": 0.5240553231070959,
+          "hmin": 0.6180351202081624,
+          "hmax": 1.2355909665969849,
+          "hmean": 1.0000000002637837,
+          "horizontal_ke_proxy": 0.23353875329875146,
+          "rotational_ke": 0.23342516903257574,
+          "rotational_length_over_ell": 1.6981393434582972,
+          "low_mode_energy_fraction": 0.06345010558024568
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9894250557541983,
+          "vorticity_relative_L2": 1.107336650473324,
+          "vorticity_correlation": 0.2428990010870325,
+          "height_anomaly_relative_L2": 0.8938033086753808,
+          "height_correlation": 0.5487118980360561,
+          "height_absolute_rms": 0.10745229049130459
+        }
+      },
+      {
+        "turnovers": 29.5,
+        "shallow_water": {
+          "skewness": -0.671291535376152,
+          "vorticity_rms": 0.6704439525698818,
+          "hmin": 0.4707452371664456,
+          "hmax": 1.2819699132561477,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3418635832263634,
+          "rotational_ke": 0.33699867174362347,
+          "rotational_length_over_ell": 1.5868714263036787,
+          "low_mode_energy_fraction": 0.04492034956503424
+        },
+        "breeze": {
+          "skewness": 0.3443763775937127,
+          "vorticity_rms": 0.5201634532902798,
+          "hmin": 0.6186103298267452,
+          "hmax": 1.245265999442268,
+          "hmean": 1.0000000002649854,
+          "horizontal_ke_proxy": 0.23272003205942188,
+          "rotational_ke": 0.23263643287719787,
+          "rotational_length_over_ell": 1.7074556359354798,
+          "low_mode_energy_fraction": 0.06455657394033158
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.9977230272312602,
+          "vorticity_relative_L2": 1.1108900730814315,
+          "vorticity_correlation": 0.2370726846754422,
+          "height_anomaly_relative_L2": 0.8987314215486654,
+          "height_correlation": 0.542988254040302,
+          "height_absolute_rms": 0.1085846902152118
+        }
+      },
+      {
+        "turnovers": 30.0,
+        "shallow_water": {
+          "skewness": -0.6842878934326478,
+          "vorticity_rms": 0.6662573685184682,
+          "hmin": 0.4786852684926526,
+          "hmax": 1.2877156841484936,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.3403502815752282,
+          "rotational_ke": 0.3352890509515833,
+          "rotational_length_over_ell": 1.594996158514714,
+          "low_mode_energy_fraction": 0.046065063516105585
+        },
+        "breeze": {
+          "skewness": 0.34530757369844745,
+          "vorticity_rms": 0.5163043814777657,
+          "hmin": 0.6100227266983559,
+          "hmax": 1.2399018866456506,
+          "hmean": 1.0000000002651348,
+          "horizontal_ke_proxy": 0.23173077446602228,
+          "rotational_ke": 0.23165562433601805,
+          "rotational_length_over_ell": 1.7166228917237822,
+          "low_mode_energy_fraction": 0.06565039736029284
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0066094495052795,
+          "vorticity_relative_L2": 1.115601094934758,
+          "vorticity_correlation": 0.22966800450728228,
+          "height_anomaly_relative_L2": 0.9011633091235492,
+          "height_correlation": 0.539603514797852,
+          "height_absolute_rms": 0.10964029527073983
+        }
+      },
+      {
+        "turnovers": 30.5,
+        "shallow_water": {
+          "skewness": -0.6963217575294002,
+          "vorticity_rms": 0.6622916054978222,
+          "hmin": 0.4885013143492438,
+          "hmax": 1.2886332449557505,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.339047600545761,
+          "rotational_ke": 0.3338507591091691,
+          "rotational_length_over_ell": 1.603274020204567,
+          "low_mode_energy_fraction": 0.04729594235021731
+        },
+        "breeze": {
+          "skewness": 0.3457304972354112,
+          "vorticity_rms": 0.5123619719883706,
+          "hmin": 0.6011963914162336,
+          "hmax": 1.2352580382550002,
+          "hmean": 1.0000000002654397,
+          "horizontal_ke_proxy": 0.23074377656167785,
+          "rotational_ke": 0.23056378243996914,
+          "rotational_length_over_ell": 1.7260951916730092,
+          "low_mode_energy_fraction": 0.06670972049788793
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0152892097492423,
+          "vorticity_relative_L2": 1.120758109242167,
+          "vorticity_correlation": 0.22129021039435878,
+          "height_anomaly_relative_L2": 0.9046855960333521,
+          "height_correlation": 0.5354925011175067,
+          "height_absolute_rms": 0.11069650175139484
+        }
+      },
+      {
+        "turnovers": 31.0,
+        "shallow_water": {
+          "skewness": -0.7054549173885842,
+          "vorticity_rms": 0.6588157447693499,
+          "hmin": 0.501876802203636,
+          "hmax": 1.2933970955274106,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.33825656004956245,
+          "rotational_ke": 0.33298335790657296,
+          "rotational_length_over_ell": 1.6120021817894998,
+          "low_mode_energy_fraction": 0.048811427600093646
+        },
+        "breeze": {
+          "skewness": 0.3484762177588548,
+          "vorticity_rms": 0.508887395202272,
+          "hmin": 0.6121560859398198,
+          "hmax": 1.226672535684564,
+          "hmean": 1.0000000002658884,
+          "horizontal_ke_proxy": 0.2301426679800154,
+          "rotational_ke": 0.2298842912401624,
+          "rotational_length_over_ell": 1.7353725816535301,
+          "low_mode_energy_fraction": 0.06763223358219154
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0233859002542318,
+          "vorticity_relative_L2": 1.1260039707705116,
+          "vorticity_correlation": 0.21280915984692525,
+          "height_anomaly_relative_L2": 0.9108466721243974,
+          "height_correlation": 0.5286763924616389,
+          "height_absolute_rms": 0.11174695368205254
+        }
+      },
+      {
+        "turnovers": 31.5,
+        "shallow_water": {
+          "skewness": -0.7180875545781868,
+          "vorticity_rms": 0.6552732373696396,
+          "hmin": 0.5080439025151436,
+          "hmax": 1.2952268111354213,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.33774423815978827,
+          "rotational_ke": 0.33231102807657886,
+          "rotational_length_over_ell": 1.6219006212049463,
+          "low_mode_energy_fraction": 0.0507362681589108
+        },
+        "breeze": {
+          "skewness": 0.3514760702381527,
+          "vorticity_rms": 0.5057550813297651,
+          "hmin": 0.6121618186252371,
+          "hmax": 1.2324285847103704,
+          "hmean": 1.0000000002664282,
+          "horizontal_ke_proxy": 0.22993188606956314,
+          "rotational_ke": 0.22964667137374584,
+          "rotational_length_over_ell": 1.7450240123462049,
+          "low_mode_energy_fraction": 0.06849989773480798
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0309008733976777,
+          "vorticity_relative_L2": 1.1309608265336923,
+          "vorticity_correlation": 0.20512382317540967,
+          "height_anomaly_relative_L2": 0.9187817005768899,
+          "height_correlation": 0.5195216807506055,
+          "height_absolute_rms": 0.11284005587819672
+        }
+      },
+      {
+        "turnovers": 32.0,
+        "shallow_water": {
+          "skewness": -0.7301229501877784,
+          "vorticity_rms": 0.6518898726784731,
+          "hmin": 0.5175138057890182,
+          "hmax": 1.2974395322156629,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3373937706745035,
+          "rotational_ke": 0.33173482406907506,
+          "rotational_length_over_ell": 1.6325938363309147,
+          "low_mode_energy_fraction": 0.05307759266425745
+        },
+        "breeze": {
+          "skewness": 0.3510457352184219,
+          "vorticity_rms": 0.5024040204666587,
+          "hmin": 0.6117531512505047,
+          "hmax": 1.2399323039634205,
+          "hmean": 1.000000000267035,
+          "horizontal_ke_proxy": 0.229660066035179,
+          "rotational_ke": 0.22939655163346406,
+          "rotational_length_over_ell": 1.75588187529231,
+          "low_mode_energy_fraction": 0.06960883996508595
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0375692312230547,
+          "vorticity_relative_L2": 1.1339761113300144,
+          "vorticity_correlation": 0.19985956033284763,
+          "height_anomaly_relative_L2": 0.9284404120408819,
+          "height_correlation": 0.5089017271575901,
+          "height_absolute_rms": 0.11404463436017032
+        }
+      },
+      {
+        "turnovers": 32.5,
+        "shallow_water": {
+          "skewness": -0.7400479207155835,
+          "vorticity_rms": 0.648712922985299,
+          "hmin": 0.5232588239986762,
+          "hmax": 1.3036364893388634,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3370593889606616,
+          "rotational_ke": 0.331134039767074,
+          "rotational_length_over_ell": 1.6434167214235413,
+          "low_mode_energy_fraction": 0.0557716756812718
+        },
+        "breeze": {
+          "skewness": 0.34923952627990984,
+          "vorticity_rms": 0.4988873376307476,
+          "hmin": 0.6131531460115899,
+          "hmax": 1.2369466689856166,
+          "hmean": 1.0000000002676763,
+          "horizontal_ke_proxy": 0.22921808508879066,
+          "rotational_ke": 0.2289211983265824,
+          "rotational_length_over_ell": 1.7675079268963834,
+          "low_mode_energy_fraction": 0.07106473747601774
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.04367952127075,
+          "vorticity_relative_L2": 1.1352679228170286,
+          "vorticity_correlation": 0.19673313253576982,
+          "height_anomaly_relative_L2": 0.9384842643425555,
+          "height_correlation": 0.49825462924015346,
+          "height_absolute_rms": 0.11529406731117965
+        }
+      },
+      {
+        "turnovers": 33.0,
+        "shallow_water": {
+          "skewness": -0.7525778637048282,
+          "vorticity_rms": 0.6454131418663692,
+          "hmin": 0.5213809747144693,
+          "hmax": 1.3105242880326233,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3364894968258274,
+          "rotational_ke": 0.33029121836288244,
+          "rotational_length_over_ell": 1.6541136671062444,
+          "low_mode_energy_fraction": 0.05864204509841131
+        },
+        "breeze": {
+          "skewness": 0.3477182847757955,
+          "vorticity_rms": 0.4955457284821846,
+          "hmin": 0.615055579269034,
+          "hmax": 1.2421498242256932,
+          "hmean": 1.000000000268382,
+          "horizontal_ke_proxy": 0.22877510942005239,
+          "rotational_ke": 0.22841578889333358,
+          "rotational_length_over_ell": 1.7788950416905855,
+          "low_mode_energy_fraction": 0.07260217730917316
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0496845906819405,
+          "vorticity_relative_L2": 1.135183857117336,
+          "vorticity_correlation": 0.19592996383700279,
+          "height_anomaly_relative_L2": 0.948324594464016,
+          "height_correlation": 0.48727726716932224,
+          "height_absolute_rms": 0.11668584009990875
+        }
+      },
+      {
+        "turnovers": 33.5,
+        "shallow_water": {
+          "skewness": -0.7695460311847182,
+          "vorticity_rms": 0.6418485188798826,
+          "hmin": 0.5252020148389496,
+          "hmax": 1.3131814881652206,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3356741485817025,
+          "rotational_ke": 0.3292642644763193,
+          "rotational_length_over_ell": 1.664517214625291,
+          "low_mode_energy_fraction": 0.06141273160052296
+        },
+        "breeze": {
+          "skewness": 0.34491562083873323,
+          "vorticity_rms": 0.4924206316396107,
+          "hmin": 0.6208100836919112,
+          "hmax": 1.2426551434950583,
+          "hmean": 1.0000000002691962,
+          "horizontal_ke_proxy": 0.22839232733006348,
+          "rotational_ke": 0.22798880141484815,
+          "rotational_length_over_ell": 1.7889387097324376,
+          "low_mode_energy_fraction": 0.07387346981466392
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0563999084988258,
+          "vorticity_relative_L2": 1.134774239692887,
+          "vorticity_correlation": 0.19608536536925122,
+          "height_anomaly_relative_L2": 0.9565239317064401,
+          "height_correlation": 0.4773679089883895,
+          "height_absolute_rms": 0.11805034549457201
+        }
+      },
+      {
+        "turnovers": 34.0,
+        "shallow_water": {
+          "skewness": -0.7847626407204714,
+          "vorticity_rms": 0.6384470816918237,
+          "hmin": 0.5259610974757503,
+          "hmax": 1.3105017070273202,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3349017169221321,
+          "rotational_ke": 0.3283118004032477,
+          "rotational_length_over_ell": 1.674065166619914,
+          "low_mode_energy_fraction": 0.06379357836215477
+        },
+        "breeze": {
+          "skewness": 0.34407668085971227,
+          "vorticity_rms": 0.4895316311857486,
+          "hmin": 0.6208540682960808,
+          "hmax": 1.2438993435488146,
+          "hmean": 1.0000000002700362,
+          "horizontal_ke_proxy": 0.22803955313487703,
+          "rotational_ke": 0.22754427332183036,
+          "rotational_length_over_ell": 1.7972843699509817,
+          "low_mode_energy_fraction": 0.07474693862545079
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0638798778500624,
+          "vorticity_relative_L2": 1.1353784103531535,
+          "vorticity_correlation": 0.19486508269253128,
+          "height_anomaly_relative_L2": 0.9627404746472156,
+          "height_correlation": 0.4695884084644635,
+          "height_absolute_rms": 0.11915034303747248
+        }
+      },
+      {
+        "turnovers": 34.5,
+        "shallow_water": {
+          "skewness": -0.7988949346817705,
+          "vorticity_rms": 0.635258283436538,
+          "hmin": 0.5242875402697472,
+          "hmax": 1.3029490090834437,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3342489317528001,
+          "rotational_ke": 0.3274535519077991,
+          "rotational_length_over_ell": 1.6828013231630274,
+          "low_mode_energy_fraction": 0.06573854492387984
+        },
+        "breeze": {
+          "skewness": 0.3411455482680206,
+          "vorticity_rms": 0.48657321654367847,
+          "hmin": 0.6124630852047931,
+          "hmax": 1.2528771776899157,
+          "hmean": 1.000000000270849,
+          "horizontal_ke_proxy": 0.22751287450872631,
+          "rotational_ke": 0.2269207967820247,
+          "rotational_length_over_ell": 1.805294107947376,
+          "low_mode_energy_fraction": 0.07545941318914531
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.070897139638405,
+          "vorticity_relative_L2": 1.1365089501842487,
+          "vorticity_correlation": 0.19258544015171167,
+          "height_anomaly_relative_L2": 0.9713083886559875,
+          "height_correlation": 0.45991790375392044,
+          "height_absolute_rms": 0.120464669149414
+        }
+      },
+      {
+        "turnovers": 35.0,
+        "shallow_water": {
+          "skewness": -0.8147133121209427,
+          "vorticity_rms": 0.6320827259316887,
+          "hmin": 0.5208734608290335,
+          "hmax": 1.3139354840197022,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3336043995208015,
+          "rotational_ke": 0.32657379112006024,
+          "rotational_length_over_ell": 1.6913537360040962,
+          "low_mode_energy_fraction": 0.06758809667521848
+        },
+        "breeze": {
+          "skewness": 0.33770651318378486,
+          "vorticity_rms": 0.4834607616136715,
+          "hmin": 0.6164732543549407,
+          "hmax": 1.246669888643153,
+          "hmean": 1.000000000271712,
+          "horizontal_ke_proxy": 0.2267714642078434,
+          "rotational_ke": 0.22619764921633523,
+          "rotational_length_over_ell": 1.8137947811153636,
+          "low_mode_energy_fraction": 0.0761387266735314
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0773719965197774,
+          "vorticity_relative_L2": 1.1382854673250937,
+          "vorticity_correlation": 0.18913780692948004,
+          "height_anomaly_relative_L2": 0.9830094394301145,
+          "height_correlation": 0.4472331677935161,
+          "height_absolute_rms": 0.12216703139401004
+        }
+      },
+      {
+        "turnovers": 35.5,
+        "shallow_water": {
+          "skewness": -0.8322230348051302,
+          "vorticity_rms": 0.6289397477068684,
+          "hmin": 0.517862602001784,
+          "hmax": 1.3195801406402974,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.33287605653321334,
+          "rotational_ke": 0.32559847233293193,
+          "rotational_length_over_ell": 1.7000549725378493,
+          "low_mode_energy_fraction": 0.06964574082006868
+        },
+        "breeze": {
+          "skewness": 0.33416828353465233,
+          "vorticity_rms": 0.480496174810513,
+          "hmin": 0.6120162987039298,
+          "hmax": 1.242926147368329,
+          "hmean": 1.0000000002726128,
+          "horizontal_ke_proxy": 0.22619640175288278,
+          "rotational_ke": 0.22557331269920036,
+          "rotational_length_over_ell": 1.8225426510193425,
+          "low_mode_energy_fraction": 0.0768703451093071
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0839637913397981,
+          "vorticity_relative_L2": 1.1409607849903345,
+          "vorticity_correlation": 0.18447583118729935,
+          "height_anomaly_relative_L2": 0.9945355991855971,
+          "height_correlation": 0.43392715762612466,
+          "height_absolute_rms": 0.12392378927881523
+        }
+      },
+      {
+        "turnovers": 36.0,
+        "shallow_water": {
+          "skewness": -0.8500997678271964,
+          "vorticity_rms": 0.6257623003991638,
+          "hmin": 0.5116389455440907,
+          "hmax": 1.3263508452974924,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3320148563337815,
+          "rotational_ke": 0.3244154171034587,
+          "rotational_length_over_ell": 1.7089175377254033,
+          "low_mode_energy_fraction": 0.07205439291328934
+        },
+        "breeze": {
+          "skewness": 0.33466014869149524,
+          "vorticity_rms": 0.4778578332166576,
+          "hmin": 0.6149375985172084,
+          "hmax": 1.2398922594758595,
+          "hmean": 1.0000000002735265,
+          "horizontal_ke_proxy": 0.22589779781298575,
+          "rotational_ke": 0.22516758107533896,
+          "rotational_length_over_ell": 1.8314487878809724,
+          "low_mode_energy_fraction": 0.07781056731169707
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0908261916855972,
+          "vorticity_relative_L2": 1.1441175447144547,
+          "vorticity_correlation": 0.17949715788507437,
+          "height_anomaly_relative_L2": 1.0049602513557618,
+          "height_correlation": 0.4206863490666025,
+          "height_absolute_rms": 0.12565551483876541
+        }
+      },
+      {
+        "turnovers": 36.5,
+        "shallow_water": {
+          "skewness": -0.865311063825074,
+          "vorticity_rms": 0.6226995444826099,
+          "hmin": 0.5105548610042948,
+          "hmax": 1.324799245491938,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3311218226722658,
+          "rotational_ke": 0.3231810422388205,
+          "rotational_length_over_ell": 1.717762378662628,
+          "low_mode_energy_fraction": 0.0748088893373062
+        },
+        "breeze": {
+          "skewness": 0.33364195042471234,
+          "vorticity_rms": 0.47512537796495213,
+          "hmin": 0.6207415965279856,
+          "hmax": 1.2425211092624855,
+          "hmean": 1.000000000274404,
+          "horizontal_ke_proxy": 0.2256392810303418,
+          "rotational_ke": 0.22484221382429076,
+          "rotational_length_over_ell": 1.8413850696861118,
+          "low_mode_energy_fraction": 0.07918992573434218
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.0979067481579023,
+          "vorticity_relative_L2": 1.1475769444828807,
+          "vorticity_correlation": 0.173818349944256,
+          "height_anomaly_relative_L2": 1.0137504923426257,
+          "height_correlation": 0.40899401876706754,
+          "height_absolute_rms": 0.12722399659521047
+        }
+      },
+      {
+        "turnovers": 37.0,
+        "shallow_water": {
+          "skewness": -0.8807732332648749,
+          "vorticity_rms": 0.6196538268047918,
+          "hmin": 0.5080598283573303,
+          "hmax": 1.3164702273457147,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.33020056349857607,
+          "rotational_ke": 0.32195747283329773,
+          "rotational_length_over_ell": 1.727247644925861,
+          "low_mode_energy_fraction": 0.0778754766022754
+        },
+        "breeze": {
+          "skewness": 0.327919385327345,
+          "vorticity_rms": 0.47220916053250633,
+          "hmin": 0.6177194467893128,
+          "hmax": 1.2396009129659398,
+          "hmean": 1.0000000002753517,
+          "horizontal_ke_proxy": 0.22523652116000162,
+          "rotational_ke": 0.22441815056747888,
+          "rotational_length_over_ell": 1.8520013796330286,
+          "low_mode_energy_fraction": 0.08087457505483708
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1050617813836419,
+          "vorticity_relative_L2": 1.1512701293294003,
+          "vorticity_correlation": 0.16750938681156555,
+          "height_anomaly_relative_L2": 1.0219265926230003,
+          "height_correlation": 0.398181635649578,
+          "height_absolute_rms": 0.12874620582172935
+        }
+      },
+      {
+        "turnovers": 37.5,
+        "shallow_water": {
+          "skewness": -0.8964132302706364,
+          "vorticity_rms": 0.6166616555069657,
+          "hmin": 0.5012125544488069,
+          "hmax": 1.3187510579839943,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3293083919089446,
+          "rotational_ke": 0.3207949360372094,
+          "rotational_length_over_ell": 1.737791183892758,
+          "low_mode_energy_fraction": 0.0809829608680428
+        },
+        "breeze": {
+          "skewness": 0.3240877925543593,
+          "vorticity_rms": 0.4693532494453106,
+          "hmin": 0.6245858428900092,
+          "hmax": 1.244193279470809,
+          "hmean": 1.0000000002762757,
+          "horizontal_ke_proxy": 0.22464196500107272,
+          "rotational_ke": 0.22381869052947917,
+          "rotational_length_over_ell": 1.861845942863296,
+          "low_mode_energy_fraction": 0.08241155725294952
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1120492023821789,
+          "vorticity_relative_L2": 1.1555533216314975,
+          "vorticity_correlation": 0.16028986856942812,
+          "height_anomaly_relative_L2": 1.0313687586349,
+          "height_correlation": 0.386322785947969,
+          "height_absolute_rms": 0.1304264524456454
+        }
+      },
+      {
+        "turnovers": 38.0,
+        "shallow_water": {
+          "skewness": -0.9110330872152052,
+          "vorticity_rms": 0.6137664601091326,
+          "hmin": 0.49195586267150765,
+          "hmax": 1.3297670805928499,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3285836560930614,
+          "rotational_ke": 0.3198347456733752,
+          "rotational_length_over_ell": 1.7488884307297838,
+          "low_mode_energy_fraction": 0.08391782729915344
+        },
+        "breeze": {
+          "skewness": 0.32345130097781766,
+          "vorticity_rms": 0.46663117620213257,
+          "hmin": 0.6198287960631802,
+          "hmax": 1.2503000172041323,
+          "hmean": 1.0000000002771954,
+          "horizontal_ke_proxy": 0.2238761965870238,
+          "rotational_ke": 0.2229992045497888,
+          "rotational_length_over_ell": 1.870211491087614,
+          "low_mode_energy_fraction": 0.08349959840850454
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1184930735453082,
+          "vorticity_relative_L2": 1.1605184493732756,
+          "vorticity_correlation": 0.15205995720754673,
+          "height_anomaly_relative_L2": 1.043069655334342,
+          "height_correlation": 0.37260240513568077,
+          "height_absolute_rms": 0.13228450877874823
+        }
+      },
+      {
+        "turnovers": 38.5,
+        "shallow_water": {
+          "skewness": -0.923577680950229,
+          "vorticity_rms": 0.6109565040705047,
+          "hmin": 0.4894306362574486,
+          "hmax": 1.3287405667194487,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3281183393312708,
+          "rotational_ke": 0.3190971949230761,
+          "rotational_length_over_ell": 1.760118734274006,
+          "low_mode_energy_fraction": 0.0866435586567849
+        },
+        "breeze": {
+          "skewness": 0.3238779573848509,
+          "vorticity_rms": 0.4639394166763485,
+          "hmin": 0.6186710251889143,
+          "hmax": 1.259363979500351,
+          "hmean": 1.000000000278184,
+          "horizontal_ke_proxy": 0.2230650938440076,
+          "rotational_ke": 0.22204607605154364,
+          "rotational_length_over_ell": 1.8775505485583623,
+          "low_mode_energy_fraction": 0.08408289749594995
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.124141489398697,
+          "vorticity_relative_L2": 1.165340842263628,
+          "vorticity_correlation": 0.1439471089644206,
+          "height_anomaly_relative_L2": 1.05565865852633,
+          "height_correlation": 0.35847253055606493,
+          "height_absolute_rms": 0.13407619815943939
+        }
+      },
+      {
+        "turnovers": 39.0,
+        "shallow_water": {
+          "skewness": -0.9349986998389159,
+          "vorticity_rms": 0.608315876728063,
+          "hmin": 0.4830403144600932,
+          "hmax": 1.3404596900030075,
+          "hmean": 1.0000000000000002,
+          "horizontal_ke_proxy": 0.32773512157687107,
+          "rotational_ke": 0.31850199085451625,
+          "rotational_length_over_ell": 1.7706270720979405,
+          "low_mode_energy_fraction": 0.08900533564683927
+        },
+        "breeze": {
+          "skewness": 0.3243834454733793,
+          "vorticity_rms": 0.4613029473651518,
+          "hmin": 0.6199148597628897,
+          "hmax": 1.2614157548600717,
+          "hmean": 1.0000000002792928,
+          "horizontal_ke_proxy": 0.22231956660611335,
+          "rotational_ke": 0.22119391217644963,
+          "rotational_length_over_ell": 1.8845678607537302,
+          "low_mode_energy_fraction": 0.08421911005582941
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1295931490734819,
+          "vorticity_relative_L2": 1.1696181027178743,
+          "vorticity_correlation": 0.1365206211016103,
+          "height_anomaly_relative_L2": 1.0670277093937819,
+          "height_correlation": 0.34567440289195345,
+          "height_absolute_rms": 0.13566996333022746
+        }
+      },
+      {
+        "turnovers": 39.5,
+        "shallow_water": {
+          "skewness": -0.9456963856950276,
+          "vorticity_rms": 0.6057003093996866,
+          "hmin": 0.4790934401960656,
+          "hmax": 1.341794215375741,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3270535715367691,
+          "rotational_ke": 0.3176384598131916,
+          "rotational_length_over_ell": 1.7799822915829593,
+          "low_mode_energy_fraction": 0.09118798875951843
+        },
+        "breeze": {
+          "skewness": 0.3235123199400493,
+          "vorticity_rms": 0.4586534313297889,
+          "hmin": 0.6146547602039694,
+          "hmax": 1.2564338943121791,
+          "hmean": 1.0000000002804317,
+          "horizontal_ke_proxy": 0.22170994785343237,
+          "rotational_ke": 0.22055112711706976,
+          "rotational_length_over_ell": 1.8922272434259937,
+          "low_mode_energy_fraction": 0.08417902491026542
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1356161151776643,
+          "vorticity_relative_L2": 1.1732948328143227,
+          "vorticity_correlation": 0.12993040949559959,
+          "height_anomaly_relative_L2": 1.0761272801953663,
+          "height_correlation": 0.3343239689806548,
+          "height_absolute_rms": 0.1372101581186837
+        }
+      },
+      {
+        "turnovers": 40.0,
+        "shallow_water": {
+          "skewness": -0.9543313861257067,
+          "vorticity_rms": 0.6030096411894531,
+          "hmin": 0.47470467666220184,
+          "hmax": 1.347031889341775,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3259688711079747,
+          "rotational_ke": 0.31632117128402465,
+          "rotational_length_over_ell": 1.7880153500502336,
+          "low_mode_energy_fraction": 0.09334414649963405
+        },
+        "breeze": {
+          "skewness": 0.31991102829548784,
+          "vorticity_rms": 0.4559460327861563,
+          "hmin": 0.6018132338692351,
+          "hmax": 1.2543028183645422,
+          "hmean": 1.0000000002815113,
+          "horizontal_ke_proxy": 0.22123475434620082,
+          "rotational_ke": 0.220084528836472,
+          "rotational_length_over_ell": 1.9008593685667214,
+          "low_mode_energy_fraction": 0.08443947427624598
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1422705261204946,
+          "vorticity_relative_L2": 1.1765563198174571,
+          "vorticity_correlation": 0.12394149740692788,
+          "height_anomaly_relative_L2": 1.082387969645021,
+          "height_correlation": 0.32487760976945385,
+          "height_absolute_rms": 0.1387015130388894
+        }
+      },
+      {
+        "turnovers": 40.5,
+        "shallow_water": {
+          "skewness": -0.9616335106475848,
+          "vorticity_rms": 0.6003798888406414,
+          "hmin": 0.47802810717148264,
+          "hmax": 1.3465025680823999,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.32469576039351206,
+          "rotational_ke": 0.3147875421836375,
+          "rotational_length_over_ell": 1.794936406546915,
+          "low_mode_energy_fraction": 0.09537905270735655
+        },
+        "breeze": {
+          "skewness": 0.31849979105121096,
+          "vorticity_rms": 0.4534176651349973,
+          "hmin": 0.6030131453883257,
+          "hmax": 1.2522810894846772,
+          "hmean": 1.000000000282572,
+          "horizontal_ke_proxy": 0.22088720313768276,
+          "rotational_ke": 0.21974446401127273,
+          "rotational_length_over_ell": 1.9098938988001601,
+          "low_mode_energy_fraction": 0.08518515084303345
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.149191487030792,
+          "vorticity_relative_L2": 1.1800683363876863,
+          "vorticity_correlation": 0.1177096396625272,
+          "height_anomaly_relative_L2": 1.0863388813591066,
+          "height_correlation": 0.31733409476551266,
+          "height_absolute_rms": 0.14004429768403615
+        }
+      },
+      {
+        "turnovers": 41.0,
+        "shallow_water": {
+          "skewness": -0.9664043862441858,
+          "vorticity_rms": 0.5980110401206377,
+          "hmin": 0.4744713615790443,
+          "hmax": 1.3435146006284266,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.323638975072006,
+          "rotational_ke": 0.31341543549422657,
+          "rotational_length_over_ell": 1.8014938324759082,
+          "low_mode_energy_fraction": 0.09725178223312135
+        },
+        "breeze": {
+          "skewness": 0.31831023270981174,
+          "vorticity_rms": 0.45097708931768593,
+          "hmin": 0.5960122933120019,
+          "hmax": 1.2496567669422491,
+          "hmean": 1.0000000002836753,
+          "horizontal_ke_proxy": 0.2205240639564895,
+          "rotational_ke": 0.2193138462129198,
+          "rotational_length_over_ell": 1.9190061521079467,
+          "low_mode_energy_fraction": 0.0863558596466147
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.155587363609397,
+          "vorticity_relative_L2": 1.18393402088067,
+          "vorticity_correlation": 0.1107303715246354,
+          "height_anomaly_relative_L2": 1.090455022667601,
+          "height_correlation": 0.3102686148867648,
+          "height_absolute_rms": 0.14124889574661315
+        }
+      },
+      {
+        "turnovers": 41.5,
+        "shallow_water": {
+          "skewness": -0.971196529642609,
+          "vorticity_rms": 0.5956931996161107,
+          "hmin": 0.48662655388496195,
+          "hmax": 1.3421964914021398,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.32304204457967983,
+          "rotational_ke": 0.3124811661852884,
+          "rotational_length_over_ell": 1.8091186917503541,
+          "low_mode_energy_fraction": 0.09911548812768584
+        },
+        "breeze": {
+          "skewness": 0.31935997151266915,
+          "vorticity_rms": 0.44835995453760635,
+          "hmin": 0.5929893674231047,
+          "hmax": 1.24595845117697,
+          "hmean": 1.000000000284742,
+          "horizontal_ke_proxy": 0.2200230808550062,
+          "rotational_ke": 0.21874090079535907,
+          "rotational_length_over_ell": 1.9282483677087674,
+          "low_mode_energy_fraction": 0.08780556217782771
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1609165912381132,
+          "vorticity_relative_L2": 1.1873933838552142,
+          "vorticity_correlation": 0.10403504162755879,
+          "height_anomaly_relative_L2": 1.0966628206949738,
+          "height_correlation": 0.30233157837548486,
+          "height_absolute_rms": 0.14237612685155523
+        }
+      },
+      {
+        "turnovers": 42.0,
+        "shallow_water": {
+          "skewness": -0.9778804648552338,
+          "vorticity_rms": 0.5934407215200311,
+          "hmin": 0.47986202931532385,
+          "hmax": 1.343771322891278,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.32285032198705343,
+          "rotational_ke": 0.3120578588014229,
+          "rotational_length_over_ell": 1.8183061780502923,
+          "low_mode_energy_fraction": 0.1011208464382211
+        },
+        "breeze": {
+          "skewness": 0.32416131486377947,
+          "vorticity_rms": 0.44593495303589853,
+          "hmin": 0.5967801714054815,
+          "hmax": 1.2516621392289022,
+          "hmean": 1.0000000002857399,
+          "horizontal_ke_proxy": 0.21958161955589434,
+          "rotational_ke": 0.2182646554860601,
+          "rotational_length_over_ell": 1.9364831654684416,
+          "low_mode_energy_fraction": 0.08898863505659775
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1655496680461193,
+          "vorticity_relative_L2": 1.1901500898293778,
+          "vorticity_correlation": 0.09861367722263477,
+          "height_anomaly_relative_L2": 1.1041294567881965,
+          "height_correlation": 0.2937421544631232,
+          "height_absolute_rms": 0.14335122915212697
+        }
+      },
+      {
+        "turnovers": 42.5,
+        "shallow_water": {
+          "skewness": -0.9892057699027378,
+          "vorticity_rms": 0.5910629557120645,
+          "hmin": 0.4811184152408297,
+          "hmax": 1.3501302287556884,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.32271098334511206,
+          "rotational_ke": 0.3117881483394971,
+          "rotational_length_over_ell": 1.8287199769949887,
+          "low_mode_energy_fraction": 0.10328133911204565
+        },
+        "breeze": {
+          "skewness": 0.32707337887657695,
+          "vorticity_rms": 0.4436561856654923,
+          "hmin": 0.5974012570925503,
+          "hmax": 1.2579366739942557,
+          "hmean": 1.0000000002866938,
+          "horizontal_ke_proxy": 0.21932152749364964,
+          "rotational_ke": 0.21791190067266272,
+          "rotational_length_over_ell": 1.9433730175224997,
+          "low_mode_energy_fraction": 0.08939399059959617
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.169935665909125,
+          "vorticity_relative_L2": 1.192485568999578,
+          "vorticity_correlation": 0.09418341844904145,
+          "height_anomaly_relative_L2": 1.1114918907187312,
+          "height_correlation": 0.2848444941013613,
+          "height_absolute_rms": 0.1442678710146746
+        }
+      },
+      {
+        "turnovers": 43.0,
+        "shallow_water": {
+          "skewness": -1.0032035646695576,
+          "vorticity_rms": 0.5886574630000957,
+          "hmin": 0.48116064180175133,
+          "hmax": 1.3572190354161935,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3224255565857772,
+          "rotational_ke": 0.3113701984439239,
+          "rotational_length_over_ell": 1.838800961469446,
+          "low_mode_energy_fraction": 0.10536781758968647
+        },
+        "breeze": {
+          "skewness": 0.3281018065250555,
+          "vorticity_rms": 0.4414575418183902,
+          "hmin": 0.5908746978158739,
+          "hmax": 1.26111076715972,
+          "hmean": 1.0000000002876008,
+          "horizontal_ke_proxy": 0.21919865073669817,
+          "rotational_ke": 0.2177007842158794,
+          "rotational_length_over_ell": 1.9494110987621924,
+          "low_mode_energy_fraction": 0.08902870325057928
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1740441652124716,
+          "vorticity_relative_L2": 1.194362357130197,
+          "vorticity_correlation": 0.0906126055696039,
+          "height_anomaly_relative_L2": 1.1185236586919605,
+          "height_correlation": 0.2754483246088151,
+          "height_absolute_rms": 0.14525046807751676
+        }
+      },
+      {
+        "turnovers": 43.5,
+        "shallow_water": {
+          "skewness": -1.0208781423966524,
+          "vorticity_rms": 0.5861347265764084,
+          "hmin": 0.4764049696524974,
+          "hmax": 1.3590953360917508,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.321975181020173,
+          "rotational_ke": 0.3106860413669158,
+          "rotational_length_over_ell": 1.847373937713296,
+          "low_mode_energy_fraction": 0.10716160658644115
+        },
+        "breeze": {
+          "skewness": 0.32761021299747867,
+          "vorticity_rms": 0.43935641789051166,
+          "hmin": 0.5966934687922723,
+          "hmax": 1.2577876356444269,
+          "hmean": 1.0000000002885032,
+          "horizontal_ke_proxy": 0.21908892873921454,
+          "rotational_ke": 0.21749760931205558,
+          "rotational_length_over_ell": 1.9550043528358008,
+          "low_mode_energy_fraction": 0.08826114486980119
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1778365883873123,
+          "vorticity_relative_L2": 1.1961171297391924,
+          "vorticity_correlation": 0.08750065969096466,
+          "height_anomaly_relative_L2": 1.1252664482716979,
+          "height_correlation": 0.2657132327106821,
+          "height_absolute_rms": 0.14632057681832988
+        }
+      },
+      {
+        "turnovers": 44.0,
+        "shallow_water": {
+          "skewness": -1.0398030122642852,
+          "vorticity_rms": 0.583650780179898,
+          "hmin": 0.4744452129151962,
+          "hmax": 1.356739584930838,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3213909473819382,
+          "rotational_ke": 0.3098269365124334,
+          "rotational_length_over_ell": 1.8541516218803105,
+          "low_mode_energy_fraction": 0.10853583930313185
+        },
+        "breeze": {
+          "skewness": 0.329965739824518,
+          "vorticity_rms": 0.4372632733097768,
+          "hmin": 0.5924872407367545,
+          "hmax": 1.257272566046787,
+          "hmean": 1.0000000002895508,
+          "horizontal_ke_proxy": 0.2187949880854998,
+          "rotational_ke": 0.21719456092292372,
+          "rotational_length_over_ell": 1.9607041023285268,
+          "low_mode_energy_fraction": 0.08768463524728119
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1818879750418259,
+          "vorticity_relative_L2": 1.1982482430243537,
+          "vorticity_correlation": 0.08374519075075772,
+          "height_anomaly_relative_L2": 1.1315169875780613,
+          "height_correlation": 0.25668885397262664,
+          "height_absolute_rms": 0.14743430628621043
+        }
+      },
+      {
+        "turnovers": 44.5,
+        "shallow_water": {
+          "skewness": -1.0598803476451903,
+          "vorticity_rms": 0.5809568070690947,
+          "hmin": 0.4680174752996346,
+          "hmax": 1.357308898759477,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3206259989683714,
+          "rotational_ke": 0.3088172864012192,
+          "rotational_length_over_ell": 1.8599688535566334,
+          "low_mode_energy_fraction": 0.1095271313579788
+        },
+        "breeze": {
+          "skewness": 0.3297980283791807,
+          "vorticity_rms": 0.4349131021228919,
+          "hmin": 0.5909229575603163,
+          "hmax": 1.2578090977540912,
+          "hmean": 1.0000000002905995,
+          "horizontal_ke_proxy": 0.21833841698401266,
+          "rotational_ke": 0.216714000860938,
+          "rotational_length_over_ell": 1.96684847729662,
+          "low_mode_energy_fraction": 0.0877049863332289
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1868138403384731,
+          "vorticity_relative_L2": 1.2011651903941976,
+          "vorticity_correlation": 0.07856300303051926,
+          "height_anomaly_relative_L2": 1.1356235615994241,
+          "height_correlation": 0.25066676770127394,
+          "height_absolute_rms": 0.14841704554530127
+        }
+      },
+      {
+        "turnovers": 45.0,
+        "shallow_water": {
+          "skewness": -1.0749746073254436,
+          "vorticity_rms": 0.5784515204531038,
+          "hmin": 0.4801851959602316,
+          "hmax": 1.3522877842643803,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.319869331417736,
+          "rotational_ke": 0.307942468751652,
+          "rotational_length_over_ell": 1.8649618312422251,
+          "low_mode_energy_fraction": 0.110045306840964
+        },
+        "breeze": {
+          "skewness": 0.3296253544963404,
+          "vorticity_rms": 0.43265129688478937,
+          "hmin": 0.588381302433906,
+          "hmax": 1.2631643994425115,
+          "hmean": 1.0000000002916698,
+          "horizontal_ke_proxy": 0.21789578621670763,
+          "rotational_ke": 0.2162147074243978,
+          "rotational_length_over_ell": 1.9728374014002963,
+          "low_mode_energy_fraction": 0.0882211031439114
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1921831738323385,
+          "vorticity_relative_L2": 1.2040198489020248,
+          "vorticity_correlation": 0.07337513592587236,
+          "height_anomaly_relative_L2": 1.1380342836070583,
+          "height_correlation": 0.24704470159006292,
+          "height_absolute_rms": 0.1491814816604454
+        }
+      },
+      {
+        "turnovers": 45.5,
+        "shallow_water": {
+          "skewness": -1.0912907015137014,
+          "vorticity_rms": 0.5758014213495576,
+          "hmin": 0.4702712607200165,
+          "hmax": 1.3550920908864927,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3191556445142758,
+          "rotational_ke": 0.30709581048055423,
+          "rotational_length_over_ell": 1.8702372073487958,
+          "low_mode_energy_fraction": 0.1102693937107742
+        },
+        "breeze": {
+          "skewness": 0.331748219693995,
+          "vorticity_rms": 0.43052188656671636,
+          "hmin": 0.5949193698167994,
+          "hmax": 1.2631889207961724,
+          "hmean": 1.0000000002927132,
+          "horizontal_ke_proxy": 0.21762653746455035,
+          "rotational_ke": 0.21585849171680827,
+          "rotational_length_over_ell": 1.978721669938342,
+          "low_mode_energy_fraction": 0.08907367158046993
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.1973474878570487,
+          "vorticity_relative_L2": 1.205911409850708,
+          "vorticity_correlation": 0.07009601392476776,
+          "height_anomaly_relative_L2": 1.140010607304189,
+          "height_correlation": 0.24332886101911597,
+          "height_absolute_rms": 0.14986604926974054
+        }
+      },
+      {
+        "turnovers": 46.0,
+        "shallow_water": {
+          "skewness": -1.1092457286613073,
+          "vorticity_rms": 0.57307135413734,
+          "hmin": 0.4678437620384636,
+          "hmax": 1.3537270814507267,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.31860627979892,
+          "rotational_ke": 0.30633483431807945,
+          "rotational_length_over_ell": 1.8764072185686134,
+          "low_mode_energy_fraction": 0.11045765499781164
+        },
+        "breeze": {
+          "skewness": 0.3347146293241007,
+          "vorticity_rms": 0.4283687741540432,
+          "hmin": 0.5922800893950215,
+          "hmax": 1.2578584918856273,
+          "hmean": 1.0000000002938523,
+          "horizontal_ke_proxy": 0.21743748826695541,
+          "rotational_ke": 0.21556002192393148,
+          "rotational_length_over_ell": 1.9850777069180636,
+          "low_mode_energy_fraction": 0.09016293426415556
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2017338804892268,
+          "vorticity_relative_L2": 1.2069515792663503,
+          "vorticity_correlation": 0.06824029741376422,
+          "height_anomaly_relative_L2": 1.1432887769134865,
+          "height_correlation": 0.23793424859253884,
+          "height_absolute_rms": 0.15060429786532728
+        }
+      },
+      {
+        "turnovers": 46.5,
+        "shallow_water": {
+          "skewness": -1.126773167761914,
+          "vorticity_rms": 0.5705380422677484,
+          "hmin": 0.46949989802912523,
+          "hmax": 1.3602871579621194,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.31837302761718445,
+          "rotational_ke": 0.3059671208097624,
+          "rotational_length_over_ell": 1.8833752339742835,
+          "low_mode_energy_fraction": 0.11089355664655412
+        },
+        "breeze": {
+          "skewness": 0.3330247708238006,
+          "vorticity_rms": 0.4261316725558897,
+          "hmin": 0.583557836287643,
+          "hmax": 1.2546545103011484,
+          "hmean": 1.0000000002950902,
+          "horizontal_ke_proxy": 0.2172483326904559,
+          "rotational_ke": 0.21526130728157702,
+          "rotational_length_over_ell": 1.9924524042351666,
+          "low_mode_energy_fraction": 0.09138121291248529
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2053467589626197,
+          "vorticity_relative_L2": 1.207972052818644,
+          "vorticity_correlation": 0.0660433211360829,
+          "height_anomaly_relative_L2": 1.1482290472506895,
+          "height_correlation": 0.2313316505792297,
+          "height_absolute_rms": 0.15131749361929256
+        }
+      },
+      {
+        "turnovers": 47.0,
+        "shallow_water": {
+          "skewness": -1.140608179561455,
+          "vorticity_rms": 0.5682728730890193,
+          "hmin": 0.45770048724002904,
+          "hmax": 1.3615379904118146,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.31835812937496205,
+          "rotational_ke": 0.30586833891172194,
+          "rotational_length_over_ell": 1.8910129019233053,
+          "low_mode_energy_fraction": 0.11166576238720133
+        },
+        "breeze": {
+          "skewness": 0.3329120943786922,
+          "vorticity_rms": 0.4240606191928655,
+          "hmin": 0.5890060670282378,
+          "hmax": 1.2505636027960936,
+          "hmean": 1.0000000002962468,
+          "horizontal_ke_proxy": 0.21711249434601523,
+          "rotational_ke": 0.21513601294126936,
+          "rotational_length_over_ell": 2.000035761530534,
+          "low_mode_energy_fraction": 0.09239586191862184
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2085820458889374,
+          "vorticity_relative_L2": 1.2093904462959348,
+          "vorticity_correlation": 0.06313737187015445,
+          "height_anomaly_relative_L2": 1.1545351896121394,
+          "height_correlation": 0.2233694631028668,
+          "height_absolute_rms": 0.15204540568794964
+        }
+      },
+      {
+        "turnovers": 47.5,
+        "shallow_water": {
+          "skewness": -1.155429383381635,
+          "vorticity_rms": 0.5659796811739319,
+          "hmin": 0.45084825537686757,
+          "hmax": 1.3629316821773485,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.318281359248462,
+          "rotational_ke": 0.3057127333694232,
+          "rotational_length_over_ell": 1.8987562854169793,
+          "low_mode_energy_fraction": 0.11262876494931945
+        },
+        "breeze": {
+          "skewness": 0.3308155267177874,
+          "vorticity_rms": 0.4220560606078504,
+          "hmin": 0.587448067324936,
+          "hmax": 1.2492426660616978,
+          "hmean": 1.000000000297334,
+          "horizontal_ke_proxy": 0.21702491548253666,
+          "rotational_ke": 0.2151039570935771,
+          "rotational_length_over_ell": 2.006623234311895,
+          "low_mode_energy_fraction": 0.09291655282753279
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2119268541352568,
+          "vorticity_relative_L2": 1.211385001080164,
+          "vorticity_correlation": 0.05942538864846035,
+          "height_anomaly_relative_L2": 1.1605626937529365,
+          "height_correlation": 0.21532853061438167,
+          "height_absolute_rms": 0.1527902673604993
+        }
+      },
+      {
+        "turnovers": 48.0,
+        "shallow_water": {
+          "skewness": -1.1695791726290135,
+          "vorticity_rms": 0.5635432156342026,
+          "hmin": 0.4521415619552757,
+          "hmax": 1.3634904715328748,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3179802626580532,
+          "rotational_ke": 0.3052660944020801,
+          "rotational_length_over_ell": 1.9060491956491876,
+          "low_mode_energy_fraction": 0.1136451041687247
+        },
+        "breeze": {
+          "skewness": 0.3266981532283829,
+          "vorticity_rms": 0.4201735228089197,
+          "hmin": 0.5858100708018278,
+          "hmax": 1.254919321147746,
+          "hmean": 1.0000000002982556,
+          "horizontal_ke_proxy": 0.21682194549934092,
+          "rotational_ke": 0.21486091956650677,
+          "rotational_length_over_ell": 2.0115995517790006,
+          "low_mode_energy_fraction": 0.09309774944115747
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.215851376076136,
+          "vorticity_relative_L2": 1.2139918836889059,
+          "vorticity_correlation": 0.05507814622216468,
+          "height_anomaly_relative_L2": 1.1646073976385216,
+          "height_correlation": 0.20964578177280274,
+          "height_absolute_rms": 0.15345566548698203
+        }
+      },
+      {
+        "turnovers": 48.5,
+        "shallow_water": {
+          "skewness": -1.1826129078820597,
+          "vorticity_rms": 0.5612215319643279,
+          "hmin": 0.44743020827767066,
+          "hmax": 1.3596276116431825,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.31756780052402256,
+          "rotational_ke": 0.3046791313358864,
+          "rotational_length_over_ell": 1.9123073922305214,
+          "low_mode_energy_fraction": 0.11448881573950123
+        },
+        "breeze": {
+          "skewness": 0.3215350363319072,
+          "vorticity_rms": 0.4181832293480982,
+          "hmin": 0.5803739633007351,
+          "hmax": 1.2532947809620387,
+          "hmean": 1.0000000002991787,
+          "horizontal_ke_proxy": 0.21629260287732704,
+          "rotational_ke": 0.21419208159475972,
+          "rotational_length_over_ell": 2.0158213073413176,
+          "low_mode_energy_fraction": 0.09326988198457202
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2202180175860815,
+          "vorticity_relative_L2": 1.2170129684440996,
+          "vorticity_correlation": 0.049722007991354206,
+          "height_anomaly_relative_L2": 1.1673942250723799,
+          "height_correlation": 0.20659387530788428,
+          "height_absolute_rms": 0.15404188200322066
+        }
+      },
+      {
+        "turnovers": 49.0,
+        "shallow_water": {
+          "skewness": -1.1973192295875497,
+          "vorticity_rms": 0.5587805752795472,
+          "hmin": 0.45112320548080753,
+          "hmax": 1.3614129507282595,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3171473710466418,
+          "rotational_ke": 0.3041446883553658,
+          "rotational_length_over_ell": 1.9180222637940962,
+          "low_mode_energy_fraction": 0.11501216126799949
+        },
+        "breeze": {
+          "skewness": 0.3170213433582731,
+          "vorticity_rms": 0.4160309518221064,
+          "hmin": 0.5768785886060143,
+          "hmax": 1.2624610140683026,
+          "hmean": 1.0000000003002916,
+          "horizontal_ke_proxy": 0.21542028538245894,
+          "rotational_ke": 0.21330048519473652,
+          "rotational_length_over_ell": 2.0206074479294425,
+          "low_mode_energy_fraction": 0.09371567960867361
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2241243796723453,
+          "vorticity_relative_L2": 1.2195442328937438,
+          "vorticity_correlation": 0.04502297944314851,
+          "height_anomaly_relative_L2": 1.170658697950194,
+          "height_correlation": 0.2042213572278912,
+          "height_absolute_rms": 0.1546993160264329
+        }
+      },
+      {
+        "turnovers": 49.5,
+        "shallow_water": {
+          "skewness": -1.2099830073403823,
+          "vorticity_rms": 0.5564926028031415,
+          "hmin": 0.44589790643786303,
+          "hmax": 1.3686059751373794,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3169155965370836,
+          "rotational_ke": 0.30384255819310146,
+          "rotational_length_over_ell": 1.923033404453538,
+          "low_mode_energy_fraction": 0.11518410689693863
+        },
+        "breeze": {
+          "skewness": 0.3114069049896133,
+          "vorticity_rms": 0.4138589189483242,
+          "hmin": 0.5818200858224898,
+          "hmax": 1.2686609731419105,
+          "hmean": 1.0000000003013425,
+          "horizontal_ke_proxy": 0.21466540515197763,
+          "rotational_ke": 0.2125739553108265,
+          "rotational_length_over_ell": 2.026273328450073,
+          "low_mode_energy_fraction": 0.0945517669006729
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.2268063934731424,
+          "vorticity_relative_L2": 1.2203500067400856,
+          "vorticity_correlation": 0.042909701914891386,
+          "height_anomaly_relative_L2": 1.1748398607200095,
+          "height_correlation": 0.2007711245531506,
+          "height_absolute_rms": 0.15533209341354054
+        }
+      },
+      {
+        "turnovers": 50.0,
+        "shallow_water": {
+          "skewness": -1.220647671427496,
+          "vorticity_rms": 0.5544158771836799,
+          "hmin": 0.4483398806841487,
+          "hmax": 1.3740854027193548,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3168169295313226,
+          "rotational_ke": 0.3036314867315146,
+          "rotational_length_over_ell": 1.9272358145032336,
+          "low_mode_energy_fraction": 0.11505042029557061
+        },
+        "breeze": {
+          "skewness": 0.30761047543539144,
+          "vorticity_rms": 0.41217244426586325,
+          "hmin": 0.5807489471203124,
+          "hmax": 1.2729539327868888,
+          "hmean": 1.0000000003023928,
+          "horizontal_ke_proxy": 0.2143945212457645,
+          "rotational_ke": 0.21223748914680304,
+          "rotational_length_over_ell": 2.032011705530219,
+          "low_mode_energy_fraction": 0.09573400582190364
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.228705253093086,
+          "vorticity_relative_L2": 1.2199736429062782,
+          "vorticity_correlation": 0.04328596883562342,
+          "height_anomaly_relative_L2": 1.179509914229252,
+          "height_correlation": 0.19517457802801388,
+          "height_absolute_rms": 0.1559232128095962
+        }
+      }
+    ]
+  },
+  "media": [
+    {
+      "file": "comparison-G.mp4",
+      "frames": 101,
+      "seconds": 20.2,
+      "bytes": 6032519,
+      "sha256": "fe4ffc052b1255b947b378b2c4b4c49e6fbc280f3b82609ad8a1c38f82643a0a",
+      "full_decode_pass": true,
+      "case": "G",
+      "end_turnovers": 50.0,
+      "sample_interval_turnovers": 0.5,
+      "fps": 5,
+      "clipped_pixels": 0
+    }
+  ],
+  "color_scales": {
+    "zeta_over_f": [
+      -6.12,
+      6.12
+    ],
+    "height_over_H": [
+      0.288,
+      1.375
+    ],
+    "zeta_asinh_width": 0.1,
+    "height_asinh_width": 0.01,
+    "shared_across_models": true,
+    "minimum_extent_matches_previous_F50_G25_comparison": true
+  },
+  "join_checks": [
+    {
+      "case": "G",
+      "turnovers": 10.0,
+      "max_absolute_field_difference": 0.0
+    }
+  ],
+  "spectra": {
+    "G": [
+      {
+        "turnovers": 0.0,
+        "shallow_water": [
+          0.0,
+          1.2777947692432095e-09,
+          2.4597521731575747e-07,
+          6.0728837069110355e-06,
+          0.00011509621015938842,
+          0.0003972833773892137,
+          0.0014149035594821092,
+          0.0027286260248814997,
+          0.005239336430393466,
+          0.010775298263844334,
+          0.011480988784842584,
+          0.017212345456664238,
+          0.01798802543079613,
+          0.02452342290671366,
+          0.02490111263062204,
+          0.023419687797038645,
+          0.029864227376409466,
+          0.027886253187539213,
+          0.025622156492571126,
+          0.024176263714575416,
+          0.02112902303539819,
+          0.02409941173748983,
+          0.020606657001786363,
+          0.018521568402123743,
+          0.016230261878820682,
+          0.016378961868669693,
+          0.013758406676696979,
+          0.011620364765624263,
+          0.011478611403114306,
+          0.009232791574607813,
+          0.009165012528690494,
+          0.007529316135762321,
+          0.006347204736395317,
+          0.0060043779945664075,
+          0.005523665584600387,
+          0.004685312986928107,
+          0.004088359364382625,
+          0.003426062517748228,
+          0.00323772541262424,
+          0.0026449657243091886,
+          0.0025165682158999154,
+          0.002041441697679669,
+          0.0018540395642744703,
+          0.0016625475406774777,
+          0.0013723313737985094,
+          0.0012766122085538043,
+          0.0010673312990636173,
+          0.001002949197414228,
+          0.0008652348270072554,
+          0.0007702625886799988,
+          0.0006634517508468555,
+          0.0005855076839346733,
+          0.0005372892430901652,
+          0.00043377362106669014,
+          0.00039662149178121893,
+          0.0003607470818655232,
+          0.0003056465812344931,
+          0.00028950591308509377,
+          0.000229220408766961,
+          0.0002302023641706848,
+          0.00019420163624719284,
+          0.00016602148539762674,
+          0.00015471133654263637,
+          0.00012683737837524328,
+          0.00013117034029193152,
+          0.0001053412811072052,
+          9.81391170047309e-05,
+          6.65617370313934e-05,
+          4.823442676450496e-05,
+          3.9988104641387356e-05,
+          2.9204834346721612e-05,
+          2.2193803704902925e-05,
+          2.1074018784195897e-05,
+          1.364936927573811e-05,
+          1.2302533013093084e-05,
+          9.42268468398734e-06,
+          7.667081282973419e-06,
+          6.212058349791139e-06,
+          4.669847358564898e-06,
+          4.018529489521201e-06,
+          3.0132291195967826e-06,
+          2.6402930439818817e-06,
+          1.8702671989469233e-06,
+          1.6094695747035352e-06,
+          1.1163927649402193e-06,
+          8.391551127016198e-07,
+          8.849109559846615e-07,
+          4.414403064821224e-07,
+          4.7499349263633166e-07,
+          2.4951892336626285e-07,
+          1.4804472733493235e-07,
+          1.9322577341096507e-07,
+          5.536133234121616e-08,
+          4.873670724971741e-08,
+          1.5000895747115485e-32,
+          1.6671747114368205e-32,
+          1.6159901814769395e-32,
+          1.705963352155947e-32,
+          1.4832559356147184e-32,
+          1.579613095010642e-32,
+          1.0498554532591218e-32,
+          5.854774552030509e-33,
+          4.8936270488326846e-33,
+          4.114597215338127e-33,
+          3.176088984449146e-33,
+          3.108546537140716e-33,
+          2.8046170768257723e-33,
+          2.0717702486799908e-33,
+          2.448835549107348e-33,
+          1.7807732735656432e-33,
+          1.9366844286345633e-33,
+          1.5047148574552086e-33,
+          1.3187063786598465e-33,
+          1.2331685874686553e-33,
+          1.1284317712142218e-33,
+          1.0728999671614978e-33,
+          8.367376741288664e-34,
+          6.816149565161701e-34,
+          6.826657526662897e-34,
+          4.37020076409091e-34,
+          5.087938943370474e-34,
+          4.062764149334059e-34,
+          5.276173546815757e-34,
+          3.0969370957156034e-34,
+          2.9519067046642935e-34,
+          2.115400168696666e-34,
+          1.2444583714329019e-34,
+          1.769316536487599e-34,
+          1.1077546176516728e-34,
+          1.1415469216957248e-34,
+          8.27158185513826e-35,
+          4.070351363640056e-35,
+          5.146459650922041e-35,
+          2.0469286209141253e-35,
+          3.8861197237976615e-35,
+          1.38996013347815e-35,
+          1.7172288951930666e-35,
+          9.765682385995947e-36,
+          4.5835237789520795e-36,
+          6.300269475224176e-36,
+          1.5301993059330018e-36,
+          1.1395983792173891e-36
+        ],
+        "breeze": [
+          0.0,
+          1.5512293278131379e-09,
+          2.424475727909521e-07,
+          6.0329391107816124e-06,
+          0.00011504505340687738,
+          0.00039720683474599264,
+          0.0014142983003297984,
+          0.0027273442068876763,
+          0.005236675303047496,
+          0.01076966230915979,
+          0.011476181009155234,
+          0.017209216950670417,
+          0.017987535729236077,
+          0.0245162600341741,
+          0.02489550630220961,
+          0.02341684432576568,
+          0.029863282145376875,
+          0.027889687698164498,
+          0.025630162653593257,
+          0.024186776905141715,
+          0.021135505847712906,
+          0.02411321603959055,
+          0.02061801439184916,
+          0.018533582825440702,
+          0.01624111484005274,
+          0.016392109366157707,
+          0.013769784487247217,
+          0.01163872071627078,
+          0.01148805372460475,
+          0.009246074540051791,
+          0.00917279297316413,
+          0.007534239669494933,
+          0.00635777872578058,
+          0.006017338010086793,
+          0.005528701624948019,
+          0.0046921185871388596,
+          0.004094522232255775,
+          0.0034315059916126523,
+          0.0032424186882556946,
+          0.0026502455210137797,
+          0.002520264721280282,
+          0.002043032691359575,
+          0.0018586092616298627,
+          0.0016636664302265168,
+          0.0013741664081369895,
+          0.0012772143439764507,
+          0.0010702735496847483,
+          0.0010017004653395342,
+          0.0008664070035652422,
+          0.0007725515628692186,
+          0.0006657702460255535,
+          0.000587314568717342,
+          0.0005378195745501573,
+          0.000436591704661635,
+          0.00039658204615527066,
+          0.00035957770743688287,
+          0.0003073099582762508,
+          0.0002892991110796463,
+          0.00022880865283174797,
+          0.0002309632072319621,
+          0.0001944843665652813,
+          0.00016620411883683638,
+          0.0001553175201419185,
+          0.00012709066323123654,
+          0.00013132981325574925,
+          0.00010576328411278427,
+          9.846445587049765e-05,
+          6.710588870511567e-05,
+          4.857336794717565e-05,
+          4.023524290636952e-05,
+          2.937464736203737e-05,
+          2.217077719157261e-05,
+          2.1052152719940133e-05,
+          1.3734914143067046e-05,
+          1.237080634759992e-05,
+          9.404644694265937e-06,
+          7.566251940977945e-06,
+          6.2317783748364864e-06,
+          4.844895675716612e-06,
+          4.08688482067198e-06,
+          3.0631474932245922e-06,
+          2.707693198787628e-06,
+          1.8894721580739753e-06,
+          1.6415695574129873e-06,
+          1.0922768606550394e-06,
+          8.885436559605765e-07,
+          9.131256471281942e-07,
+          4.596683386908621e-07,
+          4.780465290014096e-07,
+          2.512870752117457e-07,
+          1.5774573627164702e-07,
+          2.0756066237111285e-07,
+          6.1926930536071e-08,
+          5.8912215244854286e-08,
+          6.79406288374063e-09,
+          5.7480720508005175e-09,
+          5.160796023015075e-09,
+          4.8031214322243245e-09,
+          5.309563607515503e-09,
+          3.819044308152887e-09,
+          3.762018732972003e-09,
+          2.7281641824723554e-09,
+          2.7801232964559847e-09,
+          2.4883618969035756e-09,
+          2.14946290005717e-09,
+          2.0618216065775354e-09,
+          1.5737714146170876e-09,
+          1.5560311524092287e-09,
+          1.3924247384701279e-09,
+          1.1287222326504317e-09,
+          1.1533644699538083e-09,
+          7.512994529849089e-10,
+          8.541482254997997e-10,
+          6.546808656707404e-10,
+          5.237653723457662e-10,
+          4.648896886221311e-10,
+          3.6894522451427927e-10,
+          3.3119984073237306e-10,
+          2.628210888068337e-10,
+          2.084633598605807e-10,
+          2.1718659047128963e-10,
+          1.6449614571601386e-10,
+          1.5086978853293523e-10,
+          1.1419872373002076e-10,
+          9.123035347194761e-11,
+          6.950296406597601e-11,
+          5.7025989186857703e-11,
+          5.346377192979035e-11,
+          4.299635431058917e-11,
+          3.374212569841625e-11,
+          2.2585529251157748e-11,
+          1.6172550419397582e-11,
+          1.6732808742798014e-11,
+          1.1503139809516432e-11,
+          1.1069974939735692e-11,
+          6.254905652197115e-12,
+          4.440969600880447e-12,
+          3.128323605033208e-12,
+          3.0826744518449876e-12,
+          1.657042969016766e-12,
+          6.713645939576379e-13,
+          6.150212080295695e-13
+        ]
+      },
+      {
+        "turnovers": 50.0,
+        "shallow_water": [
+          0.0,
+          2.773467912560939e-05,
+          0.0008535391187679366,
+          0.006553147160283371,
+          0.0274985092052528,
+          0.028589119386090392,
+          0.03951649981664678,
+          0.041487818153284485,
+          0.03463533228012481,
+          0.024145226562257153,
+          0.018919557345802227,
+          0.016908570654635236,
+          0.012535713366377849,
+          0.012139669543723773,
+          0.006645651996295231,
+          0.004801056096262414,
+          0.005182095297066064,
+          0.00540436012743662,
+          0.002476154819688604,
+          0.0023836442919561106,
+          0.0021873061264414575,
+          0.0019105180039771703,
+          0.0014131492590254893,
+          0.0012334297179729,
+          0.0007922330536690604,
+          0.0008197558260605604,
+          0.0005718339455033902,
+          0.0005507022058313023,
+          0.00045814245327945974,
+          0.0004102857201694189,
+          0.00034733993948675944,
+          0.00032240365009795607,
+          0.0002652415842333098,
+          0.00021098097924758224,
+          0.00018635706466039746,
+          0.00022442626517425607,
+          0.00013388175208070745,
+          0.0001139938040515822,
+          0.00010705683079908213,
+          7.235796360174391e-05,
+          7.499053164736468e-05,
+          7.470895250931425e-05,
+          6.994818453983261e-05,
+          5.997435067917672e-05,
+          4.283785482948809e-05,
+          4.2318892555917194e-05,
+          3.1534721204810045e-05,
+          3.131974698490404e-05,
+          2.7325792924269995e-05,
+          2.3683019097681705e-05,
+          1.959639994522501e-05,
+          1.7481842202794257e-05,
+          1.4365840917629682e-05,
+          1.2768566048401784e-05,
+          1.0349891158947058e-05,
+          8.318203875163615e-06,
+          6.214659834819597e-06,
+          5.941688257246786e-06,
+          5.365931778014175e-06,
+          4.442488216571775e-06,
+          3.257233686498995e-06,
+          2.219681346865006e-06,
+          1.7978983750320955e-06,
+          1.4986112303722153e-06,
+          1.1419049229704042e-06,
+          8.662190270269017e-07,
+          7.505205664232651e-07,
+          3.5341496223268804e-07,
+          3.448055899120397e-07,
+          2.7443348460007074e-07,
+          1.7537794852728123e-07,
+          1.381961243778223e-07,
+          9.773193297274154e-08,
+          7.623184374271711e-08,
+          5.827883421315143e-08,
+          3.675993197792414e-08,
+          3.145498068043168e-08,
+          2.2399595236100073e-08,
+          1.4508463027366068e-08,
+          1.3064000166273762e-08,
+          8.332801487337606e-09,
+          6.827503682205134e-09,
+          3.8932263643196825e-09,
+          3.1794701489671815e-09,
+          2.677261706522797e-09,
+          2.10231813775094e-09,
+          1.4746650809110963e-09,
+          1.111057357843955e-09,
+          8.747471351470339e-10,
+          7.0532488587306e-10,
+          5.827462411147757e-10,
+          4.2681718862243256e-10,
+          3.4581679309159454e-10,
+          3.2808436985017013e-10,
+          2.613470740025789e-10,
+          2.3874196069806665e-10,
+          1.8161732943352943e-10,
+          1.8249046946816736e-10,
+          1.6399570580976094e-10,
+          1.3652862941951175e-10,
+          1.3041326757228702e-10,
+          8.215878403851803e-11,
+          6.488156876877787e-11,
+          3.070985530745857e-11,
+          2.129255094599789e-11,
+          1.4257664551865601e-11,
+          9.024038471599132e-12,
+          6.6493782224318965e-12,
+          3.874969690698123e-12,
+          1.7209922639468552e-12,
+          2.1288902348865846e-12,
+          8.65331796035389e-13,
+          9.027156767562145e-13,
+          7.49594616046258e-13,
+          5.277597323686409e-13,
+          5.315434282207365e-13,
+          3.1922268984601636e-13,
+          3.070952306985621e-13,
+          3.0444423013184476e-13,
+          1.4774782598862728e-13,
+          1.710771362966023e-13,
+          1.1164211937501383e-13,
+          8.823932554087154e-14,
+          7.417816741123628e-14,
+          6.812404591259302e-14,
+          4.057779917116811e-14,
+          3.313771818359415e-14,
+          3.0240460466290555e-14,
+          2.1034485926508547e-14,
+          1.7191342079702554e-14,
+          1.1335220496141318e-14,
+          6.379645931104862e-15,
+          6.46896169729288e-15,
+          4.9674056363589525e-15,
+          2.6168335110046867e-15,
+          1.3615039035129471e-15,
+          3.6179424494049507e-16,
+          6.432598323599765e-16,
+          2.1008283576391267e-16,
+          1.2727963375879253e-16,
+          1.0667518514388403e-17,
+          7.051054708063994e-18
+        ],
+        "breeze": [
+          0.0,
+          0.00010146298659256152,
+          0.0011026021712353662,
+          0.001500551200873669,
+          0.017613728662904664,
+          0.024707922023608272,
+          0.03990466417800831,
+          0.03789080883290646,
+          0.027165262650882573,
+          0.01882970339162426,
+          0.008497523387793398,
+          0.00919391430654627,
+          0.004839608967590436,
+          0.0039357473134796934,
+          0.003028010026827819,
+          0.0020681155960035826,
+          0.002418626767249205,
+          0.0015080098133851117,
+          0.0014775638722514621,
+          0.0010095932687091828,
+          0.0007505617204414002,
+          0.0007650349889849343,
+          0.000656350082379703,
+          0.0004872700544941271,
+          0.00042829357928814897,
+          0.00028270905014409343,
+          0.00021978447602004833,
+          0.0002434921301303206,
+          0.00024120038314642047,
+          0.0001331702821663858,
+          0.0001326678849793418,
+          0.00014568449901746977,
+          0.00011371170732328081,
+          9.727385147951838e-05,
+          0.00010179700680508644,
+          8.140191778686867e-05,
+          7.662986494305868e-05,
+          6.238386537565601e-05,
+          6.511235823353279e-05,
+          4.707259602146011e-05,
+          5.368020775102075e-05,
+          3.686005125596081e-05,
+          2.9931677852651073e-05,
+          2.914427024163631e-05,
+          2.4634742436420968e-05,
+          2.389720431849343e-05,
+          1.849969472336826e-05,
+          1.5089801761654232e-05,
+          1.4312396241107433e-05,
+          1.2742410227400678e-05,
+          1.0582150301023722e-05,
+          8.282812089696641e-06,
+          7.186714219443563e-06,
+          4.9524197521634e-06,
+          4.812235216083612e-06,
+          3.9687772150780304e-06,
+          3.203409799547588e-06,
+          2.4782806476183686e-06,
+          1.8489669669893724e-06,
+          1.5432665922623973e-06,
+          1.2041708405335187e-06,
+          8.143014368122987e-07,
+          6.826067319174509e-07,
+          4.7116199887431936e-07,
+          4.317439818673079e-07,
+          2.7103984261410114e-07,
+          2.3903143467279e-07,
+          1.5591979632940226e-07,
+          1.4067343656049226e-07,
+          9.19890184816375e-08,
+          6.869956218852196e-08,
+          5.086287732694396e-08,
+          4.8294177356623015e-08,
+          3.278599326244737e-08,
+          2.1509004679094943e-08,
+          1.9715177868476624e-08,
+          1.3585821951548272e-08,
+          1.2799644156915652e-08,
+          7.685933521514508e-09,
+          6.735713958854454e-09,
+          5.111605213567501e-09,
+          4.215984218899896e-09,
+          3.491712626619932e-09,
+          2.889270860605596e-09,
+          2.1696777368498143e-09,
+          2.106935150316951e-09,
+          1.5550624974785496e-09,
+          1.5473229238189125e-09,
+          9.92101865366726e-10,
+          1.0257284274734121e-09,
+          9.731140698610751e-10,
+          6.88035275082293e-10,
+          5.651545858075781e-10,
+          5.030657382335419e-10,
+          4.228468868247951e-10,
+          4.0452903358846947e-10,
+          4.067426761987021e-10,
+          3.537202689825344e-10,
+          3.0716982856893417e-10,
+          2.2158609101276943e-10,
+          2.137744742109382e-10,
+          1.500886126854256e-10,
+          1.0207050253237478e-10,
+          7.098733968180924e-11,
+          4.092485610553089e-11,
+          2.1855545076089494e-11,
+          1.9368414122435412e-11,
+          1.1603129697269499e-11,
+          7.49760542308502e-12,
+          4.988781011466228e-12,
+          5.604360977009526e-12,
+          3.3621162844593827e-12,
+          3.131393506976503e-12,
+          2.9026573295616136e-12,
+          1.92459906450475e-12,
+          1.882823660365099e-12,
+          1.6299524677858505e-12,
+          1.5202362296171722e-12,
+          1.5088933828786752e-12,
+          9.81461455152882e-13,
+          1.0384115361221484e-12,
+          7.166759482214904e-13,
+          8.19846042613237e-13,
+          7.708855868955793e-13,
+          6.186324401125727e-13,
+          5.845832200455605e-13,
+          4.292216306668038e-13,
+          5.053588343128693e-13,
+          3.6238510400393376e-13,
+          3.9867029559440085e-13,
+          3.3417999862821657e-13,
+          1.775750993732027e-13,
+          3.591181326114442e-13,
+          1.7569319189754867e-13,
+          3.2596949467389434e-13,
+          1.3163951371139336e-13,
+          1.3988186061318007e-13,
+          9.057700895606769e-14,
+          9.969253524227872e-14,
+          5.355877840465979e-14,
+          1.6291294529788987e-14,
+          1.2755543193362856e-14
+        ]
+      }
+    ]
+  },
+  "methods": {
+    "time": "tau0=10000 s in Breeze; shallow-water model time is already in initial turnovers. Matched snapshots every0.5 turnover; no interpolation.",
+    "projection": "C=1-(theta-theta0)/DeltaTheta; h_eq/H=integral(rho_ref*C dz)/reference active column mass; u_eq,v_eq=integral(rho_ref*C*u_center,v_center dz)/integral(rho_ref*C dz). This is a mass-equivalent thickness, not an exact geometric interface height.",
+    "vorticity": "Both velocities are cell-centered before the same centered periodic curl. Breeze projected layer velocity, not vorticity at a single fixed height. No zonal mean, spatial shift, or drift correction.",
+    "kinetic_energy": "Common horizontal proxy 0.5*mean(h_eq/H*(u_eq^2+v_eq^2)); not full 3D energy. Spectra use unweighted projected velocity with Fourier rotational projection and integer radial shells.",
+    "height_error": "||h_Breeze-h_SW||_2 / ||h_SW-1||_2; normalization uses SW thickness anomaly so small F variations are not hidden.",
+    "spectral_length": "sum(E_rot/k)/sum(E_rot), excluding k=0; a scale indicator, not a spectral flux."
+  },
+  "limitations": [
+    "G is the resolved 800m thermal-transition variant; F uses100m. Matching wave speed/Ro/Fr does not make the vertical physics identical.",
+    "G switches to validated cached diagnostics and Courant0.04, dt cap8s at29.1472turnovers; the physical model and scalar tolerance are unchanged.",
+    "Spatial decorrelation in a chaotic flow is not by itself a failure of the 3D model.",
+    "One realization; no ensemble sign preference or condensate established. Spectra are not an energy-transfer budget."
+  ],
+  "sources": {
+    "breeze": {
+      "G": [
+        [
+          "G800-validation-2572298/G200",
+          0,
+          1000
+        ],
+        [
+          "G800-main-2573745",
+          1000,
+          100000
+        ],
+        [
+          "G100-2594015",
+          100000,
+          291472
+        ],
+        [
+          "speed-main-G-2614095",
+          291472,
+          500000
+        ]
+      ]
+    },
+    "shallow_water": "Original unsheared pilot, job2515730, caseG"
+  },
+  "endpoints": {
+    "G": {
+      "initial": {
+        "turnovers": 0.0,
+        "shallow_water": {
+          "skewness": 0.01481839899392587,
+          "vorticity_rms": 1.4246073333806464,
+          "hmin": 0.31256459505619144,
+          "hmax": 1.2246756070916882,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.472304768919052,
+          "rotational_ke": 0.483195900406599,
+          "rotational_length_over_ell": 0.7858971088106165,
+          "low_mode_energy_fraction": 0.0002512776842192063
+        },
+        "breeze": {
+          "skewness": 0.02454839312153094,
+          "vorticity_rms": 1.4252620309226998,
+          "hmin": 0.3125645950556945,
+          "hmax": 1.224675607091222,
+          "hmean": 0.9999999999995264,
+          "horizontal_ke_proxy": 0.47231087587427156,
+          "rotational_ke": 0.48340306208941175,
+          "rotational_length_over_ell": 0.7857213096799819,
+          "low_mode_energy_fraction": 0.000250974809293487
+        },
+        "comparison": {
+          "velocity_relative_L2": 0.004709285035064701,
+          "vorticity_relative_L2": 0.006486301097219242,
+          "vorticity_correlation": 0.9999790791628,
+          "height_anomaly_relative_L2": 5.0877632446649985e-12,
+          "height_correlation": 0.9999999999999999,
+          "height_absolute_rms": 4.738363646041485e-13
+        }
+      },
+      "final": {
+        "turnovers": 50.0,
+        "shallow_water": {
+          "skewness": -1.220647671427496,
+          "vorticity_rms": 0.5544158771836799,
+          "hmin": 0.4483398806841487,
+          "hmax": 1.3740854027193548,
+          "hmean": 1.0,
+          "horizontal_ke_proxy": 0.3168169295313226,
+          "rotational_ke": 0.3036314867315146,
+          "rotational_length_over_ell": 1.9272358145032336,
+          "low_mode_energy_fraction": 0.11505042029557061
+        },
+        "breeze": {
+          "skewness": 0.30761047543539144,
+          "vorticity_rms": 0.41217244426586325,
+          "hmin": 0.5807489471203124,
+          "hmax": 1.2729539327868888,
+          "hmean": 1.0000000003023928,
+          "horizontal_ke_proxy": 0.2143945212457645,
+          "rotational_ke": 0.21223748914680304,
+          "rotational_length_over_ell": 2.032011705530219,
+          "low_mode_energy_fraction": 0.09573400582190364
+        },
+        "comparison": {
+          "velocity_relative_L2": 1.228705253093086,
+          "vorticity_relative_L2": 1.2199736429062782,
+          "vorticity_correlation": 0.04328596883562342,
+          "height_anomaly_relative_L2": 1.179509914229252,
+          "height_correlation": 0.19517457802801388,
+          "height_absolute_rms": 0.1559232128095962
+        }
+      }
+    }
+  },
+  "provenance": {
+    "render_job": 2632502,
+    "window_turnovers": [
+      0,
+      50
+    ],
+    "simulation_target_turnovers": 100,
+    "checks": "101 exact matched snapshots; finite fields and positive equivalent thickness; sampled overlap check; full movie decoding and frame count; visual review of start/middle/end and figures."
+  }
+}
