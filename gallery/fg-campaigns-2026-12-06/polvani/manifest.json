@@ -1,0 +1,66 @@
+{
+  "status": "PASS",
+  "published": "2026-12-06",
+  "reference": "Polvani et al. (1994), Chaos4:177\u2013186, doi:10.1063/1.166002",
+  "methods": {
+    "reference": "Polvani et al. 1994, Coherent structures of shallow-water turbulence: Fig11 PDFs, Eq4.1 skewness; Fig9 uses F/G. Fig11 itself shows B/G, not F/G.",
+    "horizontal_normalization": "Uniform horizontal area sampling, unit-integral probability densities, and area-mean normalized moments. Unlike raw counts or unnormalized area integrals, these are comparable across box/grid sizes.",
+    "vorticity": "Same periodic centered curl of cell-centered horizontal velocity as the gallery. SW staggered velocity is centered first. No per-frame RMS rescaling or mean-flow removal.",
+    "unheated": "Curl of density/thermal-marker-weighted active-layer mean velocity, not a single-height slice and not necessarily the weighted mean of local vorticity.",
+    "heated": "Curl of density-weighted velocity mean over fixed0\u201320km, excluding prescribed45\u201360km cooling;384\u00b2 only.",
+    "signs": "f=+1e-4s^-1. Negative\u03b6/f is anticyclonic; positive is cyclonic.",
+    "time": "tau0=10000s; exact saved0,500,1000 times, or latest valid<=1000 forG if unavailable.",
+    "skewness": "Unbinned area-mean third moment divided by RMS cubed; mean vorticity checked against zero. Central and uncentered skewness agree within1e-10.",
+    "pdf": "Fixed-width unsmoothed histograms, width0.02; common axes and full pooled range. Empty bins omitted on log axis; no pseudocounts. Finite-grid tail sampling differs across grids.",
+    "caveat": "Comparisons use one realization each; no independent-sample confidence intervals. Between heated and unheated pairs, box size, initialization, depth, dissipation and averaging differ. PDFs/skewness do not measure spectral energy flux."
+  },
+  "checks": {
+    "all_fields_finite": true,
+    "zero_domain_mean": true,
+    "skewness_matches_centered_moment": true,
+    "all_pdf_integrals_one": true,
+    "no_samples_outside_bins": true,
+    "heated_moments_match_saved_diagnostics": true
+  },
+  "time_series_sampling": "Exact saved integer initial turnovers, at 1-turnover intervals except SW880 after100 at5-turnover intervals; no smoothing or time interpolation.",
+  "snapshot_time_series_checks": 24,
+  "times": [
+    0,
+    500,
+    1000
+  ],
+  "initial_turnover_seconds": 10000,
+  "heated_horizontal_grid": 384,
+  "files": [
+    {
+      "file": "FG-polvani-skewness-timeseries.png",
+      "bytes": 402443,
+      "sha256": "007702d6f27fec8652fb31baf39695a4b6ada7f2a26111b9c671d2ae5dab7e45"
+    },
+    {
+      "file": "F-polvani-vorticity-pdfs.png",
+      "bytes": 476803,
+      "sha256": "42feb1130cae6715e287f94297150373a465982758e976baa877f84c7fe911ce"
+    },
+    {
+      "file": "G-polvani-vorticity-pdfs.png",
+      "bytes": 466487,
+      "sha256": "bffbe043f449d13512f813de46c9ffe145fcaee3d6e5d4bd7aaf2a25de565a95"
+    },
+    {
+      "file": "FG-polvani-diagnostics.pdf",
+      "bytes": 259080,
+      "sha256": "dc40011e9f97eabe3f5596d50be63d1f057f687563494fa663929ef48a4a20e0"
+    },
+    {
+      "file": "skewness-values.csv",
+      "bytes": 4802,
+      "sha256": "36350b3bda112c91398982e624dadce559c91d2d92d825462d8eb98c2352b90a"
+    },
+    {
+      "file": "skewness-timeseries.csv",
+      "bytes": 1109837,
+      "sha256": "62490b191f79448af1639291e008b4b19999d99c979e8bcbb68d7b653b84cb14"
+    }
+  ]
+}
