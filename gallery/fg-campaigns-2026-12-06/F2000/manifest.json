@@ -1,0 +1,640 @@
+{
+  "status": "PASS",
+  "video": {
+    "file": "unheated-F-1500-2000.mp4",
+    "frames": 101,
+    "seconds": 33.66,
+    "bytes": 867117,
+    "sha256": "2b81c20fbc6ec920f0b0393c595774b0c9ccd7428465ab17a5f41f4d9a46adfc",
+    "full_decode_pass": true
+  },
+  "interval_turnovers": [
+    1500,
+    2000
+  ],
+  "grid": [
+    128,
+    128,
+    256
+  ],
+  "dt_cap_seconds": 32,
+  "CFL": 0.04,
+  "pressure_solver": "unchanged Float64",
+  "color_limit": 14.59,
+  "asinh_width": 0.1,
+  "projection": "Native centered curl of saved active-layer mass-weighted mean velocity; lab frame, no mean removed.",
+  "validation": "Prior late-time1000\u20131025 grid/timestep screen PASS; continuation restart error0. Not convergence from original initial conditions.",
+  "limitations": [
+    "Only layer means saved; no depth planes available.",
+    "Shallow-water reference ends at1000.",
+    "Skewness and morphology do not establish an inverse energy flux."
+  ],
+  "samples": [
+    {
+      "turnovers": 1500,
+      "skewness": 5.263289656070571,
+      "vorticity_rms_over_f": 0.1655696087582675,
+      "cyclonic_enstrophy_fraction": 0.8052417764218024
+    },
+    {
+      "turnovers": 1505,
+      "skewness": 5.259539110636842,
+      "vorticity_rms_over_f": 0.16555603540436406,
+      "cyclonic_enstrophy_fraction": 0.8051994974784057
+    },
+    {
+      "turnovers": 1510,
+      "skewness": 5.256506480122191,
+      "vorticity_rms_over_f": 0.16554138657357598,
+      "cyclonic_enstrophy_fraction": 0.8051500345250037
+    },
+    {
+      "turnovers": 1515,
+      "skewness": 5.25555398067012,
+      "vorticity_rms_over_f": 0.1655346881077405,
+      "cyclonic_enstrophy_fraction": 0.8051793812299267
+    },
+    {
+      "turnovers": 1520,
+      "skewness": 5.256095071977428,
+      "vorticity_rms_over_f": 0.16550483817297823,
+      "cyclonic_enstrophy_fraction": 0.8052226005683387
+    },
+    {
+      "turnovers": 1525,
+      "skewness": 5.255650315625416,
+      "vorticity_rms_over_f": 0.16548669888712156,
+      "cyclonic_enstrophy_fraction": 0.8052646469662754
+    },
+    {
+      "turnovers": 1530,
+      "skewness": 5.253132775601636,
+      "vorticity_rms_over_f": 0.16546232816840228,
+      "cyclonic_enstrophy_fraction": 0.805184157279053
+    },
+    {
+      "turnovers": 1535,
+      "skewness": 5.251787214265603,
+      "vorticity_rms_over_f": 0.16545086115028038,
+      "cyclonic_enstrophy_fraction": 0.8050788608888996
+    },
+    {
+      "turnovers": 1540,
+      "skewness": 5.250365385286327,
+      "vorticity_rms_over_f": 0.1654378569381715,
+      "cyclonic_enstrophy_fraction": 0.8050177373173675
+    },
+    {
+      "turnovers": 1545,
+      "skewness": 5.250037099199487,
+      "vorticity_rms_over_f": 0.1654089321290018,
+      "cyclonic_enstrophy_fraction": 0.8049919894534552
+    },
+    {
+      "turnovers": 1550,
+      "skewness": 5.248669274800923,
+      "vorticity_rms_over_f": 0.16537353357937673,
+      "cyclonic_enstrophy_fraction": 0.8049286214150948
+    },
+    {
+      "turnovers": 1555,
+      "skewness": 5.246181164337428,
+      "vorticity_rms_over_f": 0.16534984879453746,
+      "cyclonic_enstrophy_fraction": 0.8048435091658683
+    },
+    {
+      "turnovers": 1560,
+      "skewness": 5.2436854269649835,
+      "vorticity_rms_over_f": 0.1653153413370477,
+      "cyclonic_enstrophy_fraction": 0.804727025350418
+    },
+    {
+      "turnovers": 1565,
+      "skewness": 5.240845209079179,
+      "vorticity_rms_over_f": 0.1652915405731881,
+      "cyclonic_enstrophy_fraction": 0.8045876555497671
+    },
+    {
+      "turnovers": 1570,
+      "skewness": 5.239130566320186,
+      "vorticity_rms_over_f": 0.16527796576556175,
+      "cyclonic_enstrophy_fraction": 0.8044600638997539
+    },
+    {
+      "turnovers": 1575,
+      "skewness": 5.237616505069534,
+      "vorticity_rms_over_f": 0.16525572468079738,
+      "cyclonic_enstrophy_fraction": 0.8043291593339615
+    },
+    {
+      "turnovers": 1580,
+      "skewness": 5.235978673932455,
+      "vorticity_rms_over_f": 0.16524393417907557,
+      "cyclonic_enstrophy_fraction": 0.8041434773572027
+    },
+    {
+      "turnovers": 1585,
+      "skewness": 5.233064237880097,
+      "vorticity_rms_over_f": 0.16523655987873148,
+      "cyclonic_enstrophy_fraction": 0.8039022547889855
+    },
+    {
+      "turnovers": 1590,
+      "skewness": 5.228117482915105,
+      "vorticity_rms_over_f": 0.16521016196430782,
+      "cyclonic_enstrophy_fraction": 0.8035941816576255
+    },
+    {
+      "turnovers": 1595,
+      "skewness": 5.222829558263975,
+      "vorticity_rms_over_f": 0.16517666270682896,
+      "cyclonic_enstrophy_fraction": 0.8032308872898136
+    },
+    {
+      "turnovers": 1600,
+      "skewness": 5.218214279483298,
+      "vorticity_rms_over_f": 0.1651162694579232,
+      "cyclonic_enstrophy_fraction": 0.8029339493050808
+    },
+    {
+      "turnovers": 1605,
+      "skewness": 5.211186445776772,
+      "vorticity_rms_over_f": 0.16505984232426282,
+      "cyclonic_enstrophy_fraction": 0.8026638074550508
+    },
+    {
+      "turnovers": 1610,
+      "skewness": 5.2033495391715325,
+      "vorticity_rms_over_f": 0.16502235953922512,
+      "cyclonic_enstrophy_fraction": 0.8024754036920521
+    },
+    {
+      "turnovers": 1615,
+      "skewness": 5.1998142617111975,
+      "vorticity_rms_over_f": 0.1650057986308835,
+      "cyclonic_enstrophy_fraction": 0.8024511025374924
+    },
+    {
+      "turnovers": 1620,
+      "skewness": 5.20497779556735,
+      "vorticity_rms_over_f": 0.16499220012011145,
+      "cyclonic_enstrophy_fraction": 0.8027067387334085
+    },
+    {
+      "turnovers": 1625,
+      "skewness": 5.214127314820352,
+      "vorticity_rms_over_f": 0.164987176045397,
+      "cyclonic_enstrophy_fraction": 0.8031332169990397
+    },
+    {
+      "turnovers": 1630,
+      "skewness": 5.224031444060614,
+      "vorticity_rms_over_f": 0.1649926714888263,
+      "cyclonic_enstrophy_fraction": 0.8036750639474365
+    },
+    {
+      "turnovers": 1635,
+      "skewness": 5.2348254118336275,
+      "vorticity_rms_over_f": 0.16498100357888285,
+      "cyclonic_enstrophy_fraction": 0.8043171866759082
+    },
+    {
+      "turnovers": 1640,
+      "skewness": 5.243677662084425,
+      "vorticity_rms_over_f": 0.16497159168033712,
+      "cyclonic_enstrophy_fraction": 0.804855227901447
+    },
+    {
+      "turnovers": 1645,
+      "skewness": 5.247976021207,
+      "vorticity_rms_over_f": 0.1649791897374677,
+      "cyclonic_enstrophy_fraction": 0.805180772233229
+    },
+    {
+      "turnovers": 1650,
+      "skewness": 5.253971358499411,
+      "vorticity_rms_over_f": 0.1649616237670968,
+      "cyclonic_enstrophy_fraction": 0.8055196082630217
+    },
+    {
+      "turnovers": 1655,
+      "skewness": 5.259577140876073,
+      "vorticity_rms_over_f": 0.1649317528014054,
+      "cyclonic_enstrophy_fraction": 0.8059695191259042
+    },
+    {
+      "turnovers": 1660,
+      "skewness": 5.259519962171752,
+      "vorticity_rms_over_f": 0.16491886145058834,
+      "cyclonic_enstrophy_fraction": 0.8061276414533799
+    },
+    {
+      "turnovers": 1665,
+      "skewness": 5.261031095004589,
+      "vorticity_rms_over_f": 0.16491954934182249,
+      "cyclonic_enstrophy_fraction": 0.8062937648018
+    },
+    {
+      "turnovers": 1670,
+      "skewness": 5.263582778177315,
+      "vorticity_rms_over_f": 0.16493566856271186,
+      "cyclonic_enstrophy_fraction": 0.806520167228889
+    },
+    {
+      "turnovers": 1675,
+      "skewness": 5.266016433907447,
+      "vorticity_rms_over_f": 0.16494015249684402,
+      "cyclonic_enstrophy_fraction": 0.8067651473546281
+    },
+    {
+      "turnovers": 1680,
+      "skewness": 5.268360062392703,
+      "vorticity_rms_over_f": 0.16495006042924956,
+      "cyclonic_enstrophy_fraction": 0.8069749396552788
+    },
+    {
+      "turnovers": 1685,
+      "skewness": 5.269668651750552,
+      "vorticity_rms_over_f": 0.16496302346609948,
+      "cyclonic_enstrophy_fraction": 0.8072099546044659
+    },
+    {
+      "turnovers": 1690,
+      "skewness": 5.27116195408277,
+      "vorticity_rms_over_f": 0.1649751975282048,
+      "cyclonic_enstrophy_fraction": 0.8073630325972355
+    },
+    {
+      "turnovers": 1695,
+      "skewness": 5.271563749592856,
+      "vorticity_rms_over_f": 0.1649965035408484,
+      "cyclonic_enstrophy_fraction": 0.8074932412083307
+    },
+    {
+      "turnovers": 1700,
+      "skewness": 5.270150713847341,
+      "vorticity_rms_over_f": 0.16499136241520893,
+      "cyclonic_enstrophy_fraction": 0.8075525680035195
+    },
+    {
+      "turnovers": 1705,
+      "skewness": 5.269340252787688,
+      "vorticity_rms_over_f": 0.1649910438799588,
+      "cyclonic_enstrophy_fraction": 0.8075782362129132
+    },
+    {
+      "turnovers": 1710,
+      "skewness": 5.265102878231403,
+      "vorticity_rms_over_f": 0.16497618364772076,
+      "cyclonic_enstrophy_fraction": 0.8074962026893464
+    },
+    {
+      "turnovers": 1715,
+      "skewness": 5.259882613654001,
+      "vorticity_rms_over_f": 0.16495459583683683,
+      "cyclonic_enstrophy_fraction": 0.8073411279660088
+    },
+    {
+      "turnovers": 1720,
+      "skewness": 5.254284099337758,
+      "vorticity_rms_over_f": 0.16492095404630563,
+      "cyclonic_enstrophy_fraction": 0.8071556411293244
+    },
+    {
+      "turnovers": 1725,
+      "skewness": 5.247975623722801,
+      "vorticity_rms_over_f": 0.16486614530451205,
+      "cyclonic_enstrophy_fraction": 0.8069155687431111
+    },
+    {
+      "turnovers": 1730,
+      "skewness": 5.24552699601483,
+      "vorticity_rms_over_f": 0.16482263019110863,
+      "cyclonic_enstrophy_fraction": 0.8067668054392876
+    },
+    {
+      "turnovers": 1735,
+      "skewness": 5.247175977434162,
+      "vorticity_rms_over_f": 0.16480233866308752,
+      "cyclonic_enstrophy_fraction": 0.8067967287354672
+    },
+    {
+      "turnovers": 1740,
+      "skewness": 5.248620817477221,
+      "vorticity_rms_over_f": 0.16478983524852622,
+      "cyclonic_enstrophy_fraction": 0.8068997793633459
+    },
+    {
+      "turnovers": 1745,
+      "skewness": 5.252836879402562,
+      "vorticity_rms_over_f": 0.16481807504761198,
+      "cyclonic_enstrophy_fraction": 0.8069728509976373
+    },
+    {
+      "turnovers": 1750,
+      "skewness": 5.25942052459588,
+      "vorticity_rms_over_f": 0.16487661511317034,
+      "cyclonic_enstrophy_fraction": 0.8071420417932907
+    },
+    {
+      "turnovers": 1755,
+      "skewness": 5.264744198328248,
+      "vorticity_rms_over_f": 0.16490328709041846,
+      "cyclonic_enstrophy_fraction": 0.8073074574029354
+    },
+    {
+      "turnovers": 1760,
+      "skewness": 5.270449626761829,
+      "vorticity_rms_over_f": 0.16491502839951278,
+      "cyclonic_enstrophy_fraction": 0.8074936899370185
+    },
+    {
+      "turnovers": 1765,
+      "skewness": 5.275911759614805,
+      "vorticity_rms_over_f": 0.16492028462152847,
+      "cyclonic_enstrophy_fraction": 0.8076806595840041
+    },
+    {
+      "turnovers": 1770,
+      "skewness": 5.276934188478439,
+      "vorticity_rms_over_f": 0.16487329963877784,
+      "cyclonic_enstrophy_fraction": 0.8077350043103076
+    },
+    {
+      "turnovers": 1775,
+      "skewness": 5.279903701766178,
+      "vorticity_rms_over_f": 0.16484948967967306,
+      "cyclonic_enstrophy_fraction": 0.8078416234454762
+    },
+    {
+      "turnovers": 1780,
+      "skewness": 5.279579491250764,
+      "vorticity_rms_over_f": 0.16480843104485549,
+      "cyclonic_enstrophy_fraction": 0.8078738395939826
+    },
+    {
+      "turnovers": 1785,
+      "skewness": 5.278020926348121,
+      "vorticity_rms_over_f": 0.16474716750291907,
+      "cyclonic_enstrophy_fraction": 0.8078677894061712
+    },
+    {
+      "turnovers": 1790,
+      "skewness": 5.276391877985514,
+      "vorticity_rms_over_f": 0.16471029256947767,
+      "cyclonic_enstrophy_fraction": 0.8078949104225275
+    },
+    {
+      "turnovers": 1795,
+      "skewness": 5.273086309238035,
+      "vorticity_rms_over_f": 0.1646931995994296,
+      "cyclonic_enstrophy_fraction": 0.8078508619639173
+    },
+    {
+      "turnovers": 1800,
+      "skewness": 5.2703977605401535,
+      "vorticity_rms_over_f": 0.1646957059428851,
+      "cyclonic_enstrophy_fraction": 0.8078140349792905
+    },
+    {
+      "turnovers": 1805,
+      "skewness": 5.267954544789212,
+      "vorticity_rms_over_f": 0.16469489056445916,
+      "cyclonic_enstrophy_fraction": 0.8077317361952556
+    },
+    {
+      "turnovers": 1810,
+      "skewness": 5.268035188371561,
+      "vorticity_rms_over_f": 0.16469245815994182,
+      "cyclonic_enstrophy_fraction": 0.8077538176853215
+    },
+    {
+      "turnovers": 1815,
+      "skewness": 5.26887522370224,
+      "vorticity_rms_over_f": 0.1646793944399925,
+      "cyclonic_enstrophy_fraction": 0.8077673385576538
+    },
+    {
+      "turnovers": 1820,
+      "skewness": 5.268249769054207,
+      "vorticity_rms_over_f": 0.16465468907300093,
+      "cyclonic_enstrophy_fraction": 0.8077350887967538
+    },
+    {
+      "turnovers": 1825,
+      "skewness": 5.266741614787268,
+      "vorticity_rms_over_f": 0.1646200944966228,
+      "cyclonic_enstrophy_fraction": 0.8077111361204236
+    },
+    {
+      "turnovers": 1830,
+      "skewness": 5.264695401381406,
+      "vorticity_rms_over_f": 0.16458198619524303,
+      "cyclonic_enstrophy_fraction": 0.807650657501608
+    },
+    {
+      "turnovers": 1835,
+      "skewness": 5.2616014054223585,
+      "vorticity_rms_over_f": 0.16452958037525325,
+      "cyclonic_enstrophy_fraction": 0.8075656836560765
+    },
+    {
+      "turnovers": 1840,
+      "skewness": 5.259524595240507,
+      "vorticity_rms_over_f": 0.16450504510478686,
+      "cyclonic_enstrophy_fraction": 0.8075371568931407
+    },
+    {
+      "turnovers": 1845,
+      "skewness": 5.256059357263717,
+      "vorticity_rms_over_f": 0.16446326264128988,
+      "cyclonic_enstrophy_fraction": 0.8074256005253474
+    },
+    {
+      "turnovers": 1850,
+      "skewness": 5.2513178133579785,
+      "vorticity_rms_over_f": 0.1644200355152479,
+      "cyclonic_enstrophy_fraction": 0.8072882488151936
+    },
+    {
+      "turnovers": 1855,
+      "skewness": 5.246833210189707,
+      "vorticity_rms_over_f": 0.1643830884015533,
+      "cyclonic_enstrophy_fraction": 0.8071852966242373
+    },
+    {
+      "turnovers": 1860,
+      "skewness": 5.244081421052348,
+      "vorticity_rms_over_f": 0.16434137624896386,
+      "cyclonic_enstrophy_fraction": 0.8071022651857191
+    },
+    {
+      "turnovers": 1865,
+      "skewness": 5.243660836263091,
+      "vorticity_rms_over_f": 0.16432332454678816,
+      "cyclonic_enstrophy_fraction": 0.807085831743336
+    },
+    {
+      "turnovers": 1870,
+      "skewness": 5.2449669638125425,
+      "vorticity_rms_over_f": 0.16430196481918344,
+      "cyclonic_enstrophy_fraction": 0.8070720076697353
+    },
+    {
+      "turnovers": 1875,
+      "skewness": 5.249554680638739,
+      "vorticity_rms_over_f": 0.16428086676974193,
+      "cyclonic_enstrophy_fraction": 0.8070992395772959
+    },
+    {
+      "turnovers": 1880,
+      "skewness": 5.255241279729956,
+      "vorticity_rms_over_f": 0.16428813990217458,
+      "cyclonic_enstrophy_fraction": 0.8071132258567091
+    },
+    {
+      "turnovers": 1885,
+      "skewness": 5.25681447107965,
+      "vorticity_rms_over_f": 0.16425592561643604,
+      "cyclonic_enstrophy_fraction": 0.807062560044827
+    },
+    {
+      "turnovers": 1890,
+      "skewness": 5.255927146634565,
+      "vorticity_rms_over_f": 0.16421261706660945,
+      "cyclonic_enstrophy_fraction": 0.8069819867486717
+    },
+    {
+      "turnovers": 1895,
+      "skewness": 5.254611930550681,
+      "vorticity_rms_over_f": 0.1641698688689171,
+      "cyclonic_enstrophy_fraction": 0.8069387303102917
+    },
+    {
+      "turnovers": 1900,
+      "skewness": 5.257634857205095,
+      "vorticity_rms_over_f": 0.16414216336950796,
+      "cyclonic_enstrophy_fraction": 0.8069367055212746
+    },
+    {
+      "turnovers": 1905,
+      "skewness": 5.264032276684622,
+      "vorticity_rms_over_f": 0.16416448176006163,
+      "cyclonic_enstrophy_fraction": 0.8070188425242375
+    },
+    {
+      "turnovers": 1910,
+      "skewness": 5.272940656890033,
+      "vorticity_rms_over_f": 0.16418883627468947,
+      "cyclonic_enstrophy_fraction": 0.8072051673923897
+    },
+    {
+      "turnovers": 1915,
+      "skewness": 5.281732632133277,
+      "vorticity_rms_over_f": 0.16419817337683226,
+      "cyclonic_enstrophy_fraction": 0.8074295741407146
+    },
+    {
+      "turnovers": 1920,
+      "skewness": 5.284494255848444,
+      "vorticity_rms_over_f": 0.16419413012488562,
+      "cyclonic_enstrophy_fraction": 0.8075602989294042
+    },
+    {
+      "turnovers": 1925,
+      "skewness": 5.279559680837117,
+      "vorticity_rms_over_f": 0.1641553134075662,
+      "cyclonic_enstrophy_fraction": 0.8074674298025256
+    },
+    {
+      "turnovers": 1930,
+      "skewness": 5.271166628536807,
+      "vorticity_rms_over_f": 0.1641023967960707,
+      "cyclonic_enstrophy_fraction": 0.8072815240965956
+    },
+    {
+      "turnovers": 1935,
+      "skewness": 5.269905352021157,
+      "vorticity_rms_over_f": 0.16406290738954488,
+      "cyclonic_enstrophy_fraction": 0.8072232564877615
+    },
+    {
+      "turnovers": 1940,
+      "skewness": 5.277908686959288,
+      "vorticity_rms_over_f": 0.1640615270806379,
+      "cyclonic_enstrophy_fraction": 0.8073217189639974
+    },
+    {
+      "turnovers": 1945,
+      "skewness": 5.28729674914865,
+      "vorticity_rms_over_f": 0.1640908715787291,
+      "cyclonic_enstrophy_fraction": 0.8074285031805373
+    },
+    {
+      "turnovers": 1950,
+      "skewness": 5.291102490214215,
+      "vorticity_rms_over_f": 0.16411255247190024,
+      "cyclonic_enstrophy_fraction": 0.8073973537308535
+    },
+    {
+      "turnovers": 1955,
+      "skewness": 5.2858543155295665,
+      "vorticity_rms_over_f": 0.1641043981605579,
+      "cyclonic_enstrophy_fraction": 0.807158106020023
+    },
+    {
+      "turnovers": 1960,
+      "skewness": 5.273300525926725,
+      "vorticity_rms_over_f": 0.16405509987242328,
+      "cyclonic_enstrophy_fraction": 0.8067920123072667
+    },
+    {
+      "turnovers": 1965,
+      "skewness": 5.257833009334847,
+      "vorticity_rms_over_f": 0.16395930586365373,
+      "cyclonic_enstrophy_fraction": 0.8063126253148979
+    },
+    {
+      "turnovers": 1970,
+      "skewness": 5.248436771331615,
+      "vorticity_rms_over_f": 0.16386123996036184,
+      "cyclonic_enstrophy_fraction": 0.8058590096032731
+    },
+    {
+      "turnovers": 1975,
+      "skewness": 5.25286472370652,
+      "vorticity_rms_over_f": 0.16380680195027827,
+      "cyclonic_enstrophy_fraction": 0.8056535074939477
+    },
+    {
+      "turnovers": 1980,
+      "skewness": 5.255905929965196,
+      "vorticity_rms_over_f": 0.16376750115925937,
+      "cyclonic_enstrophy_fraction": 0.8055361822376951
+    },
+    {
+      "turnovers": 1985,
+      "skewness": 5.249338809184598,
+      "vorticity_rms_over_f": 0.16369831336006624,
+      "cyclonic_enstrophy_fraction": 0.8053410618504849
+    },
+    {
+      "turnovers": 1990,
+      "skewness": 5.2420836886582824,
+      "vorticity_rms_over_f": 0.16364971560684427,
+      "cyclonic_enstrophy_fraction": 0.8051276460255125
+    },
+    {
+      "turnovers": 1995,
+      "skewness": 5.236683289451997,
+      "vorticity_rms_over_f": 0.1636357127307759,
+      "cyclonic_enstrophy_fraction": 0.8049748636930633
+    },
+    {
+      "turnovers": 2000,
+      "skewness": 5.231552593130328,
+      "vorticity_rms_over_f": 0.16359249426048705,
+      "cyclonic_enstrophy_fraction": 0.8048813521165553
+    }
+  ]
+}

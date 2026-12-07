@@ -1,0 +1,136 @@
+{
+  "download_name": "unheated-F-1500-2000.mp4",
+  "bytes": 867117,
+  "sha256": "2b81c20fbc6ec920f0b0393c595774b0c9ccd7428465ab17a5f41f4d9a46adfc",
+  "frames": 101,
+  "seconds": 33.66,
+  "source_full_decode_pass": true,
+  "parts": [
+    {
+      "file": "part-000.bin",
+      "bytes": 65536,
+      "sha256": "8d0ea1850dd5b747fadbbed369f4a66278b1ffae9b44547da70aeabc09fa3740",
+      "source_byte_range": [
+        0,
+        65536
+      ]
+    },
+    {
+      "file": "part-001.bin",
+      "bytes": 65536,
+      "sha256": "90d5214eab9edccd976ec52eb06418cf19f324f434e545d4fc931545ee4cb0ac",
+      "source_byte_range": [
+        65536,
+        131072
+      ]
+    },
+    {
+      "file": "part-002.bin",
+      "bytes": 65536,
+      "sha256": "ee351c55723e56a6d2dd509e29881f81ddcbfbbf664be14d039a1d15584bd8f2",
+      "source_byte_range": [
+        131072,
+        196608
+      ]
+    },
+    {
+      "file": "part-003.bin",
+      "bytes": 65536,
+      "sha256": "a968f840a41e9eb2d1b63a23b9f5d791e30e08b19df964892bfc8546137eba70",
+      "source_byte_range": [
+        196608,
+        262144
+      ]
+    },
+    {
+      "file": "part-004.bin",
+      "bytes": 65536,
+      "sha256": "ef5b2a821613cfd74ebb7b6c81521d515bedd907d388802e7b7a41cc5587a5c5",
+      "source_byte_range": [
+        262144,
+        327680
+      ]
+    },
+    {
+      "file": "part-005.bin",
+      "bytes": 65536,
+      "sha256": "658b9c8f930919d20e33c8cde1c07ee0b450bbe455020179298c19314b8afbc0",
+      "source_byte_range": [
+        327680,
+        393216
+      ]
+    },
+    {
+      "file": "part-006.bin",
+      "bytes": 65536,
+      "sha256": "2fcc67a8938cd7b35944b26ae70f31de10d76ca7c42a5504b6c5ba88f47be026",
+      "source_byte_range": [
+        393216,
+        458752
+      ]
+    },
+    {
+      "file": "part-007.bin",
+      "bytes": 65536,
+      "sha256": "52c4c5f2b7e0fab2faef7230c5b9665b156cfb3811858735ccca74635af86de2",
+      "source_byte_range": [
+        458752,
+        524288
+      ]
+    },
+    {
+      "file": "part-008.bin",
+      "bytes": 65536,
+      "sha256": "86fc84e1a4518663aa8eb884c86d0f55514268902831cdf16c3dc692473e9e87",
+      "source_byte_range": [
+        524288,
+        589824
+      ]
+    },
+    {
+      "file": "part-009.bin",
+      "bytes": 65536,
+      "sha256": "f3309fbde4f4c1244b4a76fb6b0a8248339194dfb183e220278d580564709b1e",
+      "source_byte_range": [
+        589824,
+        655360
+      ]
+    },
+    {
+      "file": "part-010.bin",
+      "bytes": 65536,
+      "sha256": "91d66384facff275c0eec5c24f63383986000cdc3fba33de9024293c1b453755",
+      "source_byte_range": [
+        655360,
+        720896
+      ]
+    },
+    {
+      "file": "part-011.bin",
+      "bytes": 65536,
+      "sha256": "903770b4fdafaf138dd71ae5db472d649905f8be88542503921a5b8f9204c53a",
+      "source_byte_range": [
+        720896,
+        786432
+      ]
+    },
+    {
+      "file": "part-012.bin",
+      "bytes": 65536,
+      "sha256": "2cd737719141bb20603a9b71bc1aa4c886541e6673e0307f35bca18d19481c8c",
+      "source_byte_range": [
+        786432,
+        851968
+      ]
+    },
+    {
+      "file": "part-013.bin",
+      "bytes": 15149,
+      "sha256": "6b5f2c0b661fa31e74259b49a0e679ed078100ef24f854358511886b9bb2ca17",
+      "source_byte_range": [
+        851968,
+        867117
+      ]
+    }
+  ]
+}
