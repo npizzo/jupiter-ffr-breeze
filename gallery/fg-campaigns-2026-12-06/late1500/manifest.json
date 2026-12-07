@@ -1,0 +1,48 @@
+{
+  "status": "COMPLETED",
+  "interval_turnovers": [
+    1000,
+    1500
+  ],
+  "video": {
+    "file": "unheated-FG-coarse-1000-1500.mp4",
+    "frames": 101,
+    "seconds": 33.66,
+    "bytes": 973442,
+    "sha256": "53e4469c55a174569838b86beec3d097ed0e1497a66039834de7bf663150d5b2",
+    "full_decode_pass": true
+  },
+  "projection": "Vorticity of saved active-layer mass-weighted horizontal velocity. Native-grid centered curl; no mean removed.",
+  "color_limit": 14.59,
+  "asinh_width": 0.1,
+  "cases": {
+    "F": {
+      "grid": [
+        128,
+        128,
+        256
+      ],
+      "validation": "PASS 1000\u20131025 late-time grid/timestep screen; not convergence from rest",
+      "same_dt_speedup": 2.352665172903059,
+      "initial_skewness": 5.06703270453398,
+      "final_skewness": 5.263289656070571
+    },
+    "G": {
+      "grid": [
+        200,
+        200,
+        128
+      ],
+      "validation": "PASS 1000\u20131025 late-time grid/timestep screen; not convergence from rest",
+      "same_dt_speedup": 1.9699078382995205,
+      "initial_skewness": -1.725252695620848,
+      "final_skewness": -1.000958405173859
+    }
+  },
+  "limitations": [
+    "Late-time resolution/timestep screen through1025; not proof of convergence from original initial conditions.",
+    "Only active-layer-mean fields saved for these continuations.",
+    "Shallow-water companions stop at1000; comparison movies retained unchanged.",
+    "One realization; morphology and skewness do not establish inverse energy flux."
+  ]
+}
