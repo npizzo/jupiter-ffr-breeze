@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "video": {
+    "file": "deep-weather-0-50.mp4",
+    "frames": 101,
+    "seconds": 25.25,
+    "bytes": 11578199,
+    "sha256": "74259f98e20fb14ea7089029cd2d7c7c514733bdb53fedec757d71bc6bdd702c",
+    "full_decode_pass": true
+  },
+  "heights_km": [
+    11.953125,
+    32.109375,
+    43.828125
+  ],
+  "zeta_over_f_limit": 5.16,
+  "zeta_asinh_width": 0.1,
+  "tracer_asinh_width": 0.01,
+  "tracer_range": [
+    0,
+    1
+  ],
+  "scales_fixed_across_times_and_depths": true,
+  "encoded_dimensions": [
+    1200,
+    1008
+  ],
+  "encoder_crf": 20,
+  "all_intra": true,
+  "native_QA_frames_saved": [
+    0,
+    50,
+    100
+  ],
+  "label_fidelity_max_mean_error_0_255": 4.300789313904068,
+  "mean_removed": false,
+  "simulation_source_hash": "53d2662dbf9710b1d8a6557d062f08f56a10544fd409459ca7108b4f9ad8d567",
+  "renderer_source_hash": "8399c937819ab34cd35196af16dcdee0c104a432e5223d90612c71dbf3f61a5e"
+}

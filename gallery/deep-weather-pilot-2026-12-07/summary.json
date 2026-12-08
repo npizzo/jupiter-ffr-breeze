@@ -1,0 +1,65 @@
+{
+  "status": "COMPLETED",
+  "target_reference_times": 50,
+  "physical_seconds": 500000,
+  "wall_minutes_including_validation": 33.1065777182579,
+  "integration_minutes": 27.35898918310801,
+  "final": {
+    "deep_wrms_m_s": 0.05378984665907566,
+    "weather_wrms_m_s": 0.10243192904200406,
+    "interface_spatial_std_m": 3.859829672176754,
+    "interface_single_crossing_fraction": 1.0,
+    "transition_theta_contrast_K": 0.01997913542473384,
+    "deep_unstable_volume_fraction": 0.46698955461090685,
+    "weather_unstable_volume_fraction": 0.39934315400965076
+  },
+  "mean_30_50": {
+    "deep_buoyancy_power_W_m2": 0.0003089600997379351,
+    "weather_buoyancy_power_W_m2": 8.134315509075878e-05,
+    "deep_mechanical_flux_convergence_W_m2": -4.0352532090967325e-05,
+    "weather_mechanical_flux_convergence_W_m2": 2.4747960867171455e-06,
+    "deep_mean_heat_flux_W_m2": 0.0008757403837896443,
+    "weather_mean_heat_flux_W_m2": 0.00016546208142207488,
+    "interface_spatial_std_m": 4.039079377440574
+  },
+  "transition_contrast_retained_fraction": 0.9969634007642606,
+  "max_interface_spatial_std_m": 4.944350728382514,
+  "max_marker_mass_drift": 1.5898393712632242e-13,
+  "max_theta_inventory_budget_residual": 1.2325816042130233e-07,
+  "wave_check": {
+    "rms_fit_residual": 0.00010449450341287944,
+    "status": "PASS",
+    "frequency_relative_error": 0.0014999999999999458,
+    "expected_period_s": 35618.2351222918,
+    "deep_w_rms_max_m_s": 4.358326685289204e-06,
+    "measured_period_s": 35671.742736396394,
+    "source_hash": "53d2662dbf9710b1d8a6557d062f08f56a10544fd409459ca7108b4f9ad8d567"
+  },
+  "resolution_screen_final": [
+    {
+      "height_km": 11.953125,
+      "wrms_m_s": 0.055972963743310525,
+      "w_variance_wavelength_lt4dx_fraction": 0.17705375046925328,
+      "w_variance_wavelength_lt6dx_fraction": 0.3402182731126829,
+      "dominant_radial_shell": 16
+    },
+    {
+      "height_km": 32.109375,
+      "wrms_m_s": 0.0008517738127904723,
+      "w_variance_wavelength_lt4dx_fraction": 0.20118879956134977,
+      "w_variance_wavelength_lt6dx_fraction": 0.42912452783926,
+      "dominant_radial_shell": 25
+    },
+    {
+      "height_km": 43.828125,
+      "wrms_m_s": 0.10847318700116461,
+      "w_variance_wavelength_lt4dx_fraction": 0.3094229217750591,
+      "w_variance_wavelength_lt6dx_fraction": 0.4863471564729871,
+      "dominant_radial_shell": 16
+    }
+  ],
+  "resolution_note": "Horizontal plane w-variance fractions are a screening diagnostic, not a resolution-convergence test; no threshold was used to release this pilot.",
+  "energy_note": "Centered diagnostic transports, not an exact discrete kinetic-energy budget. Upper cooling can drive weather-layer convection independently of deep convection.",
+  "interface_note": "Passive material-tag half concentration surface; subcell interpolation is not evidence of resolved thermal-interface deformation.",
+  "source_hash": "53d2662dbf9710b1d8a6557d062f08f56a10544fd409459ca7108b4f9ad8d567"
+}
