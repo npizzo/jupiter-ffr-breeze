@@ -1,0 +1,83 @@
+{
+  "movies": [
+    {
+      "case": "stability",
+      "day_start": 0,
+      "day_end": 1000,
+      "frames": 501,
+      "fps": 10,
+      "Earth_days_per_video_second": 20,
+      "grid": [
+        720,
+        140
+      ],
+      "grid_degrees": 0.25,
+      "scheme": "WENO5 vorticity, mass and passive tracer",
+      "frame": "System III; no mean flow removed",
+      "vorticity_fixed_asinh_limit": 0.7,
+      "vorticity_asinh_width": 0.1,
+      "tracer_fixed_linear_limits": [
+        0.12,
+        0.87
+      ],
+      "tracer_actual_range": [
+        0.12493053327978454,
+        0.8647309716616106
+      ],
+      "clipped_values": 0,
+      "tracer": "Actual native passive concentration initialized at day0, no further injection; not a cloud-opacity model",
+      "wind_relaxation_days": null,
+      "status": "PASS",
+      "full_decode": "PASS",
+      "frame_count": 501,
+      "duration_seconds": 50.1,
+      "dimensions": [
+        1800,
+        1080
+      ],
+      "sha256": "33259da82bf1a077970fb2ffd4e852da1cee627d892f09dc8297ad0ef02f291d",
+      "file": "DI-stability-vorticity-dye.mp4",
+      "bytes": 12158221
+    },
+    {
+      "case": "formation",
+      "day_start": 0,
+      "day_end": 2000,
+      "frames": 1001,
+      "fps": 10,
+      "Earth_days_per_video_second": 20,
+      "grid": [
+        720,
+        140
+      ],
+      "grid_degrees": 0.25,
+      "scheme": "WENO5 vorticity, mass and passive tracer",
+      "frame": "System III; no mean flow removed",
+      "vorticity_fixed_asinh_limit": 0.8,
+      "vorticity_asinh_width": 0.1,
+      "tracer_fixed_linear_limits": [
+        0.12,
+        0.87
+      ],
+      "tracer_actual_range": [
+        0.12496267400437491,
+        0.8643052860186632
+      ],
+      "clipped_values": 0,
+      "tracer": "Actual native passive concentration initialized at day0, no further injection; not a cloud-opacity model",
+      "wind_relaxation_days": 400,
+      "status": "PASS",
+      "full_decode": "PASS",
+      "frame_count": 1001,
+      "duration_seconds": 100.1,
+      "dimensions": [
+        1800,
+        1080
+      ],
+      "sha256": "f61abc056aba15dfeb4239d76158829d30378e9402b0733bbb43c15b53d85720",
+      "file": "DI-formation-vorticity-dye.mp4",
+      "bytes": 15606857
+    }
+  ],
+  "publication": "Rendered results only; no simulation source or checkpoints"
+}
