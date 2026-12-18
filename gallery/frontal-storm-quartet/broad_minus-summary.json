@@ -1,0 +1,26 @@
+{
+  "case": "broad_minus",
+  "seed_sha256": "c53c037dea7e885442cebc1ee5b72b305e4233178e6a66b3ecb3237a4d48c1ec",
+  "persistent_cores": 1841,
+  "traced_cores": 1348,
+  "counts": {
+    "wet_near": 22,
+    "wet_flank": 16,
+    "dry_near": 18,
+    "dry_flank": 13
+  },
+  "area_km2_hours": {
+    "wet_near": 58129.200000000026,
+    "wet_flank": 33915.26666666668,
+    "dry_near": 67339.06666666667,
+    "dry_flank": 53357.399999999994
+  },
+  "rates_per_km2_hour": {
+    "wet_near": 0.0003784672763430426,
+    "wet_flank": 0.000471763945047363,
+    "dry_near": 0.000267303972137026,
+    "dry_flank": 0.0002436400574240874
+  },
+  "near_minus_flank": -1.3486186126879479e-05,
+  "note": "Pilot parcel-attributed counts conditioned on 2-bar detection by 4h. Three consecutive minute samples; splits share lineage. Moving base-level dye contour; nearest cell before source onset. Full-suite 3D connectivity, uncensored source arrivals and thermal parcel budgets unavailable."
+}
